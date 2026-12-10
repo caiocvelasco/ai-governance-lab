@@ -1,16 +1,16 @@
 ---
-title: "Research"
+title: "Research Questions"
 css: styles.css
 ---
 
 ::: {.page-intro}
-<div class="eyebrow">RESEARCH &amp; IDEAS</div>
+<div class="eyebrow">RESEARCH QUESTIONS</div>
 <br>
 
-Research directions, potential applications, and real-world use cases across the Lab's two complementary pillars. **These are ideas for investigation, not completed studies or announced projects.**
+A collection of earlier research questions and illustrative use cases. These remain exploratory and do not define the Lab's permanent agenda. **These are ideas for investigation, not completed studies or announced projects.**
 :::
 
-## Governance of AI {.agenda-pillar .agenda-governance}
+## Evaluating and governing AI {.agenda-pillar .agenda-governance}
 
 Understanding how AI systems should be assessed, governed, and held accountable.
 
@@ -119,7 +119,7 @@ A frontier AI developer reports that its model passed internal safety evaluation
 
 :::::
 
-## AI for Governance {.agenda-pillar .agenda-applied}
+## AI in institutional decision-making {.agenda-pillar .agenda-applied}
 
 Exploring the design and evaluation of AI systems that could improve institutional work, public policy, and human decision-making.
 
@@ -195,10 +195,10 @@ A policy team needs to examine thousands of consultation submissions. Could an A
 
 ## Connecting Research and Implementation
 
-A research question may lead to a policy analysis, an empirical evaluation, a prototype, or a collaboration with another institution. Some projects may involve **Design → Develop → Evaluate**; others may focus on one stage. Governance considerations and evidence quality matter throughout.
+A research question may lead to a policy analysis, an empirical evaluation, a prototype, or a collaboration with another institution. Methods and deliverables should follow the problem rather than a fixed development lifecycle.
 
 The Lab draws on AI, machine learning, statistics, econometrics, causal inference, economics, public policy, decision science, and software engineering. Methods should follow the questions being investigated.
 
-[Explore existing projects →](projects.qmd)
+[Return to Research & Projects →](projects.qmd)
 
 <p class="quiet-note">All use cases are hypothetical examples, not commissioned work or existing deployments. Research topics and possible collaborations remain open to refinement.</p>
