@@ -5,105 +5,67 @@ css: styles.css
 ---
 
 ::: {.hero}
-<div class="eyebrow">INDEPENDENT RESEARCH &amp; TECHNOLOGY LAB</div>
+<div class="eyebrow">INDEPENDENT RESEARCH INITIATIVE</div>
 
-# Advancing governance and public policy through AI.
+# Understanding AI. Evaluating its impacts. Informing governance.
 
-Designing, developing, and rigorously evaluating AI systems to support better decisions, stronger institutions, and evidence-based public policy.
+AI Governance Lab is an independent initiative exploring how artificial intelligence affects people, organizations and society, with a focus on evidence, evaluation and informed governance.
 
-<div class="hero-links">
-  <a class="hero-primary" href="research.qmd">Explore research &amp; ideas</a>
-  <a class="hero-secondary" href="projects.qmd">Explore projects →</a>
-</div>
+::: {.hero-links}
+[Explore AI governance](learn.qmd){.hero-primary}
+
+[Research & projects →](projects.qmd){.hero-secondary}
+:::
 :::
 
-<br>
+## Our approach
 
-## Our Approach
+We start with meaningful real-world problems, learn from existing knowledge and investigate questions through evidence.
 
-Two complementary pillars, one integrated approach, and a portfolio of research and applied projects.
+:::: {.lifecycle-grid}
+::: {.lifecycle-step}
+<div class="step-number">01</div>
 
-```{=html}
-<section class="lab-framework" aria-label="AI Governance Lab framework">
-  <div class="framework-root"><strong>AI Governance Lab</strong><span>Independent research &amp; technology initiative</span></div>
-  <div class="framework-fork" aria-hidden="true"><i></i></div>
-  <div class="framework-pair">
-    <div class="framework-pillar framework-plum"><small>PILLAR 1</small><h3>Governance of AI</h3><p>How AI should be evaluated, regulated and governed.</p></div>
-    <div class="framework-pillar framework-sage"><small>PILLAR 2</small><h3>AI for Governance</h3><p>How AI can improve governance and public policy.</p></div>
-  </div>
-  <div class="framework-join" aria-hidden="true"><i></i></div>
-  <div class="framework-process"><small>INTEGRATED APPROACH</small><h3>Design → Develop → Evaluate</h3><p>Understand institutional challenges, build AI solutions and assess their real-world impact.</p><p class="framework-note">Projects may focus on one stage or span the full lifecycle.</p></div>
-  <div class="framework-stem" aria-hidden="true"></div>
-  <div class="framework-projects"><h3>Projects</h3><div class="framework-pair"><div class="framework-type"><strong>Research projects</strong><p>Empirical studies, methodologies and evaluations.</p></div><div class="framework-type"><strong>Applied projects</strong><p>AI tools, applications and decision-support systems.</p></div></div><p class="framework-note">Either pillar can include research, applied development, or both.</p></div>
-</section>
-```
+### Learn
 
-::: {.work-grid .framework-links}
+Understand AI governance, its disciplines, concepts and practical challenges.
+:::
+
+::: {.lifecycle-step}
+<div class="step-number">02</div>
+
+### Research
+
+Investigate how AI systems perform and what consequences they have in practice.
+:::
+
+::: {.lifecycle-step}
+<div class="step-number">03</div>
+
+### Build
+
+Translate knowledge into useful educational resources, research outputs and practical tools.
+:::
+::::
+
+## Questions that motivate us
+
+:::: {.work-grid}
+::: {.work-card}
+### Can we trust AI-assisted decisions?
+
+How can organizations establish that an AI system is reliable, and that its use actually improves decisions?
+:::
 
 ::: {.work-card}
-### Research & Ideas
+### Who benefits from AI, and who bears its costs?
 
-Research questions and potential applications that may inform future projects.
-
-[Explore research →](research.qmd)
+How can we investigate the effects of AI on workers, communities and natural resources?
 :::
+::::
 
-::: {.work-card}
-### Projects
+We approach these questions with an interest in AI evaluation, assurance, human–AI decision-making and societal impacts. These are initial areas of exploration, not a fixed research agenda.
 
-Research and applied projects, from early-stage concepts to studies, prototypes and tools.
+[Explore research and previous concepts →](projects.qmd)
 
-[View projects →](projects.qmd)
-:::
-
-:::
-
-::: {.europe-section}
-<div class="eyebrow">EUROPEAN RESEARCH &amp; COLLABORATION</div>
-
-## Aligned with Europe's Research Priorities
-
-The Lab's interests intersect with European-funded research and initiatives in adaptive regulation, human-AI collaboration, AI-supported policymaking, and AI-enabled science.
-
-::: {.initiative-grid}
-
-::: {.initiative-card}
-<div class="initiative-type">MSCA DOCTORAL NETWORK</div>
-
-### [REGULAIRE ↗](https://cordis.europa.eu/project/id/101312218)
-
-How can regulation adapt and learn as technologies evolve?
-:::
-
-::: {.initiative-card}
-<div class="initiative-type">MSCA DOCTORAL NETWORK</div>
-
-### [EMANAIRE ↗](https://cordis.europa.eu/project/id/101311637)
-
-How does AI change human agency, work, and decisions?
-:::
-
-::: {.initiative-card}
-<div class="initiative-type">HORIZON EUROPE PROJECT</div>
-
-### [AI4POL ↗](https://cordis.europa.eu/project/id/101177455)
-
-How can AI help regulators and policymakers govern technology?
-:::
-
-::: {.initiative-card}
-<div class="initiative-type">EUROPEAN AI IN SCIENCE INITIATIVE</div>
-
-### [RAISE ↗](https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-ai-science-strategy/raise-resource-ai-science-europe_en)
-
-How can AI accelerate research and scientific discovery?
-:::
-
-:::
-
-The Lab is open to discussing **joint research proposals, collaborative evaluations, and applied AI projects** with academic and institutional partners.
-
-<p class="initiative-disclaimer"><em>These are independent initiatives illustrating thematic alignment, not Lab affiliations, awarded grants, or endorsements.</em></p>
-:::
-
-<p class="quiet-note">AI Governance Lab is an independent initiative in its early stages. Its pillars describe intended areas of work, not completed studies, deployed products, or established institutional partnerships.</p>
+<p class="quiet-note">The Lab is an independent, early-stage initiative. Its educational resources and research interests will develop progressively; previous project concepts do not represent validated products or completed studies.</p>
