@@ -1,0 +1,92 @@
+---
+title: "Learn"
+css: styles.css
+---
+
+::: {.page-intro}
+<div class="eyebrow">LEARNING &amp; EXPLORATION</div>
+
+# Explore AI governance
+
+AI governance is a multidisciplinary field. This evolving learning resource will explore the problems it addresses, the work people do and the concepts they use.
+:::
+
+:::: {.work-grid}
+::: {.work-card}
+### [Landscape](#landscape)
+
+Explore the disciplines and how they relate to one another.
+:::
+::: {.work-card}
+### [Real-world problems](#problems)
+
+Start with a practical question and discover the relevant fields.
+:::
+::: {.work-card}
+### [Glossary](#glossary)
+
+Build an understanding of essential concepts and their differences.
+:::
+::::
+
+## Landscape {#landscape}
+
+A provisional learning map, not an official classification. The disciplines overlap.
+
+:::: {.research-grid}
+::: {.research-card}
+### Law & regulation
+
+How should rules govern the development and use of AI?
+:::
+::: {.research-card}
+### Public policy
+
+How can institutions design, implement and evaluate AI-related policies?
+:::
+::: {.research-card}
+### Technical AI governance
+
+How can technical methods support effective governance?
+:::
+::: {.research-card}
+### Assurance & auditing
+
+How can evidence support justified confidence in AI systems and safeguards?
+:::
+::: {.research-card}
+### Economics & societal impacts
+
+Who benefits from AI, who bears its costs, and how can we investigate its effects?
+:::
+::: {.research-card}
+### Safety & security
+
+How can we identify and mitigate AI-related hazards and vulnerabilities?
+:::
+::::
+
+## Real-world problems {#problems}
+
+Consider a hypothetical public agency using AI to help review applications for social benefits.
+
+| Question | Area to explore |
+|---|---|
+| What legal requirements apply? | Regulation and compliance |
+| What could go wrong? | Risk management |
+| Is the system reliable? | Technical evaluation |
+| Can we demonstrate safeguards work? | Assurance and auditing |
+| Are citizens receiving better outcomes? | Impact evaluation |
+| When should staff intervene? | Human–AI decision-making |
+
+## Glossary {#glossary}
+
+The glossary will be developed progressively through reading and discussion. Initial topics include AI governance, responsible AI, trustworthy AI, AI evaluation, AI assurance, risk management, AI safety and human oversight.
+
+## Starting references
+
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [OECD AI Principles](https://oecd.ai/en/ai-principles)
+- [EU AI Act — Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+
+<p class="quiet-note">This is an initial learning map, not a comprehensive guide or expert career advice. Definitions, detailed references and professional examples will be added as they are studied and verified.</p>
