@@ -12,18 +12,10 @@ website:
     left:
     - text: Home
       href: index.qmd
-    - text: Research & Ideas
-      href: research.qmd
-    - text: Projects
-      menu:
-      - text: All projects
-        href: projects.qmd
-      - text: From AI Claims to Evidence
-        href: projects/ai-claims-to-evidence/index.qmd
-      - text: AI Impact Self-Assessment
-        href: projects/impact-self-assessment/index.qmd
-      - text: Frontier AI Risk Governance
-        href: projects/frontier-ai-risk-governance/index.qmd
+    - text: Learn
+      href: learn.qmd
+    - text: Research & Projects
+      href: projects.qmd
     - text: About
       href: about.qmd
   page-footer:
