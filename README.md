@@ -1,56 +1,53 @@
 # AI Governance Lab
 
-An independent, early-stage **research and technology initiative** at the intersection of artificial intelligence, human decision-making, governance, and public policy.
+An independent initiative dedicated to learning, research and practical exploration in AI governance, with a focus on evidence, evaluation and real-world impacts.
 
-**Mission:** Advancing governance and public policy through the design, development, and rigorous evaluation of AI systems.
+**Understanding AI. Evaluating its impacts. Informing governance.**
 
-The Lab explores two complementary pillars: **Governance of AI** and **AI for Governance**. Its integrated approach is **Design → Develop → Evaluate**.
+## Approach
 
-The website is built with [Quarto](https://quarto.org/), uses a small set of static pages, and deliberately distinguishes aspirations and research concepts from validated work or established services.
+Learn → Research → Build. Start with real-world problems, investigate questions through evidence, and develop useful contributions. Prior project concepts and professional opportunities do not define the research agenda.
 
-Projects are individual initiatives, classified by type (research or applied), relevant pillars, and stage (e.g., concept or working prototype). Research ideas are potential directions, not necessarily active projects.
+## Website
 
-## Pages
+- `index.qmd` — mission and approach
+- `learn.qmd` — integrated learning resource: landscape, problems and glossary
+- `projects.qmd` — research interests, previous concepts and future outputs
+- `research.qmd` — additional exploratory questions (retained URL)
+- `about.qmd` — background and motivation
+- `_quarto.yml` — navigation and configuration
+- `styles.css` — shared visual identity
 
-- `index.qmd` — mission, two pillars, lifecycle, and link to projects
-- `research.qmd` — research questions and illustrative use cases
-- `projects/ai-claims-to-evidence/index.qmd` — research project and its local stylesheet
-- `projects/impact-self-assessment/index.qmd` — applied project and its local stylesheet
-- `projects.qmd` — research and applied projects, their pillars, application areas, and development stages
-- `about.qmd` — background, mission, and collaboration information
-- `_quarto.yml` — navigation and website settings
-- `styles.css` — visual styles
-- `.gitignore` — generated/local files excluded from version control
+## Development
 
-## Portrait
-
-`about.qmd` refers to `images/caio_ucla.JPG`. Copy the photograph into that location, preserving capitalization. Both project pages also use this shared portrait. The image is **not included** in this ZIP because it was not uploaded. Keep your existing `images/` directory and `.gitignore` when merging these files into the existing repository.
-
-## Preview locally
-
-Install [Quarto](https://quarto.org/docs/get-started/) and run from the repository root:
+From the repository root:
 
 ```bash
 quarto preview
-```
-
-Build with:
-
-```bash
 quarto render
 ```
 
-## Publish
+Commit and push source changes, then publish using the established deployment workflow:
 
-If your existing GitHub Pages deployment is managed by Quarto, run `quarto publish gh-pages` from the repository root and follow its prompts. Keep your existing GitHub Pages custom-domain configuration for [aigovernancelab.org](https://aigovernancelab.org/); this package does not change DNS or hosting settings. Confirm the site configuration before publishing.
+```bash
+quarto publish gh-pages
+```
 
-## Research integrity
-
-This is an independent early-stage initiative. Current projects are at the concept stage, not deployed products, completed empirical studies, or validated assessment methods. No institutional affiliation, endorsement, or partnership is implied.
-
-## Integrated project URLs
+Preserve the existing domain, CNAME, analytics, portrait, and historic project URLs:
 
 - https://aigovernancelab.org/projects/ai-claims-to-evidence/
 - https://aigovernancelab.org/projects/impact-self-assessment/
+- https://aigovernancelab.org/projects/frontier-ai-risk-governance/
 
-The Projects overview and navbar link to these local Quarto pages. Each page loads only its own stylesheet and retains its custom navigation and attribution in the page body. The common site footer is inherited. Verify both project URLs, portrait, styling, in-page links, and navigation after rendering and publishing. Legacy GitHub Pages repositories remain unchanged until the new URLs have been verified.
+## Working chats
+
+1. Admin & System Development
+2. Strategy & Direction
+3. Learning & Exploration
+4. Research & Projects
+
+Use Trello for actionable tasks. Keep learning notes and research questions distinct from completed work. Do not commit private general_stuff materials.
+
+## Research integrity
+
+Clearly distinguish exploratory questions, hypothetical cases, concepts, prototypes and completed investigations. No accreditation, institutional affiliation or validated product is implied. Verify sources and claims before publishing.
