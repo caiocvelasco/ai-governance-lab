@@ -1,17 +1,49 @@
 ---
-title: "Projects"
+title: "Research & Projects"
 css: styles.css
 ---
 
 
 ::: {.page-intro}
-<div class="eyebrow">RESEARCH &amp; APPLIED PROJECTS</div>
-<br>
+<div class="eyebrow">RESEARCH &amp; PROJECTS</div>
 
-The Lab develops research and applied projects across two complementary pillars: **Governance of AI** and **AI for Governance**. Each project is identified by its type, development stage, relevant pillars, and potential application areas.
+# Research & projects
 
-**All current projects are at the concept stage**, not completed empirical studies, validated methodologies, or deployed products.
+Our work starts with concrete questions about AI, evidence and governance. Research directions remain open as the Lab develops its understanding of the field.
 :::
+
+## Research questions
+
+:::: {.work-grid}
+::: {.work-card}
+### AI evaluation and assurance
+
+What evidence is sufficient to establish confidence in an AI system and its safeguards?
+:::
+::: {.work-card}
+### Human–AI decision-making
+
+When does AI improve decisions, and when should people challenge its recommendations?
+:::
+::: {.work-card}
+### Societal and environmental impacts
+
+How can we measure the effects of AI on workers, communities and natural resources?
+:::
+::: {.work-card}
+### Evidence-informed public policy
+
+How can institutions translate evidence and uncertainty into accountable decisions?
+:::
+::::
+
+These are exploratory interests, not commitments to active studies.
+
+[Explore additional research questions →](research.qmd)
+
+## Previous project concepts
+
+The following concepts were developed during earlier explorations of AI governance. They are preserved as a record of that work, not as the Lab's permanent research agenda. None is a completed study or validated product.
 
 
 ::: {.featured-project}
@@ -80,14 +112,8 @@ The proposed output is a policy brief supported by an evidence matrix, not a com
 [Explore the policy research concept →](projects/frontier-ai-risk-governance/index.qmd)
 :::
 
-::: {.projects-next}
-### From Ideas to Real-World Applications
+## Publications and applied work
 
-Research ideas may become projects, and concepts may evolve into empirical studies, working prototypes, decision-support tools, or collaborations. Some focus on evaluating existing AI systems, while others involve designing and developing new solutions.
+Research articles, technical notes and working prototypes will be added as substantive work develops.
 
-Both approaches are connected by the Lab's commitment to rigorous research, responsible AI, and practical impact.
-
-[Explore Research & Ideas →](research.qmd)
-:::
-
-<p class="quiet-note">New research, collaborations, and applied AI projects will be added here as substantive work develops.</p>
+<p class="quiet-note">No independent assurance certification, commissioned evaluation or institutional endorsement is implied.</p>
