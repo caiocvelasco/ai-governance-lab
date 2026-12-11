@@ -331,7 +331,7 @@ main h2.agenda-applied { color: #526f61; }
 
 /* Homepage only: wider introduction, consistent section rhythm, visual approach. */
 .home-page .hero p { max-width: none; }
-.home-page .hero h1 { max-width: none; text-wrap: balance; }
+.home-page .hero h1 { max-width: none; font-size: clamp(2rem, 4.2vw, 3.15rem); text-wrap: wrap; }
 .home-page .hero-links { gap: 12px 19px; }
 .home-page .hero-links p { margin: 0; }
 .home-page h2.home-section-heading { margin: 48px 0 12px; }
@@ -356,7 +356,7 @@ main h2.agenda-applied { color: #526f61; }
 .home-step h3, .home-question h3 { color: inherit; font-size: 1.35rem; line-height: 1.25; margin: 0; letter-spacing: -.025em; text-wrap: balance; }
 .home-step p, .home-question p { color: var(--muted); font-size: .92rem; line-height: 1.6; margin: 0; }
 .home-question { padding: 25px; }
-.home-question h3 { min-height: 2.5em; }
+.home-question h3 { min-height: 2.5em; width: 100%; max-width: none; text-wrap: wrap; }
 .home-page > .quiet-note { margin-top: 28px; }
 @media (max-width: 700px) {
   .home-steps, .home-questions { grid-template-columns: 1fr; gap: 12px; }
@@ -364,3 +364,16 @@ main h2.agenda-applied { color: #526f61; }
   .home-question h3 { min-height: 0; }
   .home-page h2.home-section-heading { margin-top: 36px; }
 }
+
+/* Dual pillars and shared approach, homepage only. */
+.home-pillars { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.home-process, .home-outputs { border:1px solid var(--line); border-radius:11px; padding:20px; }
+.home-approach-label { font-size:.75rem; font-weight:750; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+.home-process .home-step { background:#f8f7f4; border-color:var(--line); color:var(--ink); padding:18px 12px; }
+.home-step .home-step-link { margin-top:auto; padding-top:8px; color:inherit; font-size:.83rem; font-weight:650; text-decoration:none; line-height:1.45; }
+.home-step .home-step-link:hover, .home-step .home-step-link:focus-visible { text-decoration:underline; }
+.home-outputs h3 { font-size:1.25rem; margin:0 0 14px; }
+.home-output-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+.home-output-grid span { background:#f4f2ef; border-radius:7px; padding:10px; color:var(--muted); font-size:.88rem; }
+@media(max-width:700px) { .home-pillars { grid-template-columns:1fr; gap:12px; } .home-framework .framework-fork i, .home-framework .framework-join i { display:none; } .home-framework .framework-fork::before,.home-framework .framework-join::after { height:32px; } .home-process { padding:14px; } }
+@media(max-width:420px) { .home-output-grid { grid-template-columns:1fr; } }
