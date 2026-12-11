@@ -1,0 +1,64 @@
+---
+title: "Real-world AI Governance Challenges"
+css: ../styles.css
+page-layout: article
+toc: true
+toc-location: right
+---
+
+::: {.learn-page .learn-reader}
+[← Learning overview](../learn.qmd){.learn-back}
+
+<div class="eyebrow">REAL-WORLD CHALLENGES</div>
+
+# Understand the problems
+
+Start with a problem rather than a technical method. Consider two hypothetical examples, one for each pillar. The social benefits example is developed below as an introductory case.
+
+::: {.learn-case .home-plum}
+### Governance of AI
+
+**An organization introduces AI-assisted hiring.** How can it evaluate reliability, potential discrimination and the effectiveness of human oversight before relying on the system?
+:::
+
+::: {.learn-case .home-sage}
+### AI for Governance
+
+**A public agency uses AI to help review social benefit applications.** Could the tool improve processing while preserving fairness, accountability and opportunities to challenge decisions?
+
+
+#### The problem:
+
+Staff face a backlog of applications and must check documents against eligibility rules.
+
+
+#### A possible solution:
+
+An AI assistant could flag missing information and summarize documents for staff review, without independently deciding eligibility.
+
+
+#### How would we evaluate it?
+
+Compare processing time, error rates, missed eligible applicants and staff workload against the existing process. Examine outcomes across relevant groups and ensure that applicants can challenge decisions.
+
+
+#### What could go wrong?
+
+Incorrect summaries, privacy breaches or excessive reliance on recommendations could undermine the intended benefits. Human review alone is not proof that these risks are controlled.
+
+**Explore further:** [OECD AI Principles](https://oecd.ai/en/ai-principles) and [NIST AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/).
+:::
+
+| Question | Area to explore |
+|---|---|
+| What legal requirements apply? | Regulation and compliance |
+| What could go wrong? | Risk management |
+| Is the system reliable? | Technical evaluation |
+| Can we demonstrate safeguards work? | Assurance and auditing |
+| Are citizens receiving better outcomes? | Impact evaluation |
+| When should staff intervene? | Human–AI decision-making |
+
+
+
+<p class="quiet-note">An evolving introductory learning resource. Examples are illustrative and explanations will be reviewed as the Lab develops its understanding.</p>
+:::
