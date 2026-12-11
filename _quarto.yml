@@ -13,11 +13,33 @@ website:
     - text: Home
       href: index.qmd
     - text: Learn
-      href: learn.qmd
+      menu:
+      - text: Learning overview
+        href: learn.qmd
+      - text: Landscape
+        href: learn/landscape.qmd
+      - text: Real-world challenges
+        href: learn/challenges.qmd
+      - text: Glossary
+        href: learn/glossary.qmd
     - text: Projects
       href: projects.qmd
     - text: About
       href: about.qmd
+  sidebar:
+    - id: learning
+      title: Learning guide
+      style: docked
+      collapse-level: 2
+      contents:
+        - text: Learning overview
+          href: learn.qmd
+        - text: Landscape
+          href: learn/landscape.qmd
+        - text: Real-world challenges
+          href: learn/challenges.qmd
+        - text: Glossary
+          href: learn/glossary.qmd
   page-footer:
     left: AI Governance Lab · Independent Initiative
     right: © 2026 Caio Velasco
