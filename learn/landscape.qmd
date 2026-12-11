@@ -1,92 +1,101 @@
 ---
 title: "AI Governance Landscape"
+description: "A concise map of the disciplines, professional activities and practical applications of AI governance."
 css: ../styles.css
 page-layout: article
+sidebar: learning
 toc: true
+toc-depth: 2
 toc-location: right
 ---
 
-::: {.learn-page .learn-reader}
+::::: {.learn-page .learn-reader}
+::: {.reader-header}
 [← Learning overview](../learn.qmd){.learn-back}
 
-<div class="eyebrow">LANDSCAPE</div>
+<div class="eyebrow">LANDSCAPE · FIELD GUIDE</div>
 
-# Understand the field
+# Understanding the AI governance landscape
+
+A map of the field, its disciplines and the kinds of problems practitioners address.
+:::
 
 ## Two complementary domains
 
-The two pillars describe different purposes, not separate professions. Governance of AI addresses responsible development and use; AI for Governance applies AI to institutional challenges.
+The Lab distinguishes two purposes for working at the intersection of AI and governance.
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+### Governance of AI
+
+**Govern AI responsibly.**
+
+Develop rules, evaluate systems, manage risks and establish accountability.
+:::
+::: {.reader-panel .home-sage}
+### AI for Governance
+
+**Use AI to improve institutions.**
+
+Develop and evaluate applications for public services, policy analysis and organizational decisions.
+:::
+::::
+
+::: {.reader-note}
+**How to read this map**
+
+The pillars describe purposes, not separate professions. A single project may contribute to both. For example, an AI tool for public services also needs responsible governance.
+:::
+
+## The disciplines
+
+AI governance draws on overlapping fields. The following map is a working learning framework, not an official classification.
 
 | Discipline | Governance of AI | AI for Governance |
 |---|---|---|
 | Law & regulation | Accountability requirements | Lawful public-service use |
 | Public policy | Oversight policy | Policy implementation |
-| Technical AI governance | Safety tests | Reliable decision support |
+| Technical AI governance | Safety tests and monitoring | Reliable decision support |
 | Assurance & auditing | Evidence of safeguards | Institutional system review |
-| Economics & societal impacts | Externalities | Service outcomes |
-| Safety & security | AI hazards | Secure public services |
+| Economics & societal impacts | Measuring externalities | Evaluating service outcomes |
+| Safety & security | Mitigating AI hazards | Protecting public services |
 
-## A multidisciplinary field
+## Technical AI governance
 
-The following disciplines overlap and can contribute to both pillars. This is a learning map, not an official classification.
+<div class="eyebrow">DISCIPLINE SPOTLIGHT</div>
 
-:::: {.research-grid}
-::: {.research-card}
-### Law & regulation
+### What is it?
 
-How should rules govern the development and use of AI?
+Technical AI governance explores how technical methods and infrastructure can help institutions make and enforce decisions about AI. It connects engineering, evaluation and policy.
+
+### What does it look like in practice?
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**Governance of AI**
+
+Design tests to examine whether an AI system meets a safety requirement. Document the evidence and its limitations.
 :::
-::: {.research-card}
-### Public policy
+::: {.reader-panel .home-sage}
+**AI for Governance**
 
-How can institutions design, implement and evaluate AI-related policies?
-:::
-::: {.research-card}
-### Technical AI governance
-
-How can technical methods support effective governance?
-:::
-::: {.research-card}
-### Assurance & auditing
-
-How can evidence support justified confidence in AI systems and safeguards?
-:::
-::: {.research-card}
-### Economics & societal impacts
-
-Who benefits from AI, who bears its costs, and how can we investigate its effects?
-:::
-::: {.research-card}
-### Safety & security
-
-How can we identify and mitigate AI-related hazards and vulnerabilities?
+Design monitoring and evaluation mechanisms for an AI-assisted public service, so that institutions can detect errors and improve performance.
 :::
 ::::
 
-::: {.learn-example}
-<div class="eyebrow">DISCIPLINE SPOTLIGHT · 3-MINUTE INTRODUCTION</div>
+### What might practitioners produce?
 
-### Technical AI governance
+Evaluation protocols, monitoring tools, technical standards proposals or methods for documenting evidence. These are illustrative outputs, not a fixed definition of the profession.
 
+::: {.reader-note}
+**Further reading**
 
-#### What is it?
-
-Technical AI governance explores how technical methods and infrastructure can help institutions make and enforce decisions about AI. It connects engineering, evaluation and policy rather than treating them as separate activities.
-
-
-#### What does it look like in practice?
-
-A regulator or company may need to determine whether an AI system satisfies a safety requirement. Technical specialists can design tests, assess the quality of evidence, and communicate limitations to the people responsible for deciding whether and how to deploy it.
-
-
-#### What might practitioners produce?
-
-Evaluation protocols, monitoring tools, technical standards proposals or methods for documenting evidence. These are examples, not a fixed definition of the profession.
-
-**Explore further:** [NIST AI RMF — Measure](https://airc.nist.gov/airmf-resources/playbook/measure/).
+[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — a practical starting point for understanding risk measurement and management.
 :::
 
+::: {.reader-footer}
+[← Learning overview](../learn.qmd)
 
-
-<p class="quiet-note">An evolving introductory learning resource. Examples are illustrative and explanations will be reviewed as the Lab develops its understanding.</p>
+[Next: Real-world challenges →](challenges.qmd)
 :::
+:::::
