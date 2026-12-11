@@ -14,7 +14,7 @@ website:
       href: index.qmd
     - text: Learn
       href: learn.qmd
-    - text: Research & Projects
+    - text: Projects
       href: projects.qmd
     - text: About
       href: about.qmd
