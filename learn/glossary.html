@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.28">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="An evolving guide to essential AI governance terminology, responsible AI, assurance, safety, evaluation and public-sector innovation.">
+
+<title>AI Governance Glossary – AI Governance Lab</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-b719d3d4935f2b08311a76135e2bf442.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-b7109b98a98da440eb9f51712a5a2e9b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-DVYD0LK26Z"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DVYD0LK26Z', { 'anonymize_ip': true});
+</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">AI Governance Lab</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../learn.html" aria-current="page"> 
+<span class="menu-text">Learn</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../learn/glossary.html">Glossary</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../learn.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Learning overview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../learn/landscape.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Landscape</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../learn/challenges.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Real-world challenges</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../learn/glossary.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">AI Governance Glossary</h1>
+</div>
+
+<div>
+  <div class="description">
+    An evolving guide to essential AI governance terminology, responsible AI, assurance, safety, evaluation and public-sector innovation.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="learn-page learn-reader glossary-reader">
+<div class="reader-header">
+<p><a href="../learn.html" class="learn-back">← Learning overview</a></p>
+<div class="eyebrow">
+GLOSSARY · CONCEPT GUIDE
+</div>
+<section id="understanding-the-language-of-ai-governance" class="level1">
+<h1>Understanding the language of AI governance</h1>
+<p>A concise reference for the concepts, acronyms and technical language encountered in AI governance and institutional innovation.</p>
+<div class="reader-progress">
+<p><span class="reader-tag reader-tag-neutral">WORK IN PROGRESS</span></p>
+<p>These introductory definitions are working explanations, informed by institutional references. Terminology varies across disciplines and legal frameworks. This is a curated starting vocabulary, not a frequency ranking or a formal legal glossary.</p>
+</div>
+</section>
+</div>
+<section id="explore-the-vocabulary" class="level2">
+<h2 data-anchor-id="explore-the-vocabulary">Explore the vocabulary</h2>
+<p>Choose a conceptual family or jump directly to the detailed concept spotlights.</p>
+<nav class="glossary-index" aria-label="Glossary categories">
+<a href="#foundational-concepts"><strong>Foundational concepts</strong><span>5 terms →</span></a>
+<a href="#governance-and-risk"><strong>Governance and risk</strong><span>6 terms →</span></a>
+<a href="#evaluation-and-assurance"><strong>Evaluation and assurance</strong><span>6 terms →</span></a>
+<a href="#trustworthiness-and-system-properties"><strong>Trustworthiness and system properties</strong><span>8 terms →</span></a>
+<a href="#emerging-ai-terminology"><strong>Emerging AI terminology</strong><span>6 terms →</span></a>
+<a href="#ai-for-governance"><strong>AI for Governance</strong><span>6 terms →</span></a>
+</nav>
+</section>
+<section id="foundational-concepts" class="level2">
+<h2 data-anchor-id="foundational-concepts">Foundational concepts</h2>
+<div class="glossary-terms">
+<p><strong>AI governance</strong></p>
+<p>Rules, institutions, responsibilities and processes that shape AI development and use.</p>
+<p><strong>Responsible AI</strong></p>
+<p>Putting ethical, legal and societal responsibilities into practice when developing and using AI.</p>
+<p><strong>Trustworthy AI</strong></p>
+<p>AI whose relevant characteristics and supporting evidence justify confidence in its intended use.</p>
+<p><strong>AI ethics</strong></p>
+<p>Study of moral questions raised by AI, including fairness, rights and responsibility.</p>
+<p><strong>AI safety</strong></p>
+<p>Preventing or mitigating harm arising from AI systems and their use.</p>
+</div>
+</section>
+<section id="governance-and-risk" class="level2">
+<h2 data-anchor-id="governance-and-risk">Governance and risk</h2>
+<div class="glossary-terms">
+<p><strong>AI risk management</strong></p>
+<p>Identifying, assessing, treating and monitoring risks associated with AI throughout its lifecycle.</p>
+<p><strong>Human oversight</strong></p>
+<p>Human capacity and responsibility to supervise, intervene in or stop AI-assisted processes as appropriate.</p>
+<p><strong>Human-in-the-loop (HITL)</strong></p>
+<p>A design in which humans participate at specified points in an automated process; participation alone does not guarantee effective oversight.</p>
+<p><strong>Accountability</strong></p>
+<p>Assigning responsibility for decisions and outcomes and enabling actors to explain and answer for them.</p>
+<p><strong>Regulatory compliance</strong></p>
+<p>Meeting applicable legal and regulatory obligations.</p>
+<p><strong>AI impact assessment (AIA)</strong></p>
+<p>A structured examination of potential or actual consequences of an AI system for people, institutions or the environment.</p>
+</div>
+</section>
+<section id="evaluation-and-assurance" class="level2">
+<h2 data-anchor-id="evaluation-and-assurance">Evaluation and assurance</h2>
+<div class="glossary-terms">
+<p><strong>AI assurance</strong></p>
+<p>Activities that provide evidence supporting justified confidence in specified claims about an AI system.</p>
+<p><strong>AI evaluation</strong></p>
+<p>Systematic examination of a system or its use against defined criteria.</p>
+<p><strong>AI auditing</strong></p>
+<p>Systematic examination of an AI system, process or organization against specified criteria.</p>
+<p><strong>Benchmarking</strong></p>
+<p>Comparing performance against a standardized task, dataset, metric or reference.</p>
+<p><strong>Red teaming</strong></p>
+<p>Structured adversarial testing to uncover vulnerabilities, failures or harmful behavior.</p>
+<p><strong>Conformity assessment</strong></p>
+<p>Demonstrating whether specified requirements for a product, system or process are fulfilled.</p>
+</div>
+</section>
+<section id="trustworthiness-and-system-properties" class="level2">
+<h2 data-anchor-id="trustworthiness-and-system-properties">Trustworthiness and system properties</h2>
+<div class="glossary-terms">
+<p><strong>Explainability</strong></p>
+<p>The ability to provide understandable accounts of how or why an AI system produces results.</p>
+<p><strong>Interpretability</strong></p>
+<p>The extent to which a person can understand a system’s behavior or the meaning of its outputs; usage overlaps with explainability.</p>
+<p><strong>Transparency</strong></p>
+<p>Making relevant information about AI systems, decisions and processes accessible to appropriate audiences.</p>
+<p><strong>Fairness</strong></p>
+<p>Addressing unjustified differences in treatment or outcomes; the relevant criteria depend on context.</p>
+<p><strong>Bias</strong></p>
+<p>Systematic patterns that can distort outputs or produce unfair outcomes; not every statistical bias is harmful.</p>
+<p><strong>Robustness</strong></p>
+<p>Maintaining acceptable behavior when inputs or operating conditions vary.</p>
+<p><strong>Reliability</strong></p>
+<p>Consistently performing as intended under specified conditions.</p>
+<p><strong>AI security</strong></p>
+<p>Protecting AI systems and their data from unauthorized access, manipulation or disruption.</p>
+</div>
+</section>
+<section id="emerging-ai-terminology" class="level2">
+<h2 data-anchor-id="emerging-ai-terminology">Emerging AI terminology</h2>
+<div class="glossary-terms">
+<p><strong>Frontier AI</strong></p>
+<p>Highly capable AI near the leading edge of current development; the boundary changes over time.</p>
+<p><strong>General-purpose AI</strong></p>
+<p>AI designed for a wide range of tasks or applications; legal definitions may be more specific.</p>
+<p><strong>Foundation model</strong></p>
+<p>A broadly trained model that can be adapted to multiple downstream tasks.</p>
+<p><strong>AI alignment</strong></p>
+<p>Efforts to make AI behavior consistent with intended objectives, constraints or human values.</p>
+<p><strong>Systemic risk</strong></p>
+<p>Risk of widespread or interconnected harm extending beyond an individual system or deployment.</p>
+<p><strong>AI agent</strong></p>
+<p>An AI-enabled system that can take actions toward objectives, often using tools or interacting with an environment.</p>
+</div>
+</section>
+<section id="ai-for-governance" class="level2">
+<h2 data-anchor-id="ai-for-governance">AI for Governance</h2>
+<div class="glossary-terms">
+<p><strong>Digital governance</strong></p>
+<p>Use and oversight of digital technologies in institutional processes and public decision-making.</p>
+<p><strong>GovTech</strong></p>
+<p>Technology and innovation aimed at improving government operations and public services.</p>
+<p><strong>Regulatory technology (RegTech)</strong></p>
+<p>Technology supporting regulatory compliance, supervision or related processes.</p>
+<p><strong>Algorithmic decision-making</strong></p>
+<p>Use of algorithms to make or inform decisions affecting people or organizations.</p>
+<p><strong>Decision support system</strong></p>
+<p>A tool that provides information, analysis or recommendations to assist decision-makers.</p>
+<p><strong>Impact evaluation</strong></p>
+<p>Investigation of the effects attributable to an intervention, using a suitable comparison or causal research design.</p>
+</div>
+<div class="reader-spotlight-label">
+<span class="reader-tag">CONCEPT SPOTLIGHT</span>
+</div>
+</section>
+<section id="core-distinctions" class="level2 reader-spotlight-title">
+<h2 class="reader-spotlight-title" data-anchor-id="core-distinctions">AI governance, responsible AI and trustworthy AI</h2>
+<section id="how-do-they-relate" class="level3">
+<h3 data-anchor-id="how-do-they-relate">How do they relate?</h3>
+<div class="reader-split">
+<div class="reader-panel home-plum">
+<p><strong>AI governance</strong></p>
+<p>Who sets the rules, makes decisions and ensures accountability?</p>
+</div>
+<div class="reader-panel home-sage">
+<p><strong>Responsible AI</strong></p>
+<p>How are responsibilities translated into development and deployment practices?</p>
+</div>
+</div>
+<div class="reader-note">
+<p><strong>Trustworthy AI</strong></p>
+<p>What properties and evidence support justified confidence in the system? Safety, reliability, fairness, transparency and other characteristics may matter depending on its context.</p>
+</div>
+<p>AI safety focuses on preventing harm; risk management provides a structured way to identify and address risks. These concepts overlap rather than forming a strict hierarchy.</p>
+<div class="reader-spotlight-label">
+<span class="reader-tag">CONCEPT SPOTLIGHT</span>
+</div>
+</section>
+</section>
+<section id="ai-assurance" class="level2 reader-spotlight-title">
+<h2 class="reader-spotlight-title" data-anchor-id="ai-assurance">AI assurance</h2>
+<section id="why-does-it-matter" class="level3">
+<h3 data-anchor-id="why-does-it-matter">Why does it matter?</h3>
+<p>Claims about system reliability are not sufficient evidence. Assurance helps decision-makers examine whether confidence in specified claims is justified.</p>
+<div class="challenge-flow" aria-label="Claims, evidence, assessment, justified confidence">
+<div>Claims</div><span aria-hidden="true">→</span><div>Evidence</div><span aria-hidden="true">→</span><div>Assessment</div><span aria-hidden="true">→</span><div>Justified confidence</div>
+</div>
+<div class="reader-panel home-sage">
+<p><strong>Practical example · AI-assisted hiring</strong></p>
+<p>An employer might examine job-relevant performance, errors across relevant groups, human oversight and evidence limitations before deciding whether to rely on an AI screening system.</p>
+</div>
+</section>
+<section id="how-does-it-differ-from-evaluation-and-auditing" class="level3">
+<h3 data-anchor-id="how-does-it-differ-from-evaluation-and-auditing">How does it differ from evaluation and auditing?</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Concept</th>
+<th>Main purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Evaluation</td>
+<td>Examine performance or other characteristics against criteria.</td>
+</tr>
+<tr class="even">
+<td>Assurance</td>
+<td>Use evidence to support confidence in specified claims.</td>
+</tr>
+<tr class="odd">
+<td>Auditing</td>
+<td>Systematically examine a system or process against criteria.</td>
+</tr>
+</tbody>
+</table>
+<p>A successful evaluation does not establish that every relevant risk is controlled. Assurance is not automatically certification.</p>
+<div class="reader-spotlight-label">
+<span class="reader-tag">CONCEPT SPOTLIGHT</span>
+</div>
+</section>
+</section>
+<section id="ai-evaluation" class="level2 reader-spotlight-title">
+<h2 class="reader-spotlight-title" data-anchor-id="ai-evaluation">AI evaluation</h2>
+<section id="what-can-we-evaluate" class="level3">
+<h3 data-anchor-id="what-can-we-evaluate">What can we evaluate?</h3>
+<div class="reader-split">
+<div class="reader-panel home-plum">
+<p><strong>System performance</strong></p>
+<p>Accuracy, error patterns, robustness and behavior in relevant conditions.</p>
+</div>
+<div class="reader-panel home-sage">
+<p><strong>Real-world outcomes</strong></p>
+<p>Decision quality, processing time, workload and consequences for affected people.</p>
+</div>
+</div>
+<div class="reader-panel home-sage">
+<p><strong>Practical example · Public services</strong></p>
+<p>A public agency testing a document-review assistant could measure summary errors and compare application processing outcomes with the existing workflow. A suitable comparison design is necessary to attribute improvements to the assistant.</p>
+</div>
+<p>A strong benchmark score does not necessarily imply better real-world outcomes. See <a href="#ai-assurance">AI assurance</a> and <a href="../learn/challenges.html">real-world challenges</a>.</p>
+</section>
+</section>
+<section id="references-and-further-reading" class="level2">
+<h2 data-anchor-id="references-and-further-reading">References and further reading</h2>
+<ul>
+<li><a href="https://airc.nist.gov/glossary/">NIST — The Language of Trustworthy AI</a></li>
+<li><a href="https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/">NIST — AI Risks and Trustworthiness</a></li>
+<li><a href="https://oecd.ai/en/ai-principles">OECD — AI Principles</a></li>
+<li><a href="https://www.gov.uk/government/publications/introduction-to-ai-assurance/introduction-to-ai-assurance">UK Government — Introduction to AI assurance</a></li>
+<li><a href="https://www.gov.uk/guidance/portfolio-of-ai-assurance-techniques">UK Government — Portfolio of AI assurance techniques</a></li>
+</ul>
+<p>The definitions are original introductory summaries, not quotations or official definitions attributed to these organizations.</p>
+<div class="reader-footer">
+<p><a href="../learn.html">← Learning overview</a></p>
+<p><a href="../learn/landscape.html">Landscape</a></p>
+<p><a href="../learn/challenges.html">Real-world challenges</a></p>
+</div>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/aigovernancelab\.org");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>AI Governance Lab · Independent Initiative</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>© 2026 Caio Velasco</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
