@@ -41,9 +41,7 @@ Two complementary pillars, one problem-driven approach.
   </div>
   </div>
   <div class="framework-stem" aria-hidden="true"></div>
-  <div class="home-outputs"><h3>Practical contributions</h3><div class="home-output-grid"><span>Knowledge resources</span><span>Research &amp; policy insights</span><span>Tools &amp; applications</span><span>Evaluation methods</span></div></div>
-  <div class="framework-stem" aria-hidden="true"></div>
-  <div class="home-root"><strong>Real-world impact</strong><span>Governments · Companies · International organizations · Society</span></div>
+  <div class="home-root"><strong>Towards Real-World Impact</strong><span>Governments · Companies · International organizations · Society</span></div>
 </section>
 ```
 
