@@ -28,222 +28,138 @@
     "text": "Connecting Research and Implementation\nA research question may lead to a policy analysis, an empirical evaluation, a prototype, or a collaboration with another institution. Methods and deliverables should follow the problem rather than a fixed development lifecycle.\nThe Lab draws on AI, machine learning, statistics, econometrics, causal inference, economics, public policy, decision science, and software engineering. Methods should follow the questions being investigated.\nReturn to Research & Projects →\n\nAll use cases are hypothetical examples, not commissioned work or existing deployments. Research topics and possible collaborations remain open to refinement."
   },
   {
-    "objectID": "projects/impact-self-assessment/index.html",
-    "href": "projects/impact-self-assessment/index.html",
-    "title": "AI Impact Self-Assessment",
+    "objectID": "projects/navigating-global-ai-governance/index.html",
+    "href": "projects/navigating-global-ai-governance/index.html",
+    "title": "Navigating Global AI Governance",
     "section": "",
-    "text": "Governance of AI\n  AI for Governance\n  Public Administration\n  Regulated Industries"
+    "text": "← Projects\n\n\nEXPLORATORY INITIATIVEGOVERNANCE OF AI\n\n\n\nUnderstanding institutions, mechanisms and pathways for participation.\nExploring how the international AI governance ecosystem can become more accessible, understandable and participatory.\n\n\n\n\nThis initiative grew out of a practical experience: while transitioning into AI governance, the Lab’s founder found that identifying relevant institutions, understanding their mandates and discovering opportunities to contribute required considerable effort, even with a background in engineering, public policy and data science.\nThat individual experience raises a broader question worth investigating. It is a starting point for inquiry, not evidence that other stakeholders experience the same barriers.\n\n\n\nThe international AI governance ecosystem brings together institutions, initiatives and participation mechanisms with different purposes, audiences and responsibilities. Understanding how to navigate them may be particularly challenging for individuals and organizations outside established institutional networks.\n\nWho does what, and how do institutions relate?\nWhere can stakeholders find and understand relevant information?\nHow can stakeholders move from understanding to engagement?\n\n\n\nPRELIMINARY HYPOTHESIS\n\nInstitutional and informational complexity may itself constitute a barrier to meaningful stakeholder participation, particularly for those with limited resources or established networks.\nThis is a hypothesis, not an established empirical finding.\n\n\nPOSSIBLE MECHANISM · TO BE INVESTIGATED\nInstitutional complexity→Navigation costs→Participation barriers→Unequal opportunities to contribute\nResources, language, eligibility, accessibility and institutional power may also shape participation. The relationships above have not been tested.\n\n\n\nCENTRAL QUESTION\n\n\n\n\n\n\n\n\nFour complementary areas guide the exploration. The outputs are possibilities, not commitments.\n\nUnderstanding and navigating the ecosystem\n\n\nWho does what?Mandates, authority, responsibilities and relationships.Possible outputInstitutional map or directory.\nHow does it work?Clear explanations of mechanisms, concepts and governance processes.Possible outputEducational resources and guides.\nHow can I contribute?Opportunities, eligibility, engagement mechanisms and practical guidance.Possible outputStakeholder participation navigator.\nWhat actually helps?Investigate barriers, understand stakeholder needs and evaluate interventions.Possible outputResearch and policy recommendations.\n\n\nTowards more accessible and meaningful participation\n\n\n\n\nAn illustrative stakeholder journey: an independent professional or emerging organization wants to contribute to international AI governance but does not know where to start.\n\nWhere do I begin?Identify interests, goals and relevant governance questions.\n↓\nUnderstand & navigateDiscover relevant institutions, understand mandates and identify ways to engage.\n↓\n\nConsultations & dialogues →\nPolicy knowledge & networks →\nPartnerships Hub & initiatives →\n\n↓\nTowards meaningful engagement through existing mechanisms\n\n\nIllustrative pathway with selected external starting points, not an operational navigator or an assessment of eligibility. Participation depends on the requirements of each mechanism.\n\n\n\n\n\nWhere do stakeholders experience difficulty when identifying relevant institutions and participation mechanisms?\nWhich barriers arise from information complexity, and which reflect other constraints such as resources, language or eligibility?\nCan clearer navigation resources reduce search effort and improve stakeholders’ ability to identify appropriate engagement opportunities?\nHow could potential interventions be evaluated without assuming that easier navigation necessarily leads to meaningful influence?\n\n\n\n\nThe project seeks to complement existing resources, not duplicate them. A first step is to investigate their scope, audiences and practical accessibility.\n\n\n\nInitiative\nRelevance to this exploration\n\n\n\n\nUN AI Dialogue Partnerships Hub\nInitiatives, commitments and partnerships connected to the Global Dialogue.\n\n\nAI Governance for Humanity Lab\nInternational cooperation, interoperability and inclusive participation.\n\n\nGlobal Partners Digital\nExisting landscape mapping and stakeholder engagement resources.\n\n\nOECD AI Policy Observatory\nAI policy information, initiatives and international cooperation.\n\n\nUNESCO Global AI Ethics and Governance Observatory\nAI ethics and governance knowledge resources.\n\n\n\n\nSelected starting points for a preliminary review. This is not a comprehensive inventory or a verified claim of an unmet need.\n\n\n\n\nThe United Nations stakeholder consultation on 17 December 2026, ahead of the 2027 Global Dialogue on AI Governance, provides a timely context for exploring three preliminary policy ideas:\n\n\n\nAccessible institutional maps, clear mandates and connections to existing resources.\n\n\n\nClear guidance on opportunities, eligibility and mechanisms for contribution.\n\n\n\nExplore how existing mechanisms, including the Partnerships Hub, could support knowledge exchange between annual meetings.\n\n\nOfficial 2027 stakeholder consultation information →\nThese are exploratory ideas, not formal submissions or recommendations adopted by the United Nations.\n\n\nEXPLORATION & PROBLEM DEFINITION\n\n\n\nThe initial work is to review existing initiatives, clarify stakeholder needs and investigate opportunities for complementary contributions. A small institutional map or navigation prototype may follow if the exploration justifies it.\nNo empirical research, validated intervention or complete navigation tool has yet been delivered.\n\n\n\nIndependent initiative of AI Governance Lab · December 2026. No affiliation, endorsement or partnership with the United Nations or the organizations mentioned is implied.\n\n← Back to projects"
   },
   {
-    "objectID": "projects/impact-self-assessment/index.html#workflow",
-    "href": "projects/impact-self-assessment/index.html#workflow",
-    "title": "AI Impact Self-Assessment",
-    "section": "An illustrative self-assessment journey",
-    "text": "An illustrative self-assessment journey\n\nAn illustrative organizational user journey, not a replacement for any framework’s formal assessment process. AI could assist with organizing and reviewing information at each stage; users validate its suggestions and retain control of the conclusions.\n\n\n\n\n01SCOPE\n\n\nDescribe your AI system\n\n\nDescribe the deployed system, its users, and its claimed societal or environmental benefits. A human confirms the scope before proceeding.\n\n\nSystem · Users · Intended benefits\n\n\n\n↓\n\n\n\n02EVIDENCE\n\n\nGather supporting evidence\n\n\nUpload documentation and gather stakeholder input. AI could organize sources and suggest missing information; people verify the record.\n\n\nDocumentation · Stakeholders · Evidence\n\n\n\n↓\n\n\n\n03ASSESSMENT\n\n\nAssess its potential impacts\n\n\nUse framework-based questions on impact, governance, human rights, and social, environmental and economic sustainability. AI could help navigate questions; humans assess the evidence.\n\n\nBenefits · Harms · Trade-offs\n\n\n\n↓\n\n\n\n04FINDINGS\n\n\nIdentify risks and evidence gaps\n\n\nAI could flag unsupported claims, inconsistencies and missing perspectives. Reviewers check those flags and identify unresolved harms and trade-offs.\n\n\nUncertainty · Missing evidence · Risks\n\n\n\n↓\n\n\n\n05OUTPUT\n\n\nReceive your assessment summary\n\n\nReview an AI-assisted draft of provisional findings, evidence gaps and next steps. Human approval and possible independent review remain necessary.\n\n\nImpact snapshot · Priorities · External review"
+    "objectID": "projects/navigating-global-ai-governance/index.html#motivation",
+    "href": "projects/navigating-global-ai-governance/index.html#motivation",
+    "title": "Navigating Global AI Governance",
+    "section": "",
+    "text": "This initiative grew out of a practical experience: while transitioning into AI governance, the Lab’s founder found that identifying relevant institutions, understanding their mandates and discovering opportunities to contribute required considerable effort, even with a background in engineering, public policy and data science.\nThat individual experience raises a broader question worth investigating. It is a starting point for inquiry, not evidence that other stakeholders experience the same barriers."
   },
   {
-    "objectID": "projects/impact-self-assessment/index.html#what-comes-out-of-it",
-    "href": "projects/impact-self-assessment/index.html#what-comes-out-of-it",
-    "title": "AI Impact Self-Assessment",
-    "section": "What comes out of it?",
-    "text": "What comes out of it?\n\nNot a certificate that an AI system is “good,” but a clearer starting point for responsible decisions.\n\n\n\n\nOUTPUT 01\n\n\nProvisional impact profile\n\n\nA human-reviewed, provisional account of intended benefits, documented effects, possible harms, and open questions.\n\n\n\n\nOUTPUT 02\n\n\nEvidence & perspective gaps\n\n\nPotentially AI-flagged gaps and inconsistencies, linked to sources for human verification.\n\n\n\n\nOUTPUT 03\n\n\nNext-step roadmap\n\n\nSuggested actions for evidence collection, safeguards, stakeholder engagement, and independent evaluation, confirmed by people.\n\n\n\n\n\n↗\n\n\nWhy independent perspectives still matter\nAn organization assessing its own system may overlook harms or overstate benefits. AI-generated suggestions can also be incomplete or misleading. This proposed tool is a preparatory and reflective aid, not a certification or substitute for independent assessment. Human reviewers must check evidence, consider affected stakeholders, and make normative judgments. Rigorous frameworks such as HIIG’s Impact AI Method additionally rely on interviews, qualitative analysis, and external involvement."
+    "objectID": "projects/navigating-global-ai-governance/index.html#the-problem",
+    "href": "projects/navigating-global-ai-governance/index.html#the-problem",
+    "title": "Navigating Global AI Governance",
+    "section": "",
+    "text": "The international AI governance ecosystem brings together institutions, initiatives and participation mechanisms with different purposes, audiences and responsibilities. Understanding how to navigate them may be particularly challenging for individuals and organizations outside established institutional networks.\n\nWho does what, and how do institutions relate?\nWhere can stakeholders find and understand relevant information?\nHow can stakeholders move from understanding to engagement?\n\n\n\nPRELIMINARY HYPOTHESIS\n\nInstitutional and informational complexity may itself constitute a barrier to meaningful stakeholder participation, particularly for those with limited resources or established networks.\nThis is a hypothesis, not an established empirical finding.\n\n\nPOSSIBLE MECHANISM · TO BE INVESTIGATED\nInstitutional complexity→Navigation costs→Participation barriers→Unequal opportunities to contribute\nResources, language, eligibility, accessibility and institutional power may also shape participation. The relationships above have not been tested.\n\n\n\nCENTRAL QUESTION"
   },
   {
-    "objectID": "projects/impact-self-assessment/index.html#framework",
-    "href": "projects/impact-self-assessment/index.html#framework",
-    "title": "AI Impact Self-Assessment",
-    "section": "Towards an Integrated AI Impact Assessment Framework",
-    "text": "Towards an Integrated AI Impact Assessment Framework\n\nThe five-step self-assessment above illustrates one component of a broader research agenda. I am interested in developing an AI-assisted platform across three complementary pillars, with human oversight and independent perspectives throughout.\n\n\n\n\nPOTENTIAL RESEARCH PLATFORM\n\n\nAI-assisted impact assessment\n\n\nFramework-informed · Evidence-oriented · Human-in-the-loop\n\n\n\n\n01 · STRUCTURED ASSESSMENT Evidence & stakeholder perspectives Framework-guided review of documentation, interviews, governance, and potential harms (e.g., HIIG’s Impact AI Method). What do we know and how credible is the evidence?\n\n\n02 · QUANTITATIVE Data & causal evaluation Operational and observational data, descriptive statistics, experiments, and causal designs when appropriate. Did deploying the AI system cause a change in outcomes?\n\n\n03 · INSTITUTIONAL Use & accountability Human review, institutional adoption, governance, and decisions informed by findings. Does the assessment improve decisions and accountability?"
+    "objectID": "projects/navigating-global-ai-governance/index.html#four-areas-of-contribution",
+    "href": "projects/navigating-global-ai-governance/index.html#four-areas-of-contribution",
+    "title": "Navigating Global AI Governance",
+    "section": "",
+    "text": "Four complementary areas guide the exploration. The outputs are possibilities, not commitments.\n\nUnderstanding and navigating the ecosystem\n\n\nWho does what?Mandates, authority, responsibilities and relationships.Possible outputInstitutional map or directory.\nHow does it work?Clear explanations of mechanisms, concepts and governance processes.Possible outputEducational resources and guides.\nHow can I contribute?Opportunities, eligibility, engagement mechanisms and practical guidance.Possible outputStakeholder participation navigator.\nWhat actually helps?Investigate barriers, understand stakeholder needs and evaluate interventions.Possible outputResearch and policy recommendations.\n\n\nTowards more accessible and meaningful participation"
   },
   {
-    "objectID": "projects/impact-self-assessment/index.html#about",
-    "href": "projects/impact-self-assessment/index.html#about",
-    "title": "AI Impact Self-Assessment",
+    "objectID": "projects/navigating-global-ai-governance/index.html#what-could-this-look-like-in-practice",
+    "href": "projects/navigating-global-ai-governance/index.html#what-could-this-look-like-in-practice",
+    "title": "Navigating Global AI Governance",
+    "section": "",
+    "text": "An illustrative stakeholder journey: an independent professional or emerging organization wants to contribute to international AI governance but does not know where to start.\n\nWhere do I begin?Identify interests, goals and relevant governance questions.\n↓\nUnderstand & navigateDiscover relevant institutions, understand mandates and identify ways to engage.\n↓\n\nConsultations & dialogues →\nPolicy knowledge & networks →\nPartnerships Hub & initiatives →\n\n↓\nTowards meaningful engagement through existing mechanisms\n\n\nIllustrative pathway with selected external starting points, not an operational navigator or an assessment of eligibility. Participation depends on the requirements of each mechanism."
+  },
+  {
+    "objectID": "projects/navigating-global-ai-governance/index.html#questions-for-investigation",
+    "href": "projects/navigating-global-ai-governance/index.html#questions-for-investigation",
+    "title": "Navigating Global AI Governance",
+    "section": "",
+    "text": "Where do stakeholders experience difficulty when identifying relevant institutions and participation mechanisms?\nWhich barriers arise from information complexity, and which reflect other constraints such as resources, language or eligibility?\nCan clearer navigation resources reduce search effort and improve stakeholders’ ability to identify appropriate engagement opportunities?\nHow could potential interventions be evaluated without assuming that easier navigation necessarily leads to meaningful influence?"
+  },
+  {
+    "objectID": "projects/navigating-global-ai-governance/index.html#building-on-existing-work",
+    "href": "projects/navigating-global-ai-governance/index.html#building-on-existing-work",
+    "title": "Navigating Global AI Governance",
+    "section": "",
+    "text": "The project seeks to complement existing resources, not duplicate them. A first step is to investigate their scope, audiences and practical accessibility.\n\n\n\nInitiative\nRelevance to this exploration\n\n\n\n\nUN AI Dialogue Partnerships Hub\nInitiatives, commitments and partnerships connected to the Global Dialogue.\n\n\nAI Governance for Humanity Lab\nInternational cooperation, interoperability and inclusive participation.\n\n\nGlobal Partners Digital\nExisting landscape mapping and stakeholder engagement resources.\n\n\nOECD AI Policy Observatory\nAI policy information, initiatives and international cooperation.\n\n\nUNESCO Global AI Ethics and Governance Observatory\nAI ethics and governance knowledge resources.\n\n\n\n\nSelected starting points for a preliminary review. This is not a comprehensive inventory or a verified claim of an unmet need."
+  },
+  {
+    "objectID": "projects/navigating-global-ai-governance/index.html#connecting-with-the-global-dialogue",
+    "href": "projects/navigating-global-ai-governance/index.html#connecting-with-the-global-dialogue",
+    "title": "Navigating Global AI Governance",
+    "section": "",
+    "text": "The United Nations stakeholder consultation on 17 December 2026, ahead of the 2027 Global Dialogue on AI Governance, provides a timely context for exploring three preliminary policy ideas:\n\n\n\nAccessible institutional maps, clear mandates and connections to existing resources.\n\n\n\nClear guidance on opportunities, eligibility and mechanisms for contribution.\n\n\n\nExplore how existing mechanisms, including the Partnerships Hub, could support knowledge exchange between annual meetings.\n\n\nOfficial 2027 stakeholder consultation information →\nThese are exploratory ideas, not formal submissions or recommendations adopted by the United Nations.\n\n\nEXPLORATION & PROBLEM DEFINITION\n\n\n\nThe initial work is to review existing initiatives, clarify stakeholder needs and investigate opportunities for complementary contributions. A small institutional map or navigation prototype may follow if the exploration justifies it.\nNo empirical research, validated intervention or complete navigation tool has yet been delivered.\n\n\n\nIndependent initiative of AI Governance Lab · December 2026. No affiliation, endorsement or partnership with the United Nations or the organizations mentioned is implied.\n\n← Back to projects"
+  },
+  {
+    "objectID": "projects/navigating-global-ai-governance/index.html#current-stage",
+    "href": "projects/navigating-global-ai-governance/index.html#current-stage",
+    "title": "Navigating Global AI Governance",
+    "section": "",
+    "text": "The initial work is to review existing initiatives, clarify stakeholder needs and investigate opportunities for complementary contributions. A small institutional map or navigation prototype may follow if the exploration justifies it.\nNo empirical research, validated intervention or complete navigation tool has yet been delivered."
+  },
+  {
+    "objectID": "projects/frontier-ai-risk-governance/index.html",
+    "href": "projects/frontier-ai-risk-governance/index.html",
+    "title": "Frontier AI Risk Governance",
+    "section": "",
+    "text": "Governance of AI\n  Frontier AI\n  Risk & Regulation"
+  },
+  {
+    "objectID": "projects/frontier-ai-risk-governance/index.html#case-study",
+    "href": "projects/frontier-ai-risk-governance/index.html#case-study",
+    "title": "Frontier AI Risk Governance",
+    "section": "Policy case: Evaluating dangerous cyber capabilities",
+    "text": "Policy case: Evaluating dangerous cyber capabilities\n\nHypothetical illustration, not a real model assessment. Consider a frontier model whose developer reports that it passed internal safety evaluations relating to potentially dangerous cyber capabilities. How useful is that statement to an authority considering systemic risks?\n\n\n\n\nILLUSTRATIVE CLAIM\n\n\n“Our frontier AI model passed its safety evaluations.”\n\n\nWhat would an EU decision-maker need to know before relying on that claim?\n\n\n\n\n01 · EVIDENCE What was actually tested? Which cyber-related capabilities were evaluated? Were tests adversarial and independently scrutinized? What tasks, access, safeguards, and model versions were covered? What failures or limits were disclosed? “Passed” is not meaningful without a documented scope and criteria.\n\n\n02 · INFERENCE What can we conclude? How closely do test conditions resemble plausible misuse or deployment scenarios? Could access to tools, user adaptation, or later model changes alter the risk? Which uncertainties remain? Capability findings do not directly quantify real-world likelihood or harm.\n\n\n03 · POLICY What action is justified? Depending on the evidence, should the relevant authority seek further documentation, examine mitigation measures, request additional evaluation, or consider other oversight steps within its legal powers? Responses should reflect risk, uncertainty, proportionality, and legal authority.\n\n\n\n\nWhy this matters in Europe:\n\nThe EU AI Act, Article 55, already requires providers of general-purpose AI models with systemic risk to evaluate their models, assess and mitigate risks, report serious incidents, and ensure appropriate cybersecurity protection.\n\nBut an important question remains: How can evidence from AI safety evaluations better support the implementation and supervision of these requirements?\nPotential policy output:\n\nA short policy brief examining what current safety evaluations reveal, what information may be missing, and how European policymakers could use this evidence to improve oversight."
+  },
+  {
+    "objectID": "projects/frontier-ai-risk-governance/index.html#questions",
+    "href": "projects/frontier-ai-risk-governance/index.html#questions",
+    "title": "Frontier AI Risk Governance",
+    "section": "A framework for policy-relevant evidence",
+    "text": "A framework for policy-relevant evidence\n\nThree questions connect AI safety evidence to accountable European governance. The framework is deliberately decision-oriented rather than a comprehensive technical evaluation methodology.\n\n\n\n\n01EVIDENCE QUALITY\n\n\nCan we assess the evaluation claim?\n\n\nExamine test scope, methods, provenance, independence, disclosed limitations, and whether a claim is supported by the underlying evidence.\n\n\nScope · Transparency · Independence · Reproducibility\n\n\n\n↓\n\n\n\n02RISK INTERPRETATION\n\n\nWhat does the result imply about risk?\n\n\nDistinguish measured capabilities from misuse scenarios and broader systemic risk. Consider external validity, uncertainty, protective measures, and missing information.\n\n\nCapability vs. risk · Generalizability · Uncertainty\n\n\n\n↓\n\n\n\n03POLICY RESPONSE\n\n\nWhat should authorities consider doing?\n\n\nIdentify feasible reporting improvements, review questions, and possible follow-up measures, distinguishing existing legal requirements from new policy proposals.\n\n\nInstitutional authority · Proportionality · Accountability"
+  },
+  {
+    "objectID": "projects/frontier-ai-risk-governance/index.html#workflow",
+    "href": "projects/frontier-ai-risk-governance/index.html#workflow",
+    "title": "Frontier AI Risk Governance",
+    "section": "Proposed approach",
+    "text": "Proposed approach\n\nA bounded desk-based policy project using public sources. Any empirical comparison would depend on available, sufficiently comparable material.\n\n\n\n\nSTEP 01\n\n\nMap existing duties\n\n\nSummarize relevant EU requirements and guidance for general-purpose AI models with systemic risk, focusing on evaluation, risk management, and oversight.\n\n\n\n\nSTEP 02\n\n\nReview public evidence\n\n\nCompare a small, clearly selected set of public safety evaluation documents. Record what is reported, what remains unknown, and which claims can be supported.\n\n\n\n\nSTEP 03\n\n\nDevelop policy options\n\n\nIdentify practical improvements to decision-relevant reporting or scrutiny; distinguish feasible proposals from legal duties and note trade-offs.\n\n\n\n\n\n↗\n\n\nScope and research integrity\nThis is a proposed policy exercise. No model testing, independent audit, interviews, original data collection, or empirical validation has been completed. A cyber-capability test does not by itself establish the probability of harm. Examples are hypothetical; recommendations would require source review and attention to confidentiality, legal powers, and institutional feasibility."
+  },
+  {
+    "objectID": "projects/frontier-ai-risk-governance/index.html#output",
+    "href": "projects/frontier-ai-risk-governance/index.html#output",
+    "title": "Frontier AI Risk Governance",
+    "section": "Potential Policy Contribution: a European policy brief",
+    "text": "Potential Policy Contribution: a European policy brief\n\n\nPROPOSED DELIVERABLE\n\n\nWorking title: Making Frontier AI Safety Evaluations Decision-Useful for European Policymakers\nA concise policy brief would examine how public reporting on frontier AI evaluations can better support oversight of models with potential systemic risks. It would explain a specific evidence-to-decision gap, assess relevant European institutional and legal context, and propose a limited number of actionable improvements-with trade-offs and uncertainties made explicit.\nA small evidence matrix could support the brief by tracing each documented claim to its source, limitations, and policy relevance. The brief - not a software platform or a completed research study - would be the principal proposed output."
+  },
+  {
+    "objectID": "projects/frontier-ai-risk-governance/index.html#references",
+    "href": "projects/frontier-ai-risk-governance/index.html#references",
+    "title": "Frontier AI Risk Governance",
+    "section": "Starting references",
+    "text": "Starting references\n\nEU AI Act - Article 55: additional obligations for GPAI models with systemic risk\nEuropean Commission - When is a general-purpose AI model one with systemic risk?\nEU AI Act - consolidated legal text (EUR-Lex)\nTalos Network - Talos Fellowship (programme context; no institutional association)\n\nThese are starting points, not a claim of exhaustive legal or empirical review."
+  },
+  {
+    "objectID": "projects/frontier-ai-risk-governance/index.html#about",
+    "href": "projects/frontier-ai-risk-governance/index.html#about",
+    "title": "Frontier AI Risk Governance",
     "section": "About me",
-    "text": "About me\n\n\n\n\n\nCaio Velasco · Data Science · Economics & Public Policy\nI am a Brazilian mechanical engineer (UFRJ) with a Master’s in Economics & Public Policy from UCLA (Lemann Foundation scholarship). I have worked internationally in data science, applied econometrics, machine learning, and data engineering, building production data platforms and collaborating with technical and business teams across the US, Europe, and Brazil.\nMy academic path has also been supported by recognition from UCLA, Lemann Foundation, General Electric Foundation, Yale University, and the Club of Rome.\nI am exploring research opportunities at the intersection of AI, societal impact, and evidence-based public policy.\n\n\n\nBACKGROUND & LINKS\n\nLinkedIn ↗\n\nEngineering · Empirical Research · Applied AI\n\n\n\n\nHIIG’s interest in future organizational self-assessment is a welcome coincidence with my interest in AI-assisted tools and applied AI governance.\nThis page presents my own exploratory user journey, developed in connection with an application to the Impact AI Fellowship 2027. It is not a functioning AI assessment system, has not been empirically validated, and has not been commissioned or endorsed by HIIG. No real AI system has been assessed here.\n© 2026 Caio Velasco. Original concept, writing, and design. HIIG’s Impact AI Method remains the work of its respective authors and institutions."
+    "text": "About me\n\n\n\n\n\nCaio Velasco · Data Science · Economics & Public Policy\nI am a Brazilian and Spanish citizen with a degree in Mechanical Engineering from UFRJ and a Master of Public Policy from UCLA (Lemann Foundation scholar). I have international experience in data science, applied econometrics, and machine learning, combining quantitative analysis with communicating technical findings to non-technical audiences.\nMy academic and professional journey has included scholarships, awards, and opportunities associated with UCLA, the Lemann Foundation, the General Electric Foundation, Yale University, and the Club of Rome.\nMy policy interest: Applying my technical and public policy background to frontier AI safety and European governance, particularly how institutions evaluate evidence and make decisions under uncertainty. This project reflects my interest in pursuing a long-term career in AI policy.\n\n\n\nBACKGROUND & LINKS\n\nLinkedIn ↗\n\nQuantitative Analysis · Public Policy · European AI Governance\n\n\n\n\nIndependent, exploratory policy concept by Caio Velasco. Not a functioning assessment tool, completed study, legal opinion, or official evaluation. Not affiliated with, endorsed by, or submitted on behalf of Talos Network, the EU AI Office, or any other institution. Proposed methods and outputs remain subject to refinement.\n© 2026 Caio Velasco."
   },
   {
-    "objectID": "projects/ai-claims-to-evidence/index.html",
-    "href": "projects/ai-claims-to-evidence/index.html",
-    "title": "From AI Claims to Evidence",
+    "objectID": "learn.html",
+    "href": "learn.html",
+    "title": "Learn AI Governance",
     "section": "",
-    "text": "Governance of AI\n  Employment & Recruitment"
-  },
-  {
-    "objectID": "projects/ai-claims-to-evidence/index.html#case-study",
-    "href": "projects/ai-claims-to-evidence/index.html#case-study",
-    "title": "From AI Claims to Evidence",
-    "section": "Research case study: Can AI make hiring fairer?",
-    "text": "Research case study: Can AI make hiring fairer?\n\nOne possible research direction. AI-assisted recruitment is a useful test case because AI developers (such as companies providing automated CV screening and candidate-ranking tools) may claim that their systems make hiring fairer, while applicants, employers, and regulators need to know whether the evidence supports those claims.\n\n\n\n\nILLUSTRATIVE CLAIM\n\n\n“Our AI system reduces discrimination in hiring.”\n\n\nWhat would we need to know before relying on this claim?\n\n\n\n\n01 · EVIDENCE What was actually measured? Suppose a vendor reports 90% prediction accuracy and a completed bias audit. We would ask: accuracy on which applicants, against which labels, with what subgroup results, and under what testing conditions? A performance score alone does not establish fairer hiring.\n\n\n02 · INFERENCE Does the evidence support the claim? Were error rates and selection outcomes compared across relevant groups? Is the sample representative of actual applicants? To claim the system reduces discrimination, what credible comparison with hiring without the system is available? Association, prediction, and causal impact are different.\n\n\n03 · GOVERNANCE What should decision-makers do? Should an employer request more documentation, commission an independent audit, pilot the tool with safeguards, monitor outcomes, or avoid deployment until the evidence improves? The evidentiary standard should match the decision and stakes.\n\n\n\n\nWhy this matters in practice: Governments are already confronting these questions.\n\nIn the UK, official guidance discusses evidence of bias audits, while the Information Commissioner’s Office has investigated AI recruitment tools.\nIn the US, New York City’s Local Law 144 requires bias audits and public summaries of their results for covered automated employment decision tools.\nMeanwhile, the EU AI Act classifies certain AI systems used in recruitment as high-risk, establishing additional requirements for their providers and deployers.\n\nThese examples raise a common research question: What evidence is sufficient to demonstrate that an AI system is fair, reliable, and suitable for real-world use?\nPotential research output:\n\nA comparative study of publicly documented claims about fairness in AI-assisted recruitment, examining the evidence used to support them, the strength of the conclusions that can be drawn, and the implications for governance.\nThe study could produce a structured evidence matrix and a policy paper identifying gaps in current evaluation practices and recommending ways to improve transparency, accountability, and regulatory oversight."
-  },
-  {
-    "objectID": "projects/ai-claims-to-evidence/index.html#questions",
-    "href": "projects/ai-claims-to-evidence/index.html#questions",
-    "title": "From AI Claims to Evidence",
-    "section": "How the Research Project Approaches the Problem",
-    "text": "How the Research Project Approaches the Problem\n\nThis project is built around three interconnected questions: how to assess the credibility of evidence about AI systems, determine what conclusions it supports, and translate those findings into informed governance decisions.\n\n\n\n\n01EVIDENCE QUALITY\n\n\nWhat makes AI governance evidence credible?\n\n\nHow should decision-makers assess the provenance, independence, limitations, and reproducibility of developer claims, evaluations, audits, and incident reports? Which claims are actually supported?\n\n\nSources · Incentives · Validation · Uncertainty\n\n\n\n↓\n\n\n\n02MEASUREMENT\n\n\nWhat do evaluations tell us about real-world outcomes?\n\n\nUnder what assumptions do benchmark results, pre-deployment tests, monitoring data, and observed incidents generalize to real-world risks or benefits? Where could statistical or causal methods improve inference?\n\n\nExternal validity · Measurement · Causal identification\n\n\n\n↓\n\n\n\n03GOVERNANCE\n\n\nWhen should evidence change a governance decision?\n\n\nWhat evidence thresholds and escalation procedures could inform deployment, monitoring, disclosure, independent evaluation, or regulatory intervention? How should institutions act when uncertainty remains substantial?\n\n\nDecision thresholds · Accountability · Trade-offs"
-  },
-  {
-    "objectID": "projects/ai-claims-to-evidence/index.html#workflow",
-    "href": "projects/ai-claims-to-evidence/index.html#workflow",
-    "title": "From AI Claims to Evidence",
-    "section": "How We Investigate These Questions",
-    "text": "How We Investigate These Questions\n\nThis project combines policy research, comparative case studies, and quantitative analysis to examine how AI-related claims are supported by evidence and how that evidence can inform governance decisions.\n\n\n\n\nMETHOD 01\n\n\nMap evidence requirements\n\n\nCompare public evaluation, assurance, and governance approaches; identify which decisions they support and what information they require.\n\n\n\n\nMETHOD 02\n\n\nAnalyze selected cases\n\n\nTrace claims to underlying evidence in a small, transparent sample; code gaps, uncertainty, incentives, and limitations. Interviews are optional and subject to access.\n\n\n\n\nMETHOD 03\n\n\nTest decision implications\n\n\nDevelop a decision-focused comparison of evidence thresholds or review triggers; use quantitative analysis only where justified by the available evidence.\n\n\n\n\n\n↗\n\n\nResearch integrity and limits\nA model-generated summary is not independent verification. An audit is not necessarily evidence of real-world safety, and an observed association is not necessarily a causal effect. This concept calls for traceable sources, explicit assumptions, consideration of affected parties, and clear separation between empirical findings and normative judgments. No evidence collection, interviews, model evaluations, or empirical validation have been completed for this concept."
-  },
-  {
-    "objectID": "projects/ai-claims-to-evidence/index.html#output",
-    "href": "projects/ai-claims-to-evidence/index.html#output",
-    "title": "From AI Claims to Evidence",
-    "section": "From Research to Policy Recommendations",
-    "text": "From Research to Policy Recommendations\n\n\nEXPECTED CONTRIBUTION\n\n\nCentral question: What evidence should decision-makers require before relying on claims about AI systems?\nThis project aims to translate research into actionable insights for AI governance. An initial contribution could be a comparative study of publicly documented AI evaluation and assurance practices, examining the credibility of supporting evidence, identifying gaps and limitations, and assessing their implications for governance decisions.\nThe research could produce a policy paper or research report, accompanied by a structured evidence matrix that documents the supporting evidence, its limitations, and the conclusions it can reasonably support. Together, these outputs would offer practical recommendations for strengthening transparency, accountability, and regulatory oversight."
-  },
-  {
-    "objectID": "projects/ai-claims-to-evidence/index.html#about",
-    "href": "projects/ai-claims-to-evidence/index.html#about",
-    "title": "From AI Claims to Evidence",
-    "section": "About me",
-    "text": "About me\n\n\n\n\n\nCaio Velasco · Data Science · Economics & Public Policy\nI am a Brazilian mechanical engineer (UFRJ) with a Master’s in Economics & Public Policy from UCLA (Lemann Foundation scholarship). I have worked internationally in data science, applied econometrics, machine learning, and data engineering, building production data platforms and collaborating with technical and business teams across the US, Europe, and Brazil.\nMy academic path has also been supported by recognition from UCLA, Lemann Foundation, General Electric Foundation, Yale University, and the Club of Rome.\nMy research interest: bringing quantitative rigor and a public-policy perspective to questions about AI governance, credible evidence, and institutional decision-making.\n\n\n\nBACKGROUND & LINKS\n\nLinkedIn ↗\n\nEngineering · Empirical Research · Public Policy\n\n\n\n\nThis is an independent, exploratory research concept, not a functioning software system, a completed empirical study, an official assessment, or an endorsed project of any fellowship or research organization. All methods, case studies, and potential deliverables are proposals subject to further research and feasibility assessment.\n© 2026 Caio Velasco. Original concept and writing. Referenced methodologies remain attributable to their respective authors."
-  },
-  {
-    "objectID": "learn/landscape.html",
-    "href": "learn/landscape.html",
-    "title": "AI Governance Landscape",
-    "section": "",
-    "text": "← Learning overview\n\nLANDSCAPE · FIELD GUIDE\n\n\n\nA map of the field, its disciplines and the kinds of problems practitioners address.\n\nWORK IN PROGRESS\nThis guide is being developed progressively as we explore the field. The discipline spotlights are introductory examples, not an exhaustive or definitive classification.\n\n\n\n\n\nThe Lab distinguishes two purposes for working at the intersection of AI and governance.\n\n\n\nGovern AI responsibly.\nDevelop rules, evaluate systems, manage risks and establish accountability.\n\n\n\nUse AI to improve institutions.\nDevelop and evaluate applications for public services, policy analysis and organizational decisions.\n\n\n\nHow to read this map\nThe pillars describe purposes, not separate professions. A single project may contribute to both. For example, an AI tool for public services also needs responsible governance.\n\n\n\n\nAI governance draws on overlapping fields. The following map is a working learning framework, not an official classification.\n\n\n\n\n\n\n\n\nDiscipline\nGovernance of AI\nAI for Governance\n\n\n\n\nLaw & regulation\nAccountability requirements\nLawful public-service use\n\n\nPublic policy\nOversight policy\nPolicy implementation\n\n\nTechnical AI governance\nSafety tests and monitoring\nReliable decision support\n\n\nAssurance & auditing\nEvidence of safeguards\nInstitutional system review\n\n\nEconomics & societal impacts\nMeasuring externalities\nEvaluating service outcomes\n\n\nSafety & security\nMitigating AI hazards\nProtecting public services\n\n\n\n\nDISCIPLINE SPOTLIGHT\n\n\n\n\n\n\nTechnical AI governance explores how technical methods and infrastructure can help institutions make and enforce decisions about AI. It connects engineering, evaluation and policy.\n\n\n\n\n\nGovernance of AI\nDesign tests to examine whether an AI system meets a safety requirement. Document the evidence and its limitations.\n\n\nAI for Governance\nDesign monitoring and evaluation mechanisms for an AI-assisted public service, so that institutions can detect errors and improve performance.\n\n\n\n\n\nEvaluation protocols, monitoring tools, technical standards proposals or methods for documenting evidence. These are illustrative outputs, not a fixed definition of the profession.\n\nFurther reading\nNIST AI Risk Management Framework — a practical starting point for understanding risk measurement and management.\n\n\nDISCIPLINE SPOTLIGHT\n\n\n\n\n\n\n\nPublic policy examines how institutions identify collective problems, design interventions, implement them and evaluate their consequences. In AI governance, it connects technological developments with public objectives, institutional responsibilities and the needs of affected communities.\n\n\n\n\n\nGovernance of AI\nDesign and evaluate policies that address AI-related risks, balancing public objectives, implementation feasibility and accountability.\n\n\nAI for Governance\nIdentify where AI could improve a public service, assess whether adoption addresses the actual problem, and evaluate outcomes for citizens.\n\n\n\n\n\nPolicy briefs, implementation plans, stakeholder consultations, impact evaluations and recommendations for public institutions. The appropriate output depends on the problem and institutional context.\n\nFurther reading\nOECD AI Principles — a starting point for exploring public policy objectives related to trustworthy AI.\n\n\n← Learning overview\nNext: Real-world challenges →",
+    "text": "OPEN LEARNING ENVIRONMENT\n\n\n\nA concise, evolving guide to the disciplines, real-world challenges and essential concepts of AI governance.\n\n\n\n\n\nWhat is this field?Explore the disciplines and how they connect.Explore the field →\nWhy does it matter?Discover problems faced by organizations and society.Discover challenges →\nWhat does it mean?Understand essential concepts and how they differ.Explore concepts →\n\n\nThree learning paths. Explore at your own pace.",
     "crumbs": [
       "Home",
-      "Landscape"
+      "Learning overview"
     ]
   },
   {
-    "objectID": "learn/landscape.html#two-complementary-domains",
-    "href": "learn/landscape.html#two-complementary-domains",
-    "title": "AI Governance Landscape",
+    "objectID": "learn.html#learning-paths",
+    "href": "learn.html#learning-paths",
+    "title": "Learn AI Governance",
     "section": "",
-    "text": "The Lab distinguishes two purposes for working at the intersection of AI and governance.\n\n\n\nGovern AI responsibly.\nDevelop rules, evaluate systems, manage risks and establish accountability.\n\n\n\nUse AI to improve institutions.\nDevelop and evaluate applications for public services, policy analysis and organizational decisions.\n\n\n\nHow to read this map\nThe pillars describe purposes, not separate professions. A single project may contribute to both. For example, an AI tool for public services also needs responsible governance.",
+    "text": "What is this field?Explore the disciplines and how they connect.Explore the field →\nWhy does it matter?Discover problems faced by organizations and society.Discover challenges →\nWhat does it mean?Understand essential concepts and how they differ.Explore concepts →\n\n\nThree learning paths. Explore at your own pace.",
     "crumbs": [
       "Home",
-      "Landscape"
+      "Learning overview"
     ]
-  },
-  {
-    "objectID": "learn/landscape.html#the-disciplines",
-    "href": "learn/landscape.html#the-disciplines",
-    "title": "AI Governance Landscape",
-    "section": "",
-    "text": "AI governance draws on overlapping fields. The following map is a working learning framework, not an official classification.\n\n\n\n\n\n\n\n\nDiscipline\nGovernance of AI\nAI for Governance\n\n\n\n\nLaw & regulation\nAccountability requirements\nLawful public-service use\n\n\nPublic policy\nOversight policy\nPolicy implementation\n\n\nTechnical AI governance\nSafety tests and monitoring\nReliable decision support\n\n\nAssurance & auditing\nEvidence of safeguards\nInstitutional system review\n\n\nEconomics & societal impacts\nMeasuring externalities\nEvaluating service outcomes\n\n\nSafety & security\nMitigating AI hazards\nProtecting public services\n\n\n\n\nDISCIPLINE SPOTLIGHT",
-    "crumbs": [
-      "Home",
-      "Landscape"
-    ]
-  },
-  {
-    "objectID": "learn/landscape.html#technical-ai-governance",
-    "href": "learn/landscape.html#technical-ai-governance",
-    "title": "AI Governance Landscape",
-    "section": "",
-    "text": "Technical AI governance explores how technical methods and infrastructure can help institutions make and enforce decisions about AI. It connects engineering, evaluation and policy.\n\n\n\n\n\nGovernance of AI\nDesign tests to examine whether an AI system meets a safety requirement. Document the evidence and its limitations.\n\n\nAI for Governance\nDesign monitoring and evaluation mechanisms for an AI-assisted public service, so that institutions can detect errors and improve performance.\n\n\n\n\n\nEvaluation protocols, monitoring tools, technical standards proposals or methods for documenting evidence. These are illustrative outputs, not a fixed definition of the profession.\n\nFurther reading\nNIST AI Risk Management Framework — a practical starting point for understanding risk measurement and management.\n\n\nDISCIPLINE SPOTLIGHT",
-    "crumbs": [
-      "Home",
-      "Landscape"
-    ]
-  },
-  {
-    "objectID": "learn/landscape.html#public-policy",
-    "href": "learn/landscape.html#public-policy",
-    "title": "AI Governance Landscape",
-    "section": "",
-    "text": "Public policy examines how institutions identify collective problems, design interventions, implement them and evaluate their consequences. In AI governance, it connects technological developments with public objectives, institutional responsibilities and the needs of affected communities.\n\n\n\n\n\nGovernance of AI\nDesign and evaluate policies that address AI-related risks, balancing public objectives, implementation feasibility and accountability.\n\n\nAI for Governance\nIdentify where AI could improve a public service, assess whether adoption addresses the actual problem, and evaluate outcomes for citizens.\n\n\n\n\n\nPolicy briefs, implementation plans, stakeholder consultations, impact evaluations and recommendations for public institutions. The appropriate output depends on the problem and institutional context.\n\nFurther reading\nOECD AI Principles — a starting point for exploring public policy objectives related to trustworthy AI.\n\n\n← Learning overview\nNext: Real-world challenges →",
-    "crumbs": [
-      "Home",
-      "Landscape"
-    ]
-  },
-  {
-    "objectID": "learn/challenges.html",
-    "href": "learn/challenges.html",
-    "title": "Real-world AI Governance Challenges",
-    "section": "",
-    "text": "← Learning overview\n\nREAL-WORLD CHALLENGES · CASE GUIDE\n\n\n\nExplore how AI creates new governance challenges and how it can help institutions address existing ones.\n\nWORK IN PROGRESS\nThis collection will grow as we investigate new problems. The initial cases are hypothetical learning examples, not documented deployments or validated solutions.\n\n\n\n\n\nWe start with the problem, identify who is affected, consider possible responses, and ask what evidence would establish that those responses work.\n\n  Problem→Possible response→Evidence→Outcomes\n\n\nGOVERNANCE OF AIILLUSTRATIVE CASE\n\n\n\n\n\nThe challenge\nAn employer wants to use AI to screen job applications. How can it establish that the system is reliable, appropriate for the role and does not introduce unjustified disadvantages for applicants?\n\n\n\nJob applicants, recruiters, hiring managers and the organization responsible for the system.\n\n\n\nDevelop an assessment process that examines job relevance, errors across relevant groups, data quality, human oversight and the ability to contest decisions. An AI assurance or impact assessment tool could help organize the supporting evidence, but would not itself establish that the system is acceptable.\n\n\n\n\n\nEvidence to collect\nScreening errors, job-relevant performance, outcomes across relevant groups and the quality of human review.\n\n\nRisks to address\nUnjustified exclusion, historical bias, privacy risks and excessive reliance on model recommendations.\n\n\n\nWhat would success look like?\nA hiring process with demonstrably appropriate performance, accountable decisions and effective safeguards, assessed against a defined baseline and applicable requirements.\n\nRelated disciplines: Technical AI governance, assurance and auditing, law and regulation.\nFurther reading: NIST AI Risk Management Framework.\n\nAI FOR GOVERNANCEILLUSTRATIVE CASE\n\n\n\n\n\n\nThe challenge\nA public agency faces a backlog of social benefit applications. Staff must review documents and check eligibility requirements while ensuring that citizens receive fair and timely decisions.\n\n\n\nApplicants, public employees, agency managers and communities relying on public services.\n\n\n\nAn AI assistant could identify missing information and summarize documents for staff review, without independently deciding eligibility. The agency would first need to investigate whether the backlog arises from tasks that AI can meaningfully improve.\n\n\n\n\n\nEvidence to collect\nProcessing time, staff workload, error rates and missed eligible applicants compared with the existing process.\n\n\nRisks to address\nIncorrect summaries, privacy breaches, unequal outcomes and excessive reliance on AI. Human review alone does not establish that these risks are controlled.\n\n\n\nWhat would success look like?\nMore timely and accurate services without compromising fairness, accountability or applicants’ ability to challenge decisions. The benefits should be demonstrated, not assumed.\n\nRelated disciplines: Public policy, impact evaluation, human–AI decision-making and risk management.\nFurther reading: OECD AI Principles and NIST AI Risk Management Framework.\n\n← Learning overview\nLandscape\nNext: Glossary →",
-    "crumbs": [
-      "Home",
-      "Real-world challenges"
-    ]
-  },
-  {
-    "objectID": "learn/challenges.html#how-to-explore-a-challenge",
-    "href": "learn/challenges.html#how-to-explore-a-challenge",
-    "title": "Real-world AI Governance Challenges",
-    "section": "",
-    "text": "We start with the problem, identify who is affected, consider possible responses, and ask what evidence would establish that those responses work.\n\n  Problem→Possible response→Evidence→Outcomes\n\n\nGOVERNANCE OF AIILLUSTRATIVE CASE",
-    "crumbs": [
-      "Home",
-      "Real-world challenges"
-    ]
-  },
-  {
-    "objectID": "learn/challenges.html#can-organizations-rely-on-ai-assisted-hiring",
-    "href": "learn/challenges.html#can-organizations-rely-on-ai-assisted-hiring",
-    "title": "Real-world AI Governance Challenges",
-    "section": "",
-    "text": "The challenge\nAn employer wants to use AI to screen job applications. How can it establish that the system is reliable, appropriate for the role and does not introduce unjustified disadvantages for applicants?\n\n\n\nJob applicants, recruiters, hiring managers and the organization responsible for the system.\n\n\n\nDevelop an assessment process that examines job relevance, errors across relevant groups, data quality, human oversight and the ability to contest decisions. An AI assurance or impact assessment tool could help organize the supporting evidence, but would not itself establish that the system is acceptable.\n\n\n\n\n\nEvidence to collect\nScreening errors, job-relevant performance, outcomes across relevant groups and the quality of human review.\n\n\nRisks to address\nUnjustified exclusion, historical bias, privacy risks and excessive reliance on model recommendations.\n\n\n\nWhat would success look like?\nA hiring process with demonstrably appropriate performance, accountable decisions and effective safeguards, assessed against a defined baseline and applicable requirements.\n\nRelated disciplines: Technical AI governance, assurance and auditing, law and regulation.\nFurther reading: NIST AI Risk Management Framework.\n\nAI FOR GOVERNANCEILLUSTRATIVE CASE",
-    "crumbs": [
-      "Home",
-      "Real-world challenges"
-    ]
-  },
-  {
-    "objectID": "learn/challenges.html#can-ai-improve-social-benefit-administration",
-    "href": "learn/challenges.html#can-ai-improve-social-benefit-administration",
-    "title": "Real-world AI Governance Challenges",
-    "section": "",
-    "text": "The challenge\nA public agency faces a backlog of social benefit applications. Staff must review documents and check eligibility requirements while ensuring that citizens receive fair and timely decisions.\n\n\n\nApplicants, public employees, agency managers and communities relying on public services.\n\n\n\nAn AI assistant could identify missing information and summarize documents for staff review, without independently deciding eligibility. The agency would first need to investigate whether the backlog arises from tasks that AI can meaningfully improve.\n\n\n\n\n\nEvidence to collect\nProcessing time, staff workload, error rates and missed eligible applicants compared with the existing process.\n\n\nRisks to address\nIncorrect summaries, privacy breaches, unequal outcomes and excessive reliance on AI. Human review alone does not establish that these risks are controlled.\n\n\n\nWhat would success look like?\nMore timely and accurate services without compromising fairness, accountability or applicants’ ability to challenge decisions. The benefits should be demonstrated, not assumed.\n\nRelated disciplines: Public policy, impact evaluation, human–AI decision-making and risk management.\nFurther reading: OECD AI Principles and NIST AI Risk Management Framework.\n\n← Learning overview\nLandscape\nNext: Glossary →",
-    "crumbs": [
-      "Home",
-      "Real-world challenges"
-    ]
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "ABOUT\n\n\n\nAI Governance Lab is an independent initiative dedicated to learning, research and practical exploration in AI governance, with a particular focus on evidence, evaluation and real-world impacts.\nIts purpose is to investigate meaningful questions about AI and contribute to informed governance. The Lab starts with concrete problems, studies existing evidence and uses appropriate methods to develop knowledge and practical contributions."
-  },
-  {
-    "objectID": "about.html#research-collaboration",
-    "href": "about.html#research-collaboration",
-    "title": "About",
-    "section": "Research & Collaboration",
-    "text": "Research & Collaboration\nThe Lab is open to conversations about independent research, academic collaborations, and carefully scoped applied AI projects with public institutions, researchers, policy organizations, and organizations in regulated sectors."
-  },
-  {
-    "objectID": "about.html#get-in-touch",
-    "href": "about.html#get-in-touch",
-    "title": "About",
-    "section": "Get in Touch",
-    "text": "Get in Touch\nLinkedIn ↗ · Personal Portfolio ↗ · GitHub ↗\n\nThis is an independently developed, early-stage initiative. No institutional affiliation, endorsement, existing partnership, deployed product, or completed study is implied."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Home",
-    "section": "",
-    "text": "AI · GOVERNANCE · INNOVATION\n\n\n\nAI Governance Lab is an independent research and innovation initiative exploring how AI can be responsibly governed and how it can help organizations and public institutions address real-world challenges.\n\nDiscover AI governance\nExplore projects →\n\n\n\n\n\nTwo complementary pillars, one problem-driven approach.\n\n  AI Governance LabUnderstanding real-world challenges and developing useful solutions.\n  \n  \n    How can we ensure that AI is developed and used responsibly?\n    How can AI help institutions operate and make better decisions?\n  \n  \n  \n  Our approach\n  \n    Understand the field and its challenges.Discover AI governance →\n    Investigate questions through evidence.Explore research →\n    Turn knowledge into useful contributions.Explore projects →\n  \n  \n  \n  Towards Real-World ImpactGovernments · Companies · International organizations · Society\n\n\n\n\n\n  Evidence & evaluationHow do we know whether AI systems are reliable and actually improve human decisions?\n  Societal impactsHow does AI affect workers, communities and natural resources?\n\nThese questions illustrate our interests, rather than define a fixed research agenda.\nExplore our research questions →\n\nThe Lab is an independent, early-stage initiative. Previous project concepts do not represent validated products or completed studies."
-  },
-  {
-    "objectID": "index.html#our-approach",
-    "href": "index.html#our-approach",
-    "title": "Home",
-    "section": "",
-    "text": "Two complementary pillars, one problem-driven approach.\n\n  AI Governance LabUnderstanding real-world challenges and developing useful solutions.\n  \n  \n    How can we ensure that AI is developed and used responsibly?\n    How can AI help institutions operate and make better decisions?\n  \n  \n  \n  Our approach\n  \n    Understand the field and its challenges.Discover AI governance →\n    Investigate questions through evidence.Explore research →\n    Turn knowledge into useful contributions.Explore projects →\n  \n  \n  \n  Towards Real-World ImpactGovernments · Companies · International organizations · Society"
-  },
-  {
-    "objectID": "index.html#questions-that-motivate-us",
-    "href": "index.html#questions-that-motivate-us",
-    "title": "Home",
-    "section": "",
-    "text": "Evidence & evaluationHow do we know whether AI systems are reliable and actually improve human decisions?\n  Societal impactsHow does AI affect workers, communities and natural resources?\n\nThese questions illustrate our interests, rather than define a fixed research agenda.\nExplore our research questions →\n\nThe Lab is an independent, early-stage initiative. Previous project concepts do not represent validated products or completed studies."
   },
   {
     "objectID": "learn/glossary.html",
@@ -378,75 +294,222 @@
     ]
   },
   {
-    "objectID": "learn.html",
-    "href": "learn.html",
-    "title": "Learn AI Governance",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
     "section": "",
-    "text": "OPEN LEARNING ENVIRONMENT\n\n\n\nA concise, evolving guide to the disciplines, real-world challenges and essential concepts of AI governance.\n\n\n\n\n\nWhat is this field?Explore the disciplines and how they connect.Explore the field →\nWhy does it matter?Discover problems faced by organizations and society.Discover challenges →\nWhat does it mean?Understand essential concepts and how they differ.Explore concepts →\n\n\nThree learning paths. Explore at your own pace.",
+    "text": "AI · GOVERNANCE · INNOVATION\n\n\n\nAI Governance Lab is an independent research and innovation initiative exploring how AI can be responsibly governed and how it can help organizations and public institutions address real-world challenges.\n\nDiscover AI governance\nExplore projects →\n\n\n\n\n\nTwo complementary pillars, one problem-driven approach.\n\n  AI Governance LabUnderstanding real-world challenges and developing useful solutions.\n  \n  \n    How can we ensure that AI is developed and used responsibly?\n    How can AI help institutions operate and make better decisions?\n  \n  \n  \n  Our approach\n  \n    Understand the field and its challenges.Discover AI governance →\n    Investigate questions through evidence.Explore research →\n    Turn knowledge into useful contributions.Explore projects →\n  \n  \n  \n  Towards Real-World ImpactGovernments · Companies · International organizations · Society\n\n\n\n\n\n  Evidence & evaluationHow do we know whether AI systems are reliable and actually improve human decisions?\n  Societal impactsHow does AI affect workers, communities and natural resources?\n\nThese questions illustrate our interests, rather than define a fixed research agenda.\nExplore our research questions →\n\nThe Lab is an independent, early-stage initiative. Previous project concepts do not represent validated products or completed studies."
+  },
+  {
+    "objectID": "index.html#our-approach",
+    "href": "index.html#our-approach",
+    "title": "Home",
+    "section": "",
+    "text": "Two complementary pillars, one problem-driven approach.\n\n  AI Governance LabUnderstanding real-world challenges and developing useful solutions.\n  \n  \n    How can we ensure that AI is developed and used responsibly?\n    How can AI help institutions operate and make better decisions?\n  \n  \n  \n  Our approach\n  \n    Understand the field and its challenges.Discover AI governance →\n    Investigate questions through evidence.Explore research →\n    Turn knowledge into useful contributions.Explore projects →\n  \n  \n  \n  Towards Real-World ImpactGovernments · Companies · International organizations · Society"
+  },
+  {
+    "objectID": "index.html#questions-that-motivate-us",
+    "href": "index.html#questions-that-motivate-us",
+    "title": "Home",
+    "section": "",
+    "text": "Evidence & evaluationHow do we know whether AI systems are reliable and actually improve human decisions?\n  Societal impactsHow does AI affect workers, communities and natural resources?\n\nThese questions illustrate our interests, rather than define a fixed research agenda.\nExplore our research questions →\n\nThe Lab is an independent, early-stage initiative. Previous project concepts do not represent validated products or completed studies."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "ABOUT\n\n\n\nAI Governance Lab is an independent initiative dedicated to learning, research and practical exploration in AI governance, with a particular focus on evidence, evaluation and real-world impacts.\nIts purpose is to investigate meaningful questions about AI and contribute to informed governance. The Lab starts with concrete problems, studies existing evidence and uses appropriate methods to develop knowledge and practical contributions."
+  },
+  {
+    "objectID": "about.html#research-collaboration",
+    "href": "about.html#research-collaboration",
+    "title": "About",
+    "section": "Research & Collaboration",
+    "text": "Research & Collaboration\nThe Lab is open to conversations about independent research, academic collaborations, and carefully scoped applied AI projects with public institutions, researchers, policy organizations, and organizations in regulated sectors."
+  },
+  {
+    "objectID": "about.html#get-in-touch",
+    "href": "about.html#get-in-touch",
+    "title": "About",
+    "section": "Get in Touch",
+    "text": "Get in Touch\nLinkedIn ↗ · Personal Portfolio ↗ · GitHub ↗\n\nThis is an independently developed, early-stage initiative. No institutional affiliation, endorsement, existing partnership, deployed product, or completed study is implied."
+  },
+  {
+    "objectID": "learn/challenges.html",
+    "href": "learn/challenges.html",
+    "title": "Real-world AI Governance Challenges",
+    "section": "",
+    "text": "← Learning overview\n\nREAL-WORLD CHALLENGES · CASE GUIDE\n\n\n\nExplore how AI creates new governance challenges and how it can help institutions address existing ones.\n\nWORK IN PROGRESS\nThis collection will grow as we investigate new problems. The initial cases are hypothetical learning examples, not documented deployments or validated solutions.\n\n\n\n\n\nWe start with the problem, identify who is affected, consider possible responses, and ask what evidence would establish that those responses work.\n\n  Problem→Possible response→Evidence→Outcomes\n\n\nGOVERNANCE OF AIILLUSTRATIVE CASE\n\n\n\n\n\nThe challenge\nAn employer wants to use AI to screen job applications. How can it establish that the system is reliable, appropriate for the role and does not introduce unjustified disadvantages for applicants?\n\n\n\nJob applicants, recruiters, hiring managers and the organization responsible for the system.\n\n\n\nDevelop an assessment process that examines job relevance, errors across relevant groups, data quality, human oversight and the ability to contest decisions. An AI assurance or impact assessment tool could help organize the supporting evidence, but would not itself establish that the system is acceptable.\n\n\n\n\n\nEvidence to collect\nScreening errors, job-relevant performance, outcomes across relevant groups and the quality of human review.\n\n\nRisks to address\nUnjustified exclusion, historical bias, privacy risks and excessive reliance on model recommendations.\n\n\n\nWhat would success look like?\nA hiring process with demonstrably appropriate performance, accountable decisions and effective safeguards, assessed against a defined baseline and applicable requirements.\n\nRelated disciplines: Technical AI governance, assurance and auditing, law and regulation.\nFurther reading: NIST AI Risk Management Framework.\n\nAI FOR GOVERNANCEILLUSTRATIVE CASE\n\n\n\n\n\n\nThe challenge\nA public agency faces a backlog of social benefit applications. Staff must review documents and check eligibility requirements while ensuring that citizens receive fair and timely decisions.\n\n\n\nApplicants, public employees, agency managers and communities relying on public services.\n\n\n\nAn AI assistant could identify missing information and summarize documents for staff review, without independently deciding eligibility. The agency would first need to investigate whether the backlog arises from tasks that AI can meaningfully improve.\n\n\n\n\n\nEvidence to collect\nProcessing time, staff workload, error rates and missed eligible applicants compared with the existing process.\n\n\nRisks to address\nIncorrect summaries, privacy breaches, unequal outcomes and excessive reliance on AI. Human review alone does not establish that these risks are controlled.\n\n\n\nWhat would success look like?\nMore timely and accurate services without compromising fairness, accountability or applicants’ ability to challenge decisions. The benefits should be demonstrated, not assumed.\n\nRelated disciplines: Public policy, impact evaluation, human–AI decision-making and risk management.\nFurther reading: OECD AI Principles and NIST AI Risk Management Framework.\n\n← Learning overview\nLandscape\nNext: Glossary →",
     "crumbs": [
       "Home",
-      "Learning overview"
+      "Real-world challenges"
     ]
   },
   {
-    "objectID": "learn.html#learning-paths",
-    "href": "learn.html#learning-paths",
-    "title": "Learn AI Governance",
+    "objectID": "learn/challenges.html#how-to-explore-a-challenge",
+    "href": "learn/challenges.html#how-to-explore-a-challenge",
+    "title": "Real-world AI Governance Challenges",
     "section": "",
-    "text": "What is this field?Explore the disciplines and how they connect.Explore the field →\nWhy does it matter?Discover problems faced by organizations and society.Discover challenges →\nWhat does it mean?Understand essential concepts and how they differ.Explore concepts →\n\n\nThree learning paths. Explore at your own pace.",
+    "text": "We start with the problem, identify who is affected, consider possible responses, and ask what evidence would establish that those responses work.\n\n  Problem→Possible response→Evidence→Outcomes\n\n\nGOVERNANCE OF AIILLUSTRATIVE CASE",
     "crumbs": [
       "Home",
-      "Learning overview"
+      "Real-world challenges"
     ]
   },
   {
-    "objectID": "projects/frontier-ai-risk-governance/index.html",
-    "href": "projects/frontier-ai-risk-governance/index.html",
-    "title": "Frontier AI Risk Governance",
+    "objectID": "learn/challenges.html#can-organizations-rely-on-ai-assisted-hiring",
+    "href": "learn/challenges.html#can-organizations-rely-on-ai-assisted-hiring",
+    "title": "Real-world AI Governance Challenges",
     "section": "",
-    "text": "Governance of AI\n  Frontier AI\n  Risk & Regulation"
+    "text": "The challenge\nAn employer wants to use AI to screen job applications. How can it establish that the system is reliable, appropriate for the role and does not introduce unjustified disadvantages for applicants?\n\n\n\nJob applicants, recruiters, hiring managers and the organization responsible for the system.\n\n\n\nDevelop an assessment process that examines job relevance, errors across relevant groups, data quality, human oversight and the ability to contest decisions. An AI assurance or impact assessment tool could help organize the supporting evidence, but would not itself establish that the system is acceptable.\n\n\n\n\n\nEvidence to collect\nScreening errors, job-relevant performance, outcomes across relevant groups and the quality of human review.\n\n\nRisks to address\nUnjustified exclusion, historical bias, privacy risks and excessive reliance on model recommendations.\n\n\n\nWhat would success look like?\nA hiring process with demonstrably appropriate performance, accountable decisions and effective safeguards, assessed against a defined baseline and applicable requirements.\n\nRelated disciplines: Technical AI governance, assurance and auditing, law and regulation.\nFurther reading: NIST AI Risk Management Framework.\n\nAI FOR GOVERNANCEILLUSTRATIVE CASE",
+    "crumbs": [
+      "Home",
+      "Real-world challenges"
+    ]
   },
   {
-    "objectID": "projects/frontier-ai-risk-governance/index.html#case-study",
-    "href": "projects/frontier-ai-risk-governance/index.html#case-study",
-    "title": "Frontier AI Risk Governance",
-    "section": "Policy case: Evaluating dangerous cyber capabilities",
-    "text": "Policy case: Evaluating dangerous cyber capabilities\n\nHypothetical illustration, not a real model assessment. Consider a frontier model whose developer reports that it passed internal safety evaluations relating to potentially dangerous cyber capabilities. How useful is that statement to an authority considering systemic risks?\n\n\n\n\nILLUSTRATIVE CLAIM\n\n\n“Our frontier AI model passed its safety evaluations.”\n\n\nWhat would an EU decision-maker need to know before relying on that claim?\n\n\n\n\n01 · EVIDENCE What was actually tested? Which cyber-related capabilities were evaluated? Were tests adversarial and independently scrutinized? What tasks, access, safeguards, and model versions were covered? What failures or limits were disclosed? “Passed” is not meaningful without a documented scope and criteria.\n\n\n02 · INFERENCE What can we conclude? How closely do test conditions resemble plausible misuse or deployment scenarios? Could access to tools, user adaptation, or later model changes alter the risk? Which uncertainties remain? Capability findings do not directly quantify real-world likelihood or harm.\n\n\n03 · POLICY What action is justified? Depending on the evidence, should the relevant authority seek further documentation, examine mitigation measures, request additional evaluation, or consider other oversight steps within its legal powers? Responses should reflect risk, uncertainty, proportionality, and legal authority.\n\n\n\n\nWhy this matters in Europe:\n\nThe EU AI Act, Article 55, already requires providers of general-purpose AI models with systemic risk to evaluate their models, assess and mitigate risks, report serious incidents, and ensure appropriate cybersecurity protection.\n\nBut an important question remains: How can evidence from AI safety evaluations better support the implementation and supervision of these requirements?\nPotential policy output:\n\nA short policy brief examining what current safety evaluations reveal, what information may be missing, and how European policymakers could use this evidence to improve oversight."
+    "objectID": "learn/challenges.html#can-ai-improve-social-benefit-administration",
+    "href": "learn/challenges.html#can-ai-improve-social-benefit-administration",
+    "title": "Real-world AI Governance Challenges",
+    "section": "",
+    "text": "The challenge\nA public agency faces a backlog of social benefit applications. Staff must review documents and check eligibility requirements while ensuring that citizens receive fair and timely decisions.\n\n\n\nApplicants, public employees, agency managers and communities relying on public services.\n\n\n\nAn AI assistant could identify missing information and summarize documents for staff review, without independently deciding eligibility. The agency would first need to investigate whether the backlog arises from tasks that AI can meaningfully improve.\n\n\n\n\n\nEvidence to collect\nProcessing time, staff workload, error rates and missed eligible applicants compared with the existing process.\n\n\nRisks to address\nIncorrect summaries, privacy breaches, unequal outcomes and excessive reliance on AI. Human review alone does not establish that these risks are controlled.\n\n\n\nWhat would success look like?\nMore timely and accurate services without compromising fairness, accountability or applicants’ ability to challenge decisions. The benefits should be demonstrated, not assumed.\n\nRelated disciplines: Public policy, impact evaluation, human–AI decision-making and risk management.\nFurther reading: OECD AI Principles and NIST AI Risk Management Framework.\n\n← Learning overview\nLandscape\nNext: Glossary →",
+    "crumbs": [
+      "Home",
+      "Real-world challenges"
+    ]
   },
   {
-    "objectID": "projects/frontier-ai-risk-governance/index.html#questions",
-    "href": "projects/frontier-ai-risk-governance/index.html#questions",
-    "title": "Frontier AI Risk Governance",
-    "section": "A framework for policy-relevant evidence",
-    "text": "A framework for policy-relevant evidence\n\nThree questions connect AI safety evidence to accountable European governance. The framework is deliberately decision-oriented rather than a comprehensive technical evaluation methodology.\n\n\n\n\n01EVIDENCE QUALITY\n\n\nCan we assess the evaluation claim?\n\n\nExamine test scope, methods, provenance, independence, disclosed limitations, and whether a claim is supported by the underlying evidence.\n\n\nScope · Transparency · Independence · Reproducibility\n\n\n\n↓\n\n\n\n02RISK INTERPRETATION\n\n\nWhat does the result imply about risk?\n\n\nDistinguish measured capabilities from misuse scenarios and broader systemic risk. Consider external validity, uncertainty, protective measures, and missing information.\n\n\nCapability vs. risk · Generalizability · Uncertainty\n\n\n\n↓\n\n\n\n03POLICY RESPONSE\n\n\nWhat should authorities consider doing?\n\n\nIdentify feasible reporting improvements, review questions, and possible follow-up measures, distinguishing existing legal requirements from new policy proposals.\n\n\nInstitutional authority · Proportionality · Accountability"
+    "objectID": "learn/landscape.html",
+    "href": "learn/landscape.html",
+    "title": "AI Governance Landscape",
+    "section": "",
+    "text": "← Learning overview\n\nLANDSCAPE · FIELD GUIDE\n\n\n\nA map of the field, its disciplines and the kinds of problems practitioners address.\n\nWORK IN PROGRESS\nThis guide is being developed progressively as we explore the field. The discipline spotlights are introductory examples, not an exhaustive or definitive classification.\n\n\n\n\n\nThe Lab distinguishes two purposes for working at the intersection of AI and governance.\n\n\n\nGovern AI responsibly.\nDevelop rules, evaluate systems, manage risks and establish accountability.\n\n\n\nUse AI to improve institutions.\nDevelop and evaluate applications for public services, policy analysis and organizational decisions.\n\n\n\nHow to read this map\nThe pillars describe purposes, not separate professions. A single project may contribute to both. For example, an AI tool for public services also needs responsible governance.\n\n\n\n\nAI governance draws on overlapping fields. The following map is a working learning framework, not an official classification.\n\n\n\n\n\n\n\n\nDiscipline\nGovernance of AI\nAI for Governance\n\n\n\n\nLaw & regulation\nAccountability requirements\nLawful public-service use\n\n\nPublic policy\nOversight policy\nPolicy implementation\n\n\nTechnical AI governance\nSafety tests and monitoring\nReliable decision support\n\n\nAssurance & auditing\nEvidence of safeguards\nInstitutional system review\n\n\nEconomics & societal impacts\nMeasuring externalities\nEvaluating service outcomes\n\n\nSafety & security\nMitigating AI hazards\nProtecting public services\n\n\n\n\nDISCIPLINE SPOTLIGHT\n\n\n\n\n\n\nTechnical AI governance explores how technical methods and infrastructure can help institutions make and enforce decisions about AI. It connects engineering, evaluation and policy.\n\n\n\n\n\nGovernance of AI\nDesign tests to examine whether an AI system meets a safety requirement. Document the evidence and its limitations.\n\n\nAI for Governance\nDesign monitoring and evaluation mechanisms for an AI-assisted public service, so that institutions can detect errors and improve performance.\n\n\n\n\n\nEvaluation protocols, monitoring tools, technical standards proposals or methods for documenting evidence. These are illustrative outputs, not a fixed definition of the profession.\n\nFurther reading\nNIST AI Risk Management Framework — a practical starting point for understanding risk measurement and management.\n\n\nDISCIPLINE SPOTLIGHT\n\n\n\n\n\n\n\nPublic policy examines how institutions identify collective problems, design interventions, implement them and evaluate their consequences. In AI governance, it connects technological developments with public objectives, institutional responsibilities and the needs of affected communities.\n\n\n\n\n\nGovernance of AI\nDesign and evaluate policies that address AI-related risks, balancing public objectives, implementation feasibility and accountability.\n\n\nAI for Governance\nIdentify where AI could improve a public service, assess whether adoption addresses the actual problem, and evaluate outcomes for citizens.\n\n\n\n\n\nPolicy briefs, implementation plans, stakeholder consultations, impact evaluations and recommendations for public institutions. The appropriate output depends on the problem and institutional context.\n\nFurther reading\nOECD AI Principles — a starting point for exploring public policy objectives related to trustworthy AI.\n\n\n← Learning overview\nNext: Real-world challenges →",
+    "crumbs": [
+      "Home",
+      "Landscape"
+    ]
   },
   {
-    "objectID": "projects/frontier-ai-risk-governance/index.html#workflow",
-    "href": "projects/frontier-ai-risk-governance/index.html#workflow",
-    "title": "Frontier AI Risk Governance",
-    "section": "Proposed approach",
-    "text": "Proposed approach\n\nA bounded desk-based policy project using public sources. Any empirical comparison would depend on available, sufficiently comparable material.\n\n\n\n\nSTEP 01\n\n\nMap existing duties\n\n\nSummarize relevant EU requirements and guidance for general-purpose AI models with systemic risk, focusing on evaluation, risk management, and oversight.\n\n\n\n\nSTEP 02\n\n\nReview public evidence\n\n\nCompare a small, clearly selected set of public safety evaluation documents. Record what is reported, what remains unknown, and which claims can be supported.\n\n\n\n\nSTEP 03\n\n\nDevelop policy options\n\n\nIdentify practical improvements to decision-relevant reporting or scrutiny; distinguish feasible proposals from legal duties and note trade-offs.\n\n\n\n\n\n↗\n\n\nScope and research integrity\nThis is a proposed policy exercise. No model testing, independent audit, interviews, original data collection, or empirical validation has been completed. A cyber-capability test does not by itself establish the probability of harm. Examples are hypothetical; recommendations would require source review and attention to confidentiality, legal powers, and institutional feasibility."
+    "objectID": "learn/landscape.html#two-complementary-domains",
+    "href": "learn/landscape.html#two-complementary-domains",
+    "title": "AI Governance Landscape",
+    "section": "",
+    "text": "The Lab distinguishes two purposes for working at the intersection of AI and governance.\n\n\n\nGovern AI responsibly.\nDevelop rules, evaluate systems, manage risks and establish accountability.\n\n\n\nUse AI to improve institutions.\nDevelop and evaluate applications for public services, policy analysis and organizational decisions.\n\n\n\nHow to read this map\nThe pillars describe purposes, not separate professions. A single project may contribute to both. For example, an AI tool for public services also needs responsible governance.",
+    "crumbs": [
+      "Home",
+      "Landscape"
+    ]
   },
   {
-    "objectID": "projects/frontier-ai-risk-governance/index.html#output",
-    "href": "projects/frontier-ai-risk-governance/index.html#output",
-    "title": "Frontier AI Risk Governance",
-    "section": "Potential Policy Contribution: a European policy brief",
-    "text": "Potential Policy Contribution: a European policy brief\n\n\nPROPOSED DELIVERABLE\n\n\nWorking title: Making Frontier AI Safety Evaluations Decision-Useful for European Policymakers\nA concise policy brief would examine how public reporting on frontier AI evaluations can better support oversight of models with potential systemic risks. It would explain a specific evidence-to-decision gap, assess relevant European institutional and legal context, and propose a limited number of actionable improvements-with trade-offs and uncertainties made explicit.\nA small evidence matrix could support the brief by tracing each documented claim to its source, limitations, and policy relevance. The brief - not a software platform or a completed research study - would be the principal proposed output."
+    "objectID": "learn/landscape.html#the-disciplines",
+    "href": "learn/landscape.html#the-disciplines",
+    "title": "AI Governance Landscape",
+    "section": "",
+    "text": "AI governance draws on overlapping fields. The following map is a working learning framework, not an official classification.\n\n\n\n\n\n\n\n\nDiscipline\nGovernance of AI\nAI for Governance\n\n\n\n\nLaw & regulation\nAccountability requirements\nLawful public-service use\n\n\nPublic policy\nOversight policy\nPolicy implementation\n\n\nTechnical AI governance\nSafety tests and monitoring\nReliable decision support\n\n\nAssurance & auditing\nEvidence of safeguards\nInstitutional system review\n\n\nEconomics & societal impacts\nMeasuring externalities\nEvaluating service outcomes\n\n\nSafety & security\nMitigating AI hazards\nProtecting public services\n\n\n\n\nDISCIPLINE SPOTLIGHT",
+    "crumbs": [
+      "Home",
+      "Landscape"
+    ]
   },
   {
-    "objectID": "projects/frontier-ai-risk-governance/index.html#references",
-    "href": "projects/frontier-ai-risk-governance/index.html#references",
-    "title": "Frontier AI Risk Governance",
-    "section": "Starting references",
-    "text": "Starting references\n\nEU AI Act - Article 55: additional obligations for GPAI models with systemic risk\nEuropean Commission - When is a general-purpose AI model one with systemic risk?\nEU AI Act - consolidated legal text (EUR-Lex)\nTalos Network - Talos Fellowship (programme context; no institutional association)\n\nThese are starting points, not a claim of exhaustive legal or empirical review."
+    "objectID": "learn/landscape.html#technical-ai-governance",
+    "href": "learn/landscape.html#technical-ai-governance",
+    "title": "AI Governance Landscape",
+    "section": "",
+    "text": "Technical AI governance explores how technical methods and infrastructure can help institutions make and enforce decisions about AI. It connects engineering, evaluation and policy.\n\n\n\n\n\nGovernance of AI\nDesign tests to examine whether an AI system meets a safety requirement. Document the evidence and its limitations.\n\n\nAI for Governance\nDesign monitoring and evaluation mechanisms for an AI-assisted public service, so that institutions can detect errors and improve performance.\n\n\n\n\n\nEvaluation protocols, monitoring tools, technical standards proposals or methods for documenting evidence. These are illustrative outputs, not a fixed definition of the profession.\n\nFurther reading\nNIST AI Risk Management Framework — a practical starting point for understanding risk measurement and management.\n\n\nDISCIPLINE SPOTLIGHT",
+    "crumbs": [
+      "Home",
+      "Landscape"
+    ]
   },
   {
-    "objectID": "projects/frontier-ai-risk-governance/index.html#about",
-    "href": "projects/frontier-ai-risk-governance/index.html#about",
-    "title": "Frontier AI Risk Governance",
+    "objectID": "learn/landscape.html#public-policy",
+    "href": "learn/landscape.html#public-policy",
+    "title": "AI Governance Landscape",
+    "section": "",
+    "text": "Public policy examines how institutions identify collective problems, design interventions, implement them and evaluate their consequences. In AI governance, it connects technological developments with public objectives, institutional responsibilities and the needs of affected communities.\n\n\n\n\n\nGovernance of AI\nDesign and evaluate policies that address AI-related risks, balancing public objectives, implementation feasibility and accountability.\n\n\nAI for Governance\nIdentify where AI could improve a public service, assess whether adoption addresses the actual problem, and evaluate outcomes for citizens.\n\n\n\n\n\nPolicy briefs, implementation plans, stakeholder consultations, impact evaluations and recommendations for public institutions. The appropriate output depends on the problem and institutional context.\n\nFurther reading\nOECD AI Principles — a starting point for exploring public policy objectives related to trustworthy AI.\n\n\n← Learning overview\nNext: Real-world challenges →",
+    "crumbs": [
+      "Home",
+      "Landscape"
+    ]
+  },
+  {
+    "objectID": "projects/ai-claims-to-evidence/index.html",
+    "href": "projects/ai-claims-to-evidence/index.html",
+    "title": "From AI Claims to Evidence",
+    "section": "",
+    "text": "Governance of AI\n  Employment & Recruitment"
+  },
+  {
+    "objectID": "projects/ai-claims-to-evidence/index.html#case-study",
+    "href": "projects/ai-claims-to-evidence/index.html#case-study",
+    "title": "From AI Claims to Evidence",
+    "section": "Research case study: Can AI make hiring fairer?",
+    "text": "Research case study: Can AI make hiring fairer?\n\nOne possible research direction. AI-assisted recruitment is a useful test case because AI developers (such as companies providing automated CV screening and candidate-ranking tools) may claim that their systems make hiring fairer, while applicants, employers, and regulators need to know whether the evidence supports those claims.\n\n\n\n\nILLUSTRATIVE CLAIM\n\n\n“Our AI system reduces discrimination in hiring.”\n\n\nWhat would we need to know before relying on this claim?\n\n\n\n\n01 · EVIDENCE What was actually measured? Suppose a vendor reports 90% prediction accuracy and a completed bias audit. We would ask: accuracy on which applicants, against which labels, with what subgroup results, and under what testing conditions? A performance score alone does not establish fairer hiring.\n\n\n02 · INFERENCE Does the evidence support the claim? Were error rates and selection outcomes compared across relevant groups? Is the sample representative of actual applicants? To claim the system reduces discrimination, what credible comparison with hiring without the system is available? Association, prediction, and causal impact are different.\n\n\n03 · GOVERNANCE What should decision-makers do? Should an employer request more documentation, commission an independent audit, pilot the tool with safeguards, monitor outcomes, or avoid deployment until the evidence improves? The evidentiary standard should match the decision and stakes.\n\n\n\n\nWhy this matters in practice: Governments are already confronting these questions.\n\nIn the UK, official guidance discusses evidence of bias audits, while the Information Commissioner’s Office has investigated AI recruitment tools.\nIn the US, New York City’s Local Law 144 requires bias audits and public summaries of their results for covered automated employment decision tools.\nMeanwhile, the EU AI Act classifies certain AI systems used in recruitment as high-risk, establishing additional requirements for their providers and deployers.\n\nThese examples raise a common research question: What evidence is sufficient to demonstrate that an AI system is fair, reliable, and suitable for real-world use?\nPotential research output:\n\nA comparative study of publicly documented claims about fairness in AI-assisted recruitment, examining the evidence used to support them, the strength of the conclusions that can be drawn, and the implications for governance.\nThe study could produce a structured evidence matrix and a policy paper identifying gaps in current evaluation practices and recommending ways to improve transparency, accountability, and regulatory oversight."
+  },
+  {
+    "objectID": "projects/ai-claims-to-evidence/index.html#questions",
+    "href": "projects/ai-claims-to-evidence/index.html#questions",
+    "title": "From AI Claims to Evidence",
+    "section": "How the Research Project Approaches the Problem",
+    "text": "How the Research Project Approaches the Problem\n\nThis project is built around three interconnected questions: how to assess the credibility of evidence about AI systems, determine what conclusions it supports, and translate those findings into informed governance decisions.\n\n\n\n\n01EVIDENCE QUALITY\n\n\nWhat makes AI governance evidence credible?\n\n\nHow should decision-makers assess the provenance, independence, limitations, and reproducibility of developer claims, evaluations, audits, and incident reports? Which claims are actually supported?\n\n\nSources · Incentives · Validation · Uncertainty\n\n\n\n↓\n\n\n\n02MEASUREMENT\n\n\nWhat do evaluations tell us about real-world outcomes?\n\n\nUnder what assumptions do benchmark results, pre-deployment tests, monitoring data, and observed incidents generalize to real-world risks or benefits? Where could statistical or causal methods improve inference?\n\n\nExternal validity · Measurement · Causal identification\n\n\n\n↓\n\n\n\n03GOVERNANCE\n\n\nWhen should evidence change a governance decision?\n\n\nWhat evidence thresholds and escalation procedures could inform deployment, monitoring, disclosure, independent evaluation, or regulatory intervention? How should institutions act when uncertainty remains substantial?\n\n\nDecision thresholds · Accountability · Trade-offs"
+  },
+  {
+    "objectID": "projects/ai-claims-to-evidence/index.html#workflow",
+    "href": "projects/ai-claims-to-evidence/index.html#workflow",
+    "title": "From AI Claims to Evidence",
+    "section": "How We Investigate These Questions",
+    "text": "How We Investigate These Questions\n\nThis project combines policy research, comparative case studies, and quantitative analysis to examine how AI-related claims are supported by evidence and how that evidence can inform governance decisions.\n\n\n\n\nMETHOD 01\n\n\nMap evidence requirements\n\n\nCompare public evaluation, assurance, and governance approaches; identify which decisions they support and what information they require.\n\n\n\n\nMETHOD 02\n\n\nAnalyze selected cases\n\n\nTrace claims to underlying evidence in a small, transparent sample; code gaps, uncertainty, incentives, and limitations. Interviews are optional and subject to access.\n\n\n\n\nMETHOD 03\n\n\nTest decision implications\n\n\nDevelop a decision-focused comparison of evidence thresholds or review triggers; use quantitative analysis only where justified by the available evidence.\n\n\n\n\n\n↗\n\n\nResearch integrity and limits\nA model-generated summary is not independent verification. An audit is not necessarily evidence of real-world safety, and an observed association is not necessarily a causal effect. This concept calls for traceable sources, explicit assumptions, consideration of affected parties, and clear separation between empirical findings and normative judgments. No evidence collection, interviews, model evaluations, or empirical validation have been completed for this concept."
+  },
+  {
+    "objectID": "projects/ai-claims-to-evidence/index.html#output",
+    "href": "projects/ai-claims-to-evidence/index.html#output",
+    "title": "From AI Claims to Evidence",
+    "section": "From Research to Policy Recommendations",
+    "text": "From Research to Policy Recommendations\n\n\nEXPECTED CONTRIBUTION\n\n\nCentral question: What evidence should decision-makers require before relying on claims about AI systems?\nThis project aims to translate research into actionable insights for AI governance. An initial contribution could be a comparative study of publicly documented AI evaluation and assurance practices, examining the credibility of supporting evidence, identifying gaps and limitations, and assessing their implications for governance decisions.\nThe research could produce a policy paper or research report, accompanied by a structured evidence matrix that documents the supporting evidence, its limitations, and the conclusions it can reasonably support. Together, these outputs would offer practical recommendations for strengthening transparency, accountability, and regulatory oversight."
+  },
+  {
+    "objectID": "projects/ai-claims-to-evidence/index.html#about",
+    "href": "projects/ai-claims-to-evidence/index.html#about",
+    "title": "From AI Claims to Evidence",
     "section": "About me",
-    "text": "About me\n\n\n\n\n\nCaio Velasco · Data Science · Economics & Public Policy\nI am a Brazilian and Spanish citizen with a degree in Mechanical Engineering from UFRJ and a Master of Public Policy from UCLA (Lemann Foundation scholar). I have international experience in data science, applied econometrics, and machine learning, combining quantitative analysis with communicating technical findings to non-technical audiences.\nMy academic and professional journey has included scholarships, awards, and opportunities associated with UCLA, the Lemann Foundation, the General Electric Foundation, Yale University, and the Club of Rome.\nMy policy interest: Applying my technical and public policy background to frontier AI safety and European governance, particularly how institutions evaluate evidence and make decisions under uncertainty. This project reflects my interest in pursuing a long-term career in AI policy.\n\n\n\nBACKGROUND & LINKS\n\nLinkedIn ↗\n\nQuantitative Analysis · Public Policy · European AI Governance\n\n\n\n\nIndependent, exploratory policy concept by Caio Velasco. Not a functioning assessment tool, completed study, legal opinion, or official evaluation. Not affiliated with, endorsed by, or submitted on behalf of Talos Network, the EU AI Office, or any other institution. Proposed methods and outputs remain subject to refinement.\n© 2026 Caio Velasco."
+    "text": "About me\n\n\n\n\n\nCaio Velasco · Data Science · Economics & Public Policy\nI am a Brazilian mechanical engineer (UFRJ) with a Master’s in Economics & Public Policy from UCLA (Lemann Foundation scholarship). I have worked internationally in data science, applied econometrics, machine learning, and data engineering, building production data platforms and collaborating with technical and business teams across the US, Europe, and Brazil.\nMy academic path has also been supported by recognition from UCLA, Lemann Foundation, General Electric Foundation, Yale University, and the Club of Rome.\nMy research interest: bringing quantitative rigor and a public-policy perspective to questions about AI governance, credible evidence, and institutional decision-making.\n\n\n\nBACKGROUND & LINKS\n\nLinkedIn ↗\n\nEngineering · Empirical Research · Public Policy\n\n\n\n\nThis is an independent, exploratory research concept, not a functioning software system, a completed empirical study, an official assessment, or an endorsed project of any fellowship or research organization. All methods, case studies, and potential deliverables are proposals subject to further research and feasibility assessment.\n© 2026 Caio Velasco. Original concept and writing. Referenced methodologies remain attributable to their respective authors."
+  },
+  {
+    "objectID": "projects/impact-self-assessment/index.html",
+    "href": "projects/impact-self-assessment/index.html",
+    "title": "AI Impact Self-Assessment",
+    "section": "",
+    "text": "Governance of AI\n  AI for Governance\n  Public Administration\n  Regulated Industries"
+  },
+  {
+    "objectID": "projects/impact-self-assessment/index.html#workflow",
+    "href": "projects/impact-self-assessment/index.html#workflow",
+    "title": "AI Impact Self-Assessment",
+    "section": "An illustrative self-assessment journey",
+    "text": "An illustrative self-assessment journey\n\nAn illustrative organizational user journey, not a replacement for any framework’s formal assessment process. AI could assist with organizing and reviewing information at each stage; users validate its suggestions and retain control of the conclusions.\n\n\n\n\n01SCOPE\n\n\nDescribe your AI system\n\n\nDescribe the deployed system, its users, and its claimed societal or environmental benefits. A human confirms the scope before proceeding.\n\n\nSystem · Users · Intended benefits\n\n\n\n↓\n\n\n\n02EVIDENCE\n\n\nGather supporting evidence\n\n\nUpload documentation and gather stakeholder input. AI could organize sources and suggest missing information; people verify the record.\n\n\nDocumentation · Stakeholders · Evidence\n\n\n\n↓\n\n\n\n03ASSESSMENT\n\n\nAssess its potential impacts\n\n\nUse framework-based questions on impact, governance, human rights, and social, environmental and economic sustainability. AI could help navigate questions; humans assess the evidence.\n\n\nBenefits · Harms · Trade-offs\n\n\n\n↓\n\n\n\n04FINDINGS\n\n\nIdentify risks and evidence gaps\n\n\nAI could flag unsupported claims, inconsistencies and missing perspectives. Reviewers check those flags and identify unresolved harms and trade-offs.\n\n\nUncertainty · Missing evidence · Risks\n\n\n\n↓\n\n\n\n05OUTPUT\n\n\nReceive your assessment summary\n\n\nReview an AI-assisted draft of provisional findings, evidence gaps and next steps. Human approval and possible independent review remain necessary.\n\n\nImpact snapshot · Priorities · External review"
+  },
+  {
+    "objectID": "projects/impact-self-assessment/index.html#what-comes-out-of-it",
+    "href": "projects/impact-self-assessment/index.html#what-comes-out-of-it",
+    "title": "AI Impact Self-Assessment",
+    "section": "What comes out of it?",
+    "text": "What comes out of it?\n\nNot a certificate that an AI system is “good,” but a clearer starting point for responsible decisions.\n\n\n\n\nOUTPUT 01\n\n\nProvisional impact profile\n\n\nA human-reviewed, provisional account of intended benefits, documented effects, possible harms, and open questions.\n\n\n\n\nOUTPUT 02\n\n\nEvidence & perspective gaps\n\n\nPotentially AI-flagged gaps and inconsistencies, linked to sources for human verification.\n\n\n\n\nOUTPUT 03\n\n\nNext-step roadmap\n\n\nSuggested actions for evidence collection, safeguards, stakeholder engagement, and independent evaluation, confirmed by people.\n\n\n\n\n\n↗\n\n\nWhy independent perspectives still matter\nAn organization assessing its own system may overlook harms or overstate benefits. AI-generated suggestions can also be incomplete or misleading. This proposed tool is a preparatory and reflective aid, not a certification or substitute for independent assessment. Human reviewers must check evidence, consider affected stakeholders, and make normative judgments. Rigorous frameworks such as HIIG’s Impact AI Method additionally rely on interviews, qualitative analysis, and external involvement."
+  },
+  {
+    "objectID": "projects/impact-self-assessment/index.html#framework",
+    "href": "projects/impact-self-assessment/index.html#framework",
+    "title": "AI Impact Self-Assessment",
+    "section": "Towards an Integrated AI Impact Assessment Framework",
+    "text": "Towards an Integrated AI Impact Assessment Framework\n\nThe five-step self-assessment above illustrates one component of a broader research agenda. I am interested in developing an AI-assisted platform across three complementary pillars, with human oversight and independent perspectives throughout.\n\n\n\n\nPOTENTIAL RESEARCH PLATFORM\n\n\nAI-assisted impact assessment\n\n\nFramework-informed · Evidence-oriented · Human-in-the-loop\n\n\n\n\n01 · STRUCTURED ASSESSMENT Evidence & stakeholder perspectives Framework-guided review of documentation, interviews, governance, and potential harms (e.g., HIIG’s Impact AI Method). What do we know and how credible is the evidence?\n\n\n02 · QUANTITATIVE Data & causal evaluation Operational and observational data, descriptive statistics, experiments, and causal designs when appropriate. Did deploying the AI system cause a change in outcomes?\n\n\n03 · INSTITUTIONAL Use & accountability Human review, institutional adoption, governance, and decisions informed by findings. Does the assessment improve decisions and accountability?"
+  },
+  {
+    "objectID": "projects/impact-self-assessment/index.html#about",
+    "href": "projects/impact-self-assessment/index.html#about",
+    "title": "AI Impact Self-Assessment",
+    "section": "About me",
+    "text": "About me\n\n\n\n\n\nCaio Velasco · Data Science · Economics & Public Policy\nI am a Brazilian mechanical engineer (UFRJ) with a Master’s in Economics & Public Policy from UCLA (Lemann Foundation scholarship). I have worked internationally in data science, applied econometrics, machine learning, and data engineering, building production data platforms and collaborating with technical and business teams across the US, Europe, and Brazil.\nMy academic path has also been supported by recognition from UCLA, Lemann Foundation, General Electric Foundation, Yale University, and the Club of Rome.\nI am exploring research opportunities at the intersection of AI, societal impact, and evidence-based public policy.\n\n\n\nBACKGROUND & LINKS\n\nLinkedIn ↗\n\nEngineering · Empirical Research · Applied AI\n\n\n\n\nHIIG’s interest in future organizational self-assessment is a welcome coincidence with my interest in AI-assisted tools and applied AI governance.\nThis page presents my own exploratory user journey, developed in connection with an application to the Impact AI Fellowship 2027. It is not a functioning AI assessment system, has not been empirically validated, and has not been commissioned or endorsed by HIIG. No real AI system has been assessed here.\n© 2026 Caio Velasco. Original concept, writing, and design. HIIG’s Impact AI Method remains the work of its respective authors and institutions."
   },
   {
     "objectID": "projects.html",
@@ -454,6 +517,13 @@
     "title": "Research & Projects",
     "section": "",
     "text": "RESEARCH & PROJECTS\n\n\n\nOur work starts with concrete questions about AI, evidence and governance. Research directions remain open as the Lab develops its understanding of the field."
+  },
+  {
+    "objectID": "projects.html#current-explorations",
+    "href": "projects.html#current-explorations",
+    "title": "Research & Projects",
+    "section": "Current explorations",
+    "text": "Current explorations\n\n\nEXPLORATORY INITIATIVE · IN DEVELOPMENT\n\n\nNavigating Global AI Governance\nGovernance of AI\nInternational CooperationStakeholder Participation\nUnderstanding institutions, mechanisms and pathways for participation. An independent exploration of whether institutional and informational complexity creates barriers to meaningful engagement in global AI governance, and how those barriers might be addressed.\nExplore the project →"
   },
   {
     "objectID": "projects.html#research-questions",
