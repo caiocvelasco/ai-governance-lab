@@ -12,6 +12,23 @@ css: styles.css
 Our work starts with concrete questions about AI, evidence and governance. Research directions remain open as the Lab develops its understanding of the field.
 :::
 
+## Current explorations
+
+::: {.featured-project}
+<div class="eyebrow">EXPLORATORY INITIATIVE · IN DEVELOPMENT</div>
+
+### Navigating Global AI Governance
+
+```{=html}
+<div class="project-tags"><span>Governance of AI</span></div>
+<div class="application-tags"><span>International Cooperation</span><span>Stakeholder Participation</span></div>
+```
+
+Understanding institutions, mechanisms and pathways for participation. An independent exploration of whether institutional and informational complexity creates barriers to meaningful engagement in global AI governance, and how those barriers might be addressed.
+
+[Explore the project →](projects/navigating-global-ai-governance/index.qmd)
+:::
+
 ## Research questions
 
 :::: {.work-grid}
