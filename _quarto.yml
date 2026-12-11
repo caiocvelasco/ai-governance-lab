@@ -24,6 +24,8 @@ website:
       style: docked
       collapse-level: 2
       contents:
+        - text: Learning overview
+          href: learn.qmd
         - text: Landscape
           href: learn/landscape.qmd
         - text: Real-world challenges
