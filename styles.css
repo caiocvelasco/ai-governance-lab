@@ -435,3 +435,13 @@ main h2.agenda-applied { color: #526f61; }
 .learn-reader .reader-footer { border-top:1px solid var(--line); padding-top:18px; margin-top:30px; display:flex; flex-wrap:wrap; gap:18px; }
 .learn-reader .reader-footer a { font-weight:650; font-size:.86rem; }
 @media(max-width:700px) { .learn-reader .reader-split { grid-template-columns:1fr; } #quarto-document-content:has(.learn-reader) { padding:22px 16px 40px!important; } }
+
+/* Landscape: spotlight labels precede headings; whitespace separates sections. */
+.learn-reader.landscape-reader .reader-header { border-bottom:0; padding-bottom:0; margin-bottom:30px; }
+.landscape-reader h2 { border-bottom:0; padding-bottom:0; }
+.landscape-reader .reader-spotlight-label { margin-top:42px; margin-bottom:9px; }
+.landscape-reader h2.reader-spotlight-title { margin-top:0; }
+.reader-tag { display:inline-block; width:fit-content; padding:5px 11px; border:1px solid #e5dce0; border-radius:20px; background:#f1edef; color:var(--plum); font-size:.69rem; font-weight:700; letter-spacing:.055em; line-height:1.4; }
+.reader-tag-neutral { background:#f1efeb; border-color:var(--line); color:var(--muted); }
+.reader-progress { margin-top:18px; }
+.learn-reader .reader-progress p { margin:8px 0 0; font-size:.88rem; color:var(--muted); }
