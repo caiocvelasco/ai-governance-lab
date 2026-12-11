@@ -73,11 +73,25 @@ How can we identify and mitigate AI-related hazards and vulnerabilities?
 :::
 ::::
 
+::: {.learn-example}
+<div class="eyebrow">DISCIPLINE SPOTLIGHT · 3-MINUTE INTRODUCTION</div>
+
+### Technical AI governance
+
+**What is it?** Technical AI governance explores how technical methods and infrastructure can help institutions make and enforce decisions about AI. It connects engineering, evaluation and policy rather than treating them as separate activities.
+
+**What does it look like in practice?** A regulator or company may need to determine whether an AI system satisfies a safety requirement. Technical specialists can design tests, assess the quality of evidence, and communicate limitations to the people responsible for deciding whether and how to deploy it.
+
+**What might practitioners produce?** Evaluation protocols, monitoring tools, technical standards proposals or methods for documenting evidence. These are examples, not a fixed definition of the profession.
+
+**Explore further:** [NIST AI RMF — Measure](https://airc.nist.gov/airmf-resources/playbook/measure/).
+:::
+
 [↑ Back to learning paths](#learning-paths){.learn-back}
 
 ## Real-world challenges {#problems}
 
-Start with a problem rather than a technical method. Consider two hypothetical examples, one for each pillar.
+Start with a problem rather than a technical method. Consider two hypothetical examples, one for each pillar. The social benefits example is developed below as an introductory case.
 
 ::: {.learn-case .home-plum}
 ### Governance of AI
@@ -89,6 +103,16 @@ Start with a problem rather than a technical method. Consider two hypothetical e
 ### AI for Governance
 
 **A public agency uses AI to help review social benefit applications.** Could the tool improve processing while preserving fairness, accountability and opportunities to challenge decisions?
+
+**The problem:** Staff face a backlog of applications and must check documents against eligibility rules.
+
+**A possible solution:** An AI assistant could flag missing information and summarize documents for staff review, without independently deciding eligibility.
+
+**How would we evaluate it?** Compare processing time, error rates, missed eligible applicants and staff workload against the existing process. Examine outcomes across relevant groups and ensure that applicants can challenge decisions.
+
+**What could go wrong?** Incorrect summaries, privacy breaches or excessive reliance on recommendations could undermine the intended benefits. Human review alone is not proof that these risks are controlled.
+
+**Explore further:** [OECD AI Principles](https://oecd.ai/en/ai-principles) and [NIST AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/).
 :::
 
 | Question | Area to explore |
@@ -118,6 +142,22 @@ Identifying, assessing and addressing risks associated with AI throughout its li
 ### AI evaluation
 
 Systematically examining an AI system or its use against defined criteria, such as reliability, safety or performance in a particular context.
+:::
+
+::: {.learn-example}
+<div class="eyebrow">CONCEPT SPOTLIGHT · 3-MINUTE INTRODUCTION</div>
+
+### AI assurance {#ai-assurance}
+
+**What is it?** AI assurance refers to activities that help establish justified confidence that an AI system meets specified requirements. The evidence needed depends on the system, its intended use and the consequences of failure.
+
+**Why does it matter?** A developer's claim that a system is reliable does not, by itself, establish that the system works safely in a particular organization.
+
+**Example:** Before using AI-assisted hiring, an organization might review performance tests, examine errors across relevant groups, assess human oversight and document the limitations of its evidence.
+
+**How does it differ from evaluation?** Evaluation examines performance or other characteristics against criteria. Assurance draws on evaluation and other evidence to support confidence in particular claims. Auditing may contribute an independent or systematic examination, depending on its scope.
+
+**Explore further:** [NIST AI RMF Playbook — Measure](https://airc.nist.gov/airmf-resources/playbook/measure/) and [OECD AI Principles](https://oecd.ai/en/ai-principles). This explanation is a working synthesis, not a formal certification definition.
 :::
 
 These are introductory working explanations, not formal legal definitions. Further topics include trustworthy AI, responsible AI, AI assurance, AI safety and human oversight.
