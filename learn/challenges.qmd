@@ -1,64 +1,132 @@
 ---
 title: "Real-world AI Governance Challenges"
+description: "Explore practical challenges in AI governance and public-sector AI through introductory case studies."
 css: ../styles.css
 page-layout: article
+sidebar: learning
 toc: true
+toc-depth: 2
 toc-location: right
 ---
 
-::: {.learn-page .learn-reader}
+::::: {.learn-page .learn-reader .challenges-reader}
+:::: {.reader-header}
 [← Learning overview](../learn.qmd){.learn-back}
 
-<div class="eyebrow">REAL-WORLD CHALLENGES</div>
+<div class="eyebrow">REAL-WORLD CHALLENGES · CASE GUIDE</div>
 
-# Understand the problems
+# From real-world problems to possible solutions
 
-Start with a problem rather than a technical method. Consider two hypothetical examples, one for each pillar. The social benefits example is developed below as an introductory case.
+Explore how AI creates new governance challenges and how it can help institutions address existing ones.
 
-::: {.learn-case .home-plum}
-### Governance of AI
+::: {.reader-progress}
+<span class="reader-tag reader-tag-neutral">WORK IN PROGRESS</span>
 
-**An organization introduces AI-assisted hiring.** How can it evaluate reliability, potential discrimination and the effectiveness of human oversight before relying on the system?
+This collection will grow as we investigate new problems. The initial cases are hypothetical learning examples, not documented deployments or validated solutions.
+:::
+::::
+
+## How to explore a challenge
+
+We start with the problem, identify who is affected, consider possible responses, and ask what evidence would establish that those responses work.
+
+```{=html}
+<div class="challenge-flow" aria-label="Problem, possible response, evidence, outcomes">
+  <div>Problem</div><span aria-hidden="true">→</span><div>Possible response</div><span aria-hidden="true">→</span><div>Evidence</div><span aria-hidden="true">→</span><div>Outcomes</div>
+</div>
+```
+
+<div class="reader-spotlight-label"><span class="reader-tag">GOVERNANCE OF AI</span><span class="reader-tag reader-tag-neutral">ILLUSTRATIVE CASE</span></div>
+
+## Can organizations rely on AI-assisted hiring? {.reader-spotlight-title}
+
+::: {.reader-panel .home-plum}
+**The challenge**
+
+An employer wants to use AI to screen job applications. How can it establish that the system is reliable, appropriate for the role and does not introduce unjustified disadvantages for applicants?
 :::
 
-::: {.learn-case .home-sage}
-### AI for Governance
+### Who is affected?
 
-**A public agency uses AI to help review social benefit applications.** Could the tool improve processing while preserving fairness, accountability and opportunities to challenge decisions?
+Job applicants, recruiters, hiring managers and the organization responsible for the system.
 
+### What could we do?
 
-#### The problem:
+Develop an assessment process that examines job relevance, errors across relevant groups, data quality, human oversight and the ability to contest decisions. An AI assurance or impact assessment tool could help organize the supporting evidence, but would not itself establish that the system is acceptable.
 
-Staff face a backlog of applications and must check documents against eligibility rules.
+### What would we need to investigate?
 
+:::: {.reader-split}
+::: {.reader-panel .home-neutral}
+**Evidence to collect**
 
-#### A possible solution:
+Screening errors, job-relevant performance, outcomes across relevant groups and the quality of human review.
+:::
+::: {.reader-panel .home-neutral}
+**Risks to address**
 
-An AI assistant could flag missing information and summarize documents for staff review, without independently deciding eligibility.
+Unjustified exclusion, historical bias, privacy risks and excessive reliance on model recommendations.
+:::
+::::
 
+::: {.reader-note}
+**What would success look like?**
 
-#### How would we evaluate it?
-
-Compare processing time, error rates, missed eligible applicants and staff workload against the existing process. Examine outcomes across relevant groups and ensure that applicants can challenge decisions.
-
-
-#### What could go wrong?
-
-Incorrect summaries, privacy breaches or excessive reliance on recommendations could undermine the intended benefits. Human review alone is not proof that these risks are controlled.
-
-**Explore further:** [OECD AI Principles](https://oecd.ai/en/ai-principles) and [NIST AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/).
+A hiring process with demonstrably appropriate performance, accountable decisions and effective safeguards, assessed against a defined baseline and applicable requirements.
 :::
 
-| Question | Area to explore |
-|---|---|
-| What legal requirements apply? | Regulation and compliance |
-| What could go wrong? | Risk management |
-| Is the system reliable? | Technical evaluation |
-| Can we demonstrate safeguards work? | Assurance and auditing |
-| Are citizens receiving better outcomes? | Impact evaluation |
-| When should staff intervene? | Human–AI decision-making |
+**Related disciplines:** [Technical AI governance](landscape.qmd#technical-ai-governance), assurance and auditing, law and regulation.
 
+**Further reading:** [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework).
 
+<div class="reader-spotlight-label"><span class="reader-tag reader-tag-sage">AI FOR GOVERNANCE</span><span class="reader-tag reader-tag-neutral">ILLUSTRATIVE CASE</span></div>
 
-<p class="quiet-note">An evolving introductory learning resource. Examples are illustrative and explanations will be reviewed as the Lab develops its understanding.</p>
+## Can AI improve social benefit administration? {.reader-spotlight-title}
+
+::: {.reader-panel .home-sage}
+**The challenge**
+
+A public agency faces a backlog of social benefit applications. Staff must review documents and check eligibility requirements while ensuring that citizens receive fair and timely decisions.
 :::
+
+### Who is affected?
+
+Applicants, public employees, agency managers and communities relying on public services.
+
+### What could we do?
+
+An AI assistant could identify missing information and summarize documents for staff review, without independently deciding eligibility. The agency would first need to investigate whether the backlog arises from tasks that AI can meaningfully improve.
+
+### What would we need to investigate?
+
+:::: {.reader-split}
+::: {.reader-panel .home-neutral}
+**Evidence to collect**
+
+Processing time, staff workload, error rates and missed eligible applicants compared with the existing process.
+:::
+::: {.reader-panel .home-neutral}
+**Risks to address**
+
+Incorrect summaries, privacy breaches, unequal outcomes and excessive reliance on AI. Human review alone does not establish that these risks are controlled.
+:::
+::::
+
+::: {.reader-note}
+**What would success look like?**
+
+More timely and accurate services without compromising fairness, accountability or applicants' ability to challenge decisions. The benefits should be demonstrated, not assumed.
+:::
+
+**Related disciplines:** [Public policy](landscape.qmd#public-policy), impact evaluation, human–AI decision-making and risk management.
+
+**Further reading:** [OECD AI Principles](https://oecd.ai/en/ai-principles) and [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework).
+
+::: {.reader-footer}
+[← Learning overview](../learn.qmd)
+
+[Landscape](landscape.qmd)
+
+[Next: Glossary →](glossary.qmd)
+:::
+:::::
