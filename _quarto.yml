@@ -13,15 +13,7 @@ website:
     - text: Home
       href: index.qmd
     - text: Learn
-      menu:
-      - text: Learning overview
-        href: learn.qmd
-      - text: Landscape
-        href: learn/landscape.qmd
-      - text: Real-world challenges
-        href: learn/challenges.qmd
-      - text: Glossary
-        href: learn/glossary.qmd
+      href: learn.qmd
     - text: Projects
       href: projects.qmd
     - text: About
@@ -32,8 +24,6 @@ website:
       style: docked
       collapse-level: 2
       contents:
-        - text: Learning overview
-          href: learn.qmd
         - text: Landscape
           href: learn/landscape.qmd
         - text: Real-world challenges
