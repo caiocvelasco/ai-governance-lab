@@ -1,37 +1,44 @@
 ---
-title: "Learn"
+title: "Learn AI Governance"
+description: "An open introductory learning guide to AI governance, its disciplines, real-world challenges and essential concepts."
 css: styles.css
 ---
 
-::: {.page-intro}
-<div class="eyebrow">LEARNING &amp; EXPLORATION</div>
+::: {.learn-page}
+::: {.hero .learn-hero}
+<div class="eyebrow">OPEN LEARNING ENVIRONMENT</div>
 
-# Explore AI governance
+# Discover AI governance.
 
-AI governance is a multidisciplinary field. This evolving learning resource will explore the problems it addresses, the work people do and the concepts they use.
+Explore the disciplines, real-world challenges and essential concepts at the intersection of artificial intelligence and governance. Learn at your own pace, starting wherever your curiosity takes you.
 :::
 
-:::: {.work-grid}
-::: {.work-card}
-### [Landscape](#landscape)
+## Explore the guide {#learning-paths}
 
-Explore the disciplines and how they relate to one another.
-:::
-::: {.work-card}
-### [Real-world problems](#problems)
+Choose one of three sections below. All three are part of this introductory guide on the same page.
 
-Start with a practical question and discover the relevant fields.
-:::
-::: {.work-card}
-### [Glossary](#glossary)
-
-Build an understanding of essential concepts and their differences.
-:::
-::::
+```{=html}
+<nav class="learn-paths" aria-label="Sections of this learning guide">
+<a class="learn-path home-plum" href="#landscape"><svg class="learn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5H5v5m7-5h7v5"/></svg><h3>Landscape</h3><strong>What is this field?</strong><p>Explore the disciplines and how they connect.</p><span>Explore the field ↓</span></a>
+<a class="learn-path home-sage" href="#problems"><svg class="learn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><h3>Real-world challenges</h3><strong>Why does it matter?</strong><p>Discover problems faced by organizations and society.</p><span>Discover challenges ↓</span></a>
+<a class="learn-path home-neutral" href="#glossary"><svg class="learn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3z"/></svg><h3>Glossary</h3><strong>What does it mean?</strong><p>Understand essential concepts and how they differ.</p><span>Explore concepts ↓</span></a>
+</nav>
+```
 
 ## Landscape {#landscape}
 
-A provisional learning map, not an official classification. The disciplines overlap.
+Our two complementary pillars provide a starting point for exploring the field.
+
+```{=html}
+<div class="learn-pillars">
+<div class="learn-pillar home-plum"><h3>Governance of AI</h3><p>How can we ensure that AI is developed and used responsibly?</p></div>
+<div class="learn-pillar home-sage"><h3>AI for Governance</h3><p>How can AI help institutions operate and make better decisions?</p></div>
+</div>
+```
+
+### A multidisciplinary field
+
+The following disciplines overlap and can contribute to both pillars. This is a learning map, not an official classification.
 
 :::: {.research-grid}
 ::: {.research-card}
@@ -66,9 +73,23 @@ How can we identify and mitigate AI-related hazards and vulnerabilities?
 :::
 ::::
 
-## Real-world problems {#problems}
+[↑ Back to learning paths](#learning-paths){.learn-back}
 
-Consider a hypothetical public agency using AI to help review applications for social benefits.
+## Real-world challenges {#problems}
+
+Start with a problem rather than a technical method. Consider two hypothetical examples, one for each pillar.
+
+::: {.learn-case .home-plum}
+### Governance of AI
+
+**An organization introduces AI-assisted hiring.** How can it evaluate reliability, potential discrimination and the effectiveness of human oversight before relying on the system?
+:::
+
+::: {.learn-case .home-sage}
+### AI for Governance
+
+**A public agency uses AI to help review social benefit applications.** Could the tool improve processing while preserving fairness, accountability and opportunities to challenge decisions?
+:::
 
 | Question | Area to explore |
 |---|---|
@@ -79,9 +100,29 @@ Consider a hypothetical public agency using AI to help review applications for s
 | Are citizens receiving better outcomes? | Impact evaluation |
 | When should staff intervene? | Human–AI decision-making |
 
+[↑ Back to learning paths](#learning-paths){.learn-back}
+
 ## Glossary {#glossary}
 
-The glossary will be developed progressively through reading and discussion. Initial topics include AI governance, responsible AI, trustworthy AI, AI evaluation, AI assurance, risk management, AI safety and human oversight.
+A growing directory of concepts. Start with the distinctions below; more detailed explanations and sources will be added as we study them.
+
+::: {.learn-glossary}
+### AI governance
+
+The arrangements, rules, processes and responsibilities that shape how AI is developed, deployed and used.
+
+### AI risk management
+
+Identifying, assessing and addressing risks associated with AI throughout its lifecycle.
+
+### AI evaluation
+
+Systematically examining an AI system or its use against defined criteria, such as reliability, safety or performance in a particular context.
+:::
+
+These are introductory working explanations, not formal legal definitions. Further topics include trustworthy AI, responsible AI, AI assurance, AI safety and human oversight.
+
+[↑ Back to learning paths](#learning-paths){.learn-back}
 
 ## Starting references
 
@@ -89,4 +130,5 @@ The glossary will be developed progressively through reading and discussion. Ini
 - [OECD AI Principles](https://oecd.ai/en/ai-principles)
 - [EU AI Act — Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
 
-<p class="quiet-note">This is an initial learning map, not a comprehensive guide or expert career advice. Definitions, detailed references and professional examples will be added as they are studied and verified.</p>
+<p class="quiet-note">This is an evolving introductory learning resource, not a comprehensive course. The examples are hypothetical; explanations and references will be expanded and reviewed as the Lab develops its understanding.</p>
+:::
