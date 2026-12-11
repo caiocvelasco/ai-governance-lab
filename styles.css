@@ -334,7 +334,7 @@ main h2.agenda-applied { color: #526f61; }
 .home-page .hero h1 { max-width: none; text-wrap: balance; }
 .home-page .hero-links { gap: 12px 19px; }
 .home-page .hero-links p { margin: 0; }
-.home-page h2.home-section-heading { border-top: 1px solid var(--line); padding-top: 28px; margin: 36px 0 12px; }
+.home-page h2.home-section-heading { margin: 48px 0 12px; }
 .home-page .home-section-heading + p { margin: 0 0 18px; color: var(--muted); }
 .home-framework { border: 1px solid var(--line); background: var(--white); border-radius: 16px; padding: clamp(18px, 3.5vw, 32px); margin: 18px 0 0; text-align: center; }
 .home-root { display: flex; flex-direction: column; gap: 5px; padding: 19px; background: #f1efeb; border-radius: 10px; }
@@ -362,5 +362,5 @@ main h2.agenda-applied { color: #526f61; }
   .home-steps, .home-questions { grid-template-columns: 1fr; gap: 12px; }
   .home-fork i { display: none; }
   .home-question h3 { min-height: 0; }
-  .home-page h2.home-section-heading { margin-top: 28px; padding-top: 22px; }
+  .home-page h2.home-section-heading { margin-top: 36px; }
 }
