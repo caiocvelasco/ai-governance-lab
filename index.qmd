@@ -13,7 +13,7 @@ css: styles.css
 AI Governance Lab is an independent initiative exploring how artificial intelligence affects people, organizations and society, with a focus on evidence, evaluation and informed governance.
 
 ::: {.hero-links}
-[Explore AI governance](learn.qmd){.hero-primary}
+[Discover AI governance](learn.qmd){.hero-primary}
 
 [Research & projects →](projects.qmd){.hero-secondary}
 :::
