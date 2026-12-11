@@ -1,65 +1,317 @@
 ---
 title: "AI Governance Glossary"
+description: "An evolving guide to essential AI governance terminology, responsible AI, assurance, safety, evaluation and public-sector innovation."
 css: ../styles.css
 page-layout: article
+sidebar: learning
 toc: true
+toc-depth: 2
 toc-location: right
 ---
 
-::: {.learn-page .learn-reader}
+::::: {.learn-page .learn-reader .glossary-reader}
+:::: {.reader-header}
 [← Learning overview](../learn.qmd){.learn-back}
 
-<div class="eyebrow">GLOSSARY</div>
+<div class="eyebrow">GLOSSARY · CONCEPT GUIDE</div>
 
-# Understand the language
+# Understanding the language of AI governance
 
-A growing directory of concepts. Start with the distinctions below; more detailed explanations and sources will be added as we study them.
+A concise reference for the concepts, acronyms and technical language encountered in AI governance and institutional innovation.
 
-::: {.learn-glossary}
-### AI governance
+::: {.reader-progress}
+<span class="reader-tag reader-tag-neutral">WORK IN PROGRESS</span>
 
-The arrangements, rules, processes and responsibilities that shape how AI is developed, deployed and used.
+These introductory definitions are working explanations, informed by institutional references. Terminology varies across disciplines and legal frameworks. This is a curated starting vocabulary, not a frequency ranking or a formal legal glossary.
+:::
+::::
 
-### AI risk management
+## Explore the vocabulary
 
-Identifying, assessing and addressing risks associated with AI throughout its lifecycle.
+Choose a conceptual family or jump directly to the detailed concept spotlights.
 
-### AI evaluation
+```{=html}
+<nav class="glossary-index" aria-label="Glossary categories">
+<a href="#foundational-concepts"><strong>Foundational concepts</strong><span>5 terms →</span></a>
+<a href="#governance-and-risk"><strong>Governance and risk</strong><span>6 terms →</span></a>
+<a href="#evaluation-and-assurance"><strong>Evaluation and assurance</strong><span>6 terms →</span></a>
+<a href="#trustworthiness-and-system-properties"><strong>Trustworthiness and system properties</strong><span>8 terms →</span></a>
+<a href="#emerging-ai-terminology"><strong>Emerging AI terminology</strong><span>6 terms →</span></a>
+<a href="#ai-for-governance"><strong>AI for Governance</strong><span>6 terms →</span></a>
+</nav>
+```
 
-Systematically examining an AI system or its use against defined criteria, such as reliability, safety or performance in a particular context.
+## Foundational concepts {#foundational-concepts}
+
+::: {.glossary-terms}
+**AI governance**
+
+Rules, institutions, responsibilities and processes that shape AI development and use.
+
+**Responsible AI**
+
+Putting ethical, legal and societal responsibilities into practice when developing and using AI.
+
+**Trustworthy AI**
+
+AI whose relevant characteristics and supporting evidence justify confidence in its intended use.
+
+**AI ethics**
+
+Study of moral questions raised by AI, including fairness, rights and responsibility.
+
+**AI safety**
+
+Preventing or mitigating harm arising from AI systems and their use.
 :::
 
-::: {.learn-example}
-<div class="eyebrow">CONCEPT SPOTLIGHT · 3-MINUTE INTRODUCTION</div>
+## Governance and risk {#governance-and-risk}
 
-### AI assurance {#ai-assurance}
+::: {.glossary-terms}
+**AI risk management**
 
+Identifying, assessing, treating and monitoring risks associated with AI throughout its lifecycle.
 
-#### What is it?
+**Human oversight**
 
-AI assurance refers to activities that help establish justified confidence that an AI system meets specified requirements. The evidence needed depends on the system, its intended use and the consequences of failure.
+Human capacity and responsibility to supervise, intervene in or stop AI-assisted processes as appropriate.
 
+**Human-in-the-loop (HITL)**
 
-#### Why does it matter?
+A design in which humans participate at specified points in an automated process; participation alone does not guarantee effective oversight.
 
-A developer's claim that a system is reliable does not, by itself, establish that the system works safely in a particular organization.
+**Accountability**
 
+Assigning responsibility for decisions and outcomes and enabling actors to explain and answer for them.
 
-#### Example:
+**Regulatory compliance**
 
-Before using AI-assisted hiring, an organization might review performance tests, examine errors across relevant groups, assess human oversight and document the limitations of its evidence.
+Meeting applicable legal and regulatory obligations.
 
+**AI impact assessment (AIA)**
 
-#### How does it differ from evaluation?
-
-Evaluation examines performance or other characteristics against criteria. Assurance draws on evaluation and other evidence to support confidence in particular claims. Auditing may contribute an independent or systematic examination, depending on its scope.
-
-**Explore further:** [NIST AI RMF Playbook — Measure](https://airc.nist.gov/airmf-resources/playbook/measure/) and [OECD AI Principles](https://oecd.ai/en/ai-principles). This explanation is a working synthesis, not a formal certification definition.
+A structured examination of potential or actual consequences of an AI system for people, institutions or the environment.
 :::
 
-These are introductory working explanations, not formal legal definitions. Further topics include trustworthy AI, responsible AI, AI assurance, AI safety and human oversight.
+## Evaluation and assurance {#evaluation-and-assurance}
 
+::: {.glossary-terms}
+**AI assurance**
 
+Activities that provide evidence supporting justified confidence in specified claims about an AI system.
 
-<p class="quiet-note">An evolving introductory learning resource. Examples are illustrative and explanations will be reviewed as the Lab develops its understanding.</p>
+**AI evaluation**
+
+Systematic examination of a system or its use against defined criteria.
+
+**AI auditing**
+
+Systematic examination of an AI system, process or organization against specified criteria.
+
+**Benchmarking**
+
+Comparing performance against a standardized task, dataset, metric or reference.
+
+**Red teaming**
+
+Structured adversarial testing to uncover vulnerabilities, failures or harmful behavior.
+
+**Conformity assessment**
+
+Demonstrating whether specified requirements for a product, system or process are fulfilled.
 :::
+
+## Trustworthiness and system properties {#trustworthiness-and-system-properties}
+
+::: {.glossary-terms}
+**Explainability**
+
+The ability to provide understandable accounts of how or why an AI system produces results.
+
+**Interpretability**
+
+The extent to which a person can understand a system's behavior or the meaning of its outputs; usage overlaps with explainability.
+
+**Transparency**
+
+Making relevant information about AI systems, decisions and processes accessible to appropriate audiences.
+
+**Fairness**
+
+Addressing unjustified differences in treatment or outcomes; the relevant criteria depend on context.
+
+**Bias**
+
+Systematic patterns that can distort outputs or produce unfair outcomes; not every statistical bias is harmful.
+
+**Robustness**
+
+Maintaining acceptable behavior when inputs or operating conditions vary.
+
+**Reliability**
+
+Consistently performing as intended under specified conditions.
+
+**AI security**
+
+Protecting AI systems and their data from unauthorized access, manipulation or disruption.
+:::
+
+## Emerging AI terminology {#emerging-ai-terminology}
+
+::: {.glossary-terms}
+**Frontier AI**
+
+Highly capable AI near the leading edge of current development; the boundary changes over time.
+
+**General-purpose AI**
+
+AI designed for a wide range of tasks or applications; legal definitions may be more specific.
+
+**Foundation model**
+
+A broadly trained model that can be adapted to multiple downstream tasks.
+
+**AI alignment**
+
+Efforts to make AI behavior consistent with intended objectives, constraints or human values.
+
+**Systemic risk**
+
+Risk of widespread or interconnected harm extending beyond an individual system or deployment.
+
+**AI agent**
+
+An AI-enabled system that can take actions toward objectives, often using tools or interacting with an environment.
+:::
+
+## AI for Governance {#ai-for-governance}
+
+::: {.glossary-terms}
+**Digital governance**
+
+Use and oversight of digital technologies in institutional processes and public decision-making.
+
+**GovTech**
+
+Technology and innovation aimed at improving government operations and public services.
+
+**Regulatory technology (RegTech)**
+
+Technology supporting regulatory compliance, supervision or related processes.
+
+**Algorithmic decision-making**
+
+Use of algorithms to make or inform decisions affecting people or organizations.
+
+**Decision support system**
+
+A tool that provides information, analysis or recommendations to assist decision-makers.
+
+**Impact evaluation**
+
+Investigation of the effects attributable to an intervention, using a suitable comparison or causal research design.
+:::
+
+<div class="reader-spotlight-label"><span class="reader-tag">CONCEPT SPOTLIGHT</span></div>
+
+## AI governance, responsible AI and trustworthy AI {.reader-spotlight-title #core-distinctions}
+
+### How do they relate?
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**AI governance**
+
+Who sets the rules, makes decisions and ensures accountability?
+:::
+::: {.reader-panel .home-sage}
+**Responsible AI**
+
+How are responsibilities translated into development and deployment practices?
+:::
+::::
+
+::: {.reader-note}
+**Trustworthy AI**
+
+What properties and evidence support justified confidence in the system? Safety, reliability, fairness, transparency and other characteristics may matter depending on its context.
+:::
+
+AI safety focuses on preventing harm; risk management provides a structured way to identify and address risks. These concepts overlap rather than forming a strict hierarchy.
+
+<div class="reader-spotlight-label"><span class="reader-tag">CONCEPT SPOTLIGHT</span></div>
+
+## AI assurance {.reader-spotlight-title #ai-assurance}
+
+### Why does it matter?
+
+Claims about system reliability are not sufficient evidence. Assurance helps decision-makers examine whether confidence in specified claims is justified.
+
+```{=html}
+<div class="challenge-flow" aria-label="Claims, evidence, assessment, justified confidence">
+<div>Claims</div><span aria-hidden="true">→</span><div>Evidence</div><span aria-hidden="true">→</span><div>Assessment</div><span aria-hidden="true">→</span><div>Justified confidence</div>
+</div>
+```
+
+::: {.reader-panel .home-sage}
+**Practical example · AI-assisted hiring**
+
+An employer might examine job-relevant performance, errors across relevant groups, human oversight and evidence limitations before deciding whether to rely on an AI screening system.
+:::
+
+### How does it differ from evaluation and auditing?
+
+| Concept | Main purpose |
+|---|---|
+| Evaluation | Examine performance or other characteristics against criteria. |
+| Assurance | Use evidence to support confidence in specified claims. |
+| Auditing | Systematically examine a system or process against criteria. |
+
+A successful evaluation does not establish that every relevant risk is controlled. Assurance is not automatically certification.
+
+<div class="reader-spotlight-label"><span class="reader-tag">CONCEPT SPOTLIGHT</span></div>
+
+## AI evaluation {.reader-spotlight-title #ai-evaluation}
+
+### What can we evaluate?
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**System performance**
+
+Accuracy, error patterns, robustness and behavior in relevant conditions.
+:::
+::: {.reader-panel .home-sage}
+**Real-world outcomes**
+
+Decision quality, processing time, workload and consequences for affected people.
+:::
+::::
+
+::: {.reader-panel .home-sage}
+**Practical example · Public services**
+
+A public agency testing a document-review assistant could measure summary errors and compare application processing outcomes with the existing workflow. A suitable comparison design is necessary to attribute improvements to the assistant.
+:::
+
+A strong benchmark score does not necessarily imply better real-world outcomes. See [AI assurance](#ai-assurance) and [real-world challenges](challenges.qmd).
+
+## References and further reading
+
+- [NIST — The Language of Trustworthy AI](https://airc.nist.gov/glossary/)
+- [NIST — AI Risks and Trustworthiness](https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/)
+- [OECD — AI Principles](https://oecd.ai/en/ai-principles)
+- [UK Government — Introduction to AI assurance](https://www.gov.uk/government/publications/introduction-to-ai-assurance/introduction-to-ai-assurance)
+- [UK Government — Portfolio of AI assurance techniques](https://www.gov.uk/guidance/portfolio-of-ai-assurance-techniques)
+
+The definitions are original introductory summaries, not quotations or official definitions attributed to these organizations.
+
+::: {.reader-footer}
+[← Learning overview](../learn.qmd)
+
+[Landscape](landscape.qmd)
+
+[Real-world challenges](challenges.qmd)
+:::
+:::::
