@@ -445,3 +445,17 @@ main h2.agenda-applied { color: #526f61; }
 .reader-tag-neutral { background:#f1efeb; border-color:var(--line); color:var(--muted); }
 .reader-progress { margin-top:18px; }
 .learn-reader .reader-progress p { margin:8px 0 0; font-size:.88rem; color:var(--muted); }
+
+/* Case guide */
+.learn-reader.challenges-reader .reader-header { border-bottom:0; padding-bottom:0; margin-bottom:30px; }
+.challenges-reader h2 { border-bottom:0; padding-bottom:0; }
+.challenges-reader .reader-spotlight-label { display:flex; flex-wrap:wrap; gap:7px; margin-top:42px; margin-bottom:9px; }
+.challenges-reader h2.reader-spotlight-title { margin-top:0; }
+.reader-tag-sage { background:#edf2ee; border-color:#dce8df; color:#526f61; }
+.challenge-flow { display:flex; align-items:stretch; gap:8px; margin:20px 0 28px; }
+.challenge-flow div { flex:1; min-width:0; display:flex; align-items:center; justify-content:center; text-align:center; border:1px solid var(--line); border-radius:8px; padding:12px 7px; background:#f1efeb; color:var(--ink); font-size:.82rem; font-weight:650; line-height:1.4; }
+.challenge-flow div:last-child { background:#edf2ee; border-color:#dce8df; color:#526f61; }
+.challenge-flow > span { align-self:center; color:var(--muted); }
+.challenges-reader .reader-panel { margin-bottom:12px; }
+.challenges-reader .reader-split .reader-panel { margin-bottom:0; }
+@media(max-width:540px) { .challenge-flow { flex-direction:column; } .challenge-flow > span { transform:rotate(90deg); } }
