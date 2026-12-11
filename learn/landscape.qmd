@@ -9,8 +9,8 @@ toc-depth: 2
 toc-location: right
 ---
 
-::::: {.learn-page .learn-reader}
-::: {.reader-header}
+::::: {.learn-page .learn-reader .landscape-reader}
+:::: {.reader-header}
 [← Learning overview](../learn.qmd){.learn-back}
 
 <div class="eyebrow">LANDSCAPE · FIELD GUIDE</div>
@@ -18,7 +18,13 @@ toc-location: right
 # Understanding the AI governance landscape
 
 A map of the field, its disciplines and the kinds of problems practitioners address.
+
+::: {.reader-progress}
+<span class="reader-tag reader-tag-neutral">WORK IN PROGRESS</span>
+
+This guide is being developed progressively as we explore the field. The discipline spotlights are introductory examples, not an exhaustive or definitive classification.
 :::
+::::
 
 ## Two complementary domains
 
@@ -60,9 +66,9 @@ AI governance draws on overlapping fields. The following map is a working learni
 | Economics & societal impacts | Measuring externalities | Evaluating service outcomes |
 | Safety & security | Mitigating AI hazards | Protecting public services |
 
-## Technical AI governance
+<div class="reader-spotlight-label"><span class="reader-tag">DISCIPLINE SPOTLIGHT</span></div>
 
-<div class="eyebrow">DISCIPLINE SPOTLIGHT</div>
+## Technical AI governance {.reader-spotlight-title}
 
 ### What is it?
 
@@ -91,6 +97,39 @@ Evaluation protocols, monitoring tools, technical standards proposals or methods
 **Further reading**
 
 [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — a practical starting point for understanding risk measurement and management.
+:::
+
+<div class="reader-spotlight-label"><span class="reader-tag">DISCIPLINE SPOTLIGHT</span></div>
+
+## Public policy {.reader-spotlight-title}
+
+### What is it?
+
+Public policy examines how institutions identify collective problems, design interventions, implement them and evaluate their consequences. In AI governance, it connects technological developments with public objectives, institutional responsibilities and the needs of affected communities.
+
+### What does it look like in practice?
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**Governance of AI**
+
+Design and evaluate policies that address AI-related risks, balancing public objectives, implementation feasibility and accountability.
+:::
+::: {.reader-panel .home-sage}
+**AI for Governance**
+
+Identify where AI could improve a public service, assess whether adoption addresses the actual problem, and evaluate outcomes for citizens.
+:::
+::::
+
+### What might practitioners produce?
+
+Policy briefs, implementation plans, stakeholder consultations, impact evaluations and recommendations for public institutions. The appropriate output depends on the problem and institutional context.
+
+::: {.reader-note}
+**Further reading**
+
+[OECD AI Principles](https://oecd.ai/en/ai-principles) — a starting point for exploring public policy objectives related to trustworthy AI.
 :::
 
 ::: {.reader-footer}
