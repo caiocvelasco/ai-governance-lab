@@ -1,0 +1,65 @@
+---
+title: "AI Governance Glossary"
+css: ../styles.css
+page-layout: article
+toc: true
+toc-location: right
+---
+
+::: {.learn-page .learn-reader}
+[← Learning overview](../learn.qmd){.learn-back}
+
+<div class="eyebrow">GLOSSARY</div>
+
+# Understand the language
+
+A growing directory of concepts. Start with the distinctions below; more detailed explanations and sources will be added as we study them.
+
+::: {.learn-glossary}
+### AI governance
+
+The arrangements, rules, processes and responsibilities that shape how AI is developed, deployed and used.
+
+### AI risk management
+
+Identifying, assessing and addressing risks associated with AI throughout its lifecycle.
+
+### AI evaluation
+
+Systematically examining an AI system or its use against defined criteria, such as reliability, safety or performance in a particular context.
+:::
+
+::: {.learn-example}
+<div class="eyebrow">CONCEPT SPOTLIGHT · 3-MINUTE INTRODUCTION</div>
+
+### AI assurance {#ai-assurance}
+
+
+#### What is it?
+
+AI assurance refers to activities that help establish justified confidence that an AI system meets specified requirements. The evidence needed depends on the system, its intended use and the consequences of failure.
+
+
+#### Why does it matter?
+
+A developer's claim that a system is reliable does not, by itself, establish that the system works safely in a particular organization.
+
+
+#### Example:
+
+Before using AI-assisted hiring, an organization might review performance tests, examine errors across relevant groups, assess human oversight and document the limitations of its evidence.
+
+
+#### How does it differ from evaluation?
+
+Evaluation examines performance or other characteristics against criteria. Assurance draws on evaluation and other evidence to support confidence in particular claims. Auditing may contribute an independent or systematic examination, depending on its scope.
+
+**Explore further:** [NIST AI RMF Playbook — Measure](https://airc.nist.gov/airmf-resources/playbook/measure/) and [OECD AI Principles](https://oecd.ai/en/ai-principles). This explanation is a working synthesis, not a formal certification definition.
+:::
+
+These are introductory working explanations, not formal legal definitions. Further topics include trustworthy AI, responsible AI, AI assurance, AI safety and human oversight.
+
+
+
+<p class="quiet-note">An evolving introductory learning resource. Examples are illustrative and explanations will be reviewed as the Lab develops its understanding.</p>
+:::
