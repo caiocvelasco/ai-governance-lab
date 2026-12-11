@@ -4,6 +4,7 @@ page-title: "AI Governance Lab"
 css: styles.css
 ---
 
+::: {.home-page}
 ::: {.hero}
 <div class="eyebrow">INDEPENDENT RESEARCH INITIATIVE</div>
 
@@ -18,54 +19,34 @@ AI Governance Lab is an independent initiative exploring how artificial intellig
 :::
 :::
 
-## Our approach
+## Our Approach {.home-section-heading}
 
-We start with meaningful real-world problems, learn from existing knowledge and investigate questions through evidence.
+From real-world problems to knowledge and practical contributions.
 
-:::: {.lifecycle-grid}
-::: {.lifecycle-step}
-<div class="step-number">01</div>
+```{=html}
+<section class="home-framework" aria-label="Our approach">
+  <div class="home-root"><strong>Real-world problems</strong><span>Curiosity is our starting point.</span></div>
+  <div class="home-fork" aria-hidden="true"><i></i></div>
+  <div class="home-steps">
+    <div class="home-step home-plum"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3z"/></svg><span class="home-step-number">01</span><h3>Learn</h3><p>Understand the field and its challenges.</p></div>
+    <div class="home-step home-sage"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M8 10.5h5M10.5 8v5"/></svg><span class="home-step-number">02</span><h3>Research</h3><p>Investigate questions through evidence.</p></div>
+    <div class="home-step home-neutral"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m14 6 4 4M3 21l7-7M12 3l9 9-4 4-9-9z"/></svg><span class="home-step-number">03</span><h3>Build</h3><p>Turn knowledge into useful contributions.</p></div>
+  </div>
+</section>
+```
 
-### Learn
+## Questions That Motivate Us {.home-section-heading}
 
-Understand AI governance, its disciplines, concepts and practical challenges.
+```{=html}
+<div class="home-questions">
+  <div class="home-question home-plum"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/></svg><span class="home-step-number">Evidence &amp; evaluation</span><h3>Can we trust AI-assisted decisions?</h3><p>How do we know whether AI systems are reliable and actually improve human decisions?</p></div>
+  <div class="home-question home-sage"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span class="home-step-number">Societal impacts</span><h3>Who benefits from AI, and who bears its costs?</h3><p>How does AI affect workers, communities and natural resources?</p></div>
+</div>
+```
+
+These questions illustrate our interests, rather than define a fixed research agenda.
+
+[Explore our research questions →](projects.qmd)
+
+<p class="quiet-note">The Lab is an independent, early-stage initiative. Previous project concepts do not represent validated products or completed studies.</p>
 :::
-
-::: {.lifecycle-step}
-<div class="step-number">02</div>
-
-### Research
-
-Investigate how AI systems perform and what consequences they have in practice.
-:::
-
-::: {.lifecycle-step}
-<div class="step-number">03</div>
-
-### Build
-
-Translate knowledge into useful educational resources, research outputs and practical tools.
-:::
-::::
-
-## Questions that motivate us
-
-:::: {.work-grid}
-::: {.work-card}
-### Can we trust AI-assisted decisions?
-
-How can organizations establish that an AI system is reliable, and that its use actually improves decisions?
-:::
-
-::: {.work-card}
-### Who benefits from AI, and who bears its costs?
-
-How can we investigate the effects of AI on workers, communities and natural resources?
-:::
-::::
-
-We approach these questions with an interest in AI evaluation, assurance, human–AI decision-making and societal impacts. These are initial areas of exploration, not a fixed research agenda.
-
-[Explore research and previous concepts →](projects.qmd)
-
-<p class="quiet-note">The Lab is an independent, early-stage initiative. Its educational resources and research interests will develop progressively; previous project concepts do not represent validated products or completed studies.</p>
