@@ -2,20 +2,20 @@
 title: "Learn AI Governance"
 description: "An open introductory learning guide to AI governance, its disciplines, real-world challenges and essential concepts."
 css: styles.css
+sidebar: false
+page-layout: full
 ---
 
-::: {.learn-page}
+::: {.learn-page .learn-overview}
 ::: {.hero .learn-hero}
 <div class="eyebrow">OPEN LEARNING ENVIRONMENT</div>
 
 # Discover AI governance.
 
-Explore the disciplines, real-world challenges and essential concepts at the intersection of artificial intelligence and governance. Learn at your own pace, starting wherever your curiosity takes you.
+A concise, evolving guide to the disciplines, real-world challenges and essential concepts of AI governance.
 :::
 
 ## Explore the guide {#learning-paths}
-
-Choose one of three learning paths. Each opens a dedicated reading environment with chapter navigation.
 
 ```{=html}
 <nav class="learn-paths" aria-label="Sections of this learning guide">
@@ -26,5 +26,5 @@ Choose one of three learning paths. Each opens a dedicated reading environment w
 ```
 
 
-<p class="quiet-note">Explore at your own pace. No prescribed learning sequence.</p>
+<p class="quiet-note">Three learning paths. Explore at your own pace.</p>
 :::
