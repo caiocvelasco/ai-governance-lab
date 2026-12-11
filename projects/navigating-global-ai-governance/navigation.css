@@ -1,0 +1,61 @@
+/* Navigating Global AI Governance — project-specific styles */
+.ng-page { --ng-plum:#f1edef; --ng-sage:#edf2ee; }
+.ng-page h2 { border-bottom:0; padding-bottom:0; margin-top:44px; }
+.ng-page .ng-hero { margin-top:14px; padding:clamp(24px,4vw,44px); }
+.ng-hero h1 { max-width:none; font-size:clamp(2.2rem,4.8vw,3.45rem); }
+.ng-hero p { max-width:none; }
+.ng-hero p+p { margin-top:14px; }
+.ng-tags { display:flex; flex-wrap:wrap; gap:8px; }
+.ng-tags span { display:inline-block; padding:5px 12px; border-radius:24px; background:#fff; border:1px solid #e5dce0; color:var(--plum); font-size:.69rem; font-weight:700; letter-spacing:.045em; }
+.ng-tags span:nth-child(2) { background:var(--ng-plum); }
+.ng-icon { width:30px; height:30px; display:block; margin-bottom:12px; color:inherit; }
+.ng-problems,.ng-policy { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:20px 0; }
+.ng-problems>div,.ng-policy-item { border:1px solid var(--line); border-radius:12px; padding:20px; background:#fff; }
+.ng-problems .ng-icon { color:var(--plum); }
+.ng-problems h3,.ng-policy-item h3 { font-size:1.12rem; line-height:1.3; margin:0 0 10px; letter-spacing:-.02em; }
+.ng-problems p,.ng-policy-item p { font-size:.9rem; margin:0; color:var(--muted); }
+.ng-hypothesis { border-left:4px solid var(--plum); background:var(--ng-plum); border-radius:0 12px 12px 0; padding:22px 26px; margin:26px 0; }
+.ng-hypothesis p { margin:10px 0 0; }
+.ng-hypothesis p:last-child { font-size:.83rem; color:var(--muted); }
+.ng-mechanism { margin:22px 0 30px; }
+.ng-small-label { font-size:.72rem; font-weight:750; letter-spacing:.07em; color:var(--muted); }
+.ng-flow { display:flex; gap:8px; align-items:stretch; margin:14px 0; }
+.ng-flow>div { flex:1; display:flex; align-items:center; justify-content:center; min-width:0; text-align:center; padding:16px 10px; border-radius:9px; background:#f1efeb; border:1px solid var(--line); font-size:.86rem; font-weight:650; }
+.ng-flow>div:last-child { background:var(--ng-plum); color:var(--plum); border-color:#e5dce0; }
+.ng-flow>span { align-self:center; color:var(--muted); }
+.ng-mechanism p,.ng-caption { font-size:.84rem; color:var(--muted); }
+.ng-question { padding:26px 0 0; }
+.ng-question h2 { color:var(--plum); font-size:clamp(1.65rem,3.4vw,2.4rem); line-height:1.25; margin:10px 0 0; max-width:850px; }
+.ng-framework,.ng-journey { border:1px solid var(--line); background:#fff; border-radius:16px; padding:24px; margin:24px 0 12px; }
+.ng-framework-top,.ng-framework-bottom { text-align:center; background:#f1efeb; padding:16px; border-radius:9px; font-weight:700; font-size:1.1rem; }
+.ng-framework-bottom { background:var(--ng-sage); color:#526f61; }
+.ng-connector { width:1px; height:22px; background:var(--line); margin:auto; }
+.ng-areas { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.ng-areas article { display:flex; flex-direction:column; padding:23px; border:1px solid var(--line); border-radius:12px; }
+.ng-areas h3 { color:inherit; margin:0 0 10px; font-size:1.3rem; letter-spacing:-.025em; }
+.ng-areas strong { color:var(--ink); font-size:.98rem; }
+.ng-areas p { color:var(--muted); font-size:.91rem; margin:8px 0 18px; }
+.ng-output { margin-top:auto; padding-top:12px; border-top:1px solid rgba(98,101,112,.18); font-size:.83rem; color:var(--muted); line-height:1.55; }
+.ng-output b { color:inherit; }
+.ng-journey-start,.ng-journey-middle { padding:17px 22px; text-align:center; background:#f1efeb; border-radius:9px; }
+.ng-journey-middle { background:var(--ng-plum); color:var(--plum); }
+.ng-journey strong,.ng-journey small { display:block; }
+.ng-journey small { font-size:.86rem; color:var(--muted); margin-top:4px; }
+.ng-down { text-align:center; padding:3px; color:var(--muted); font-size:1.2rem; }
+.ng-paths { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.ng-paths a { text-decoration:none; display:flex; align-items:center; justify-content:space-between; gap:8px; padding:15px; border:1px solid var(--line); border-radius:9px; font-size:.88rem; font-weight:650; }
+.ng-paths a:hover,.ng-paths a:focus-visible { border-color:var(--plum); }
+.ng-page li { margin-bottom:8px; line-height:1.65; }
+.ng-page .table { font-size:.9rem; line-height:1.55; }
+.ng-page .table th { background:#f1efeb; }
+.ng-page .table td,.ng-page .table th { padding:12px; border-color:var(--line); }
+.ng-status { border:1px solid var(--line); background:#fff; padding:26px; border-radius:12px; margin-top:36px; }
+.ng-status h2 { margin:12px 0; }
+.ng-status p:last-child { margin-bottom:0; }
+@media(max-width:700px) {
+ .ng-problems,.ng-policy,.ng-paths,.ng-areas { grid-template-columns:1fr; }
+ .ng-flow { flex-direction:column; } .ng-flow>span { transform:rotate(90deg); }
+ .ng-framework,.ng-journey { padding:15px; }
+ .ng-page h2 { margin-top:32px; }
+ .ng-question h2,.ng-status h2 { margin-top:10px; }
+}
