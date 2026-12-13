@@ -4,8 +4,14 @@ project:
   resources:
   - CNAME
   - images/caio_ucla.JPG
+  - images/social-preview.png
 website:
   title: AI Governance Lab
+  site-url: "https://aigovernancelab.org"
+  description: "An independent initiative for learning, research and development at the intersection of artificial intelligence, governance and public policy."
+  image: images/social-preview.png
+  open-graph: true
+  twitter-card: true
   google-analytics: "G-DVYD0LK26Z"
   navbar:
     background: light
