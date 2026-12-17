@@ -16,4 +16,4 @@ git pull; quarto render; quarto preview; after review, quarto publish gh-pages. 
 Responsive 2×2 overview, simplified headers and dates, discipline directory with expandable original landscape material, contextual source links, community video acknowledgement and homepage collaboration invitation. Foundations remains a single page until content warrants subdivision. No formal partners claimed. Video creator and playback still unverified; render, mobile review and publication pending.
 
 ## Audience follow-up
-Homepage interim Stay connected CTA links to founder's LinkedIn. Email subscription requires a real private signup endpoint and consent notice; not yet configured. Local Quarto publication remains required (no existing Actions workflow found).
+Homepage Stay connected CTA links to the user-provided Google Forms responder URL. Verify anonymous access, consent, private response storage and a test submission before relying on collection. LinkedIn remains in collaboration section. Local Quarto publication remains required (no existing Actions workflow found).
