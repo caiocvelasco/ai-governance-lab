@@ -17,3 +17,6 @@ Responsive 2×2 overview, simplified headers and dates, discipline directory wit
 
 ## Audience follow-up
 Homepage Stay connected CTA links to the user-provided Google Forms responder URL. Verify anonymous access, consent, private response storage and a test submission before relying on collection. LinkedIn remains in collaboration section. Local Quarto publication remains required (no existing Actions workflow found).
+
+## Agentic AI Governance — 2026-12-17
+Added introductory learning guide with action-cycle visual, data platform case, control/evidence matrix and general institutional references. Integrated sidebar, landscape directory, glossary and technical governance cross-link. No new dependencies or research project. Source on main; local render, editorial review of agent-specific sources and gh-pages publication pending.
