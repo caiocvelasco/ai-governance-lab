@@ -14,3 +14,6 @@ git pull; quarto render; quarto preview; after review, quarto publish gh-pages. 
 
 ## UX refinement — 2026-12-17
 Responsive 2×2 overview, simplified headers and dates, discipline directory with expandable original landscape material, contextual source links, community video acknowledgement and homepage collaboration invitation. Foundations remains a single page until content warrants subdivision. No formal partners claimed. Video creator and playback still unverified; render, mobile review and publication pending.
+
+## Audience follow-up
+Homepage interim Stay connected CTA links to founder's LinkedIn. Email subscription requires a real private signup endpoint and consent notice; not yet configured. Local Quarto publication remains required (no existing Actions workflow found).
