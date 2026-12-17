@@ -23,6 +23,7 @@ AI governance brings together different fields of knowledge. Explore their quest
 <a href="ai-safety.html"><strong>AI Safety →</strong><span>Understanding and mitigating risks arising from AI systems.</span></a>
 <a href="technical-ai-governance.html"><strong>Technical AI Governance →</strong><span>Connecting technical evidence with governance decisions.</span></a>
 <a href="responsible-ai.html"><strong>Responsible AI →</strong><span>Translating ethical and societal responsibilities into practice.</span></a>
+<a href="agentic-ai-governance.html"><strong>Agentic AI Governance →</strong><span>Governing delegated actions, autonomy and tool use.</span></a>
 </nav>
 ```
 
