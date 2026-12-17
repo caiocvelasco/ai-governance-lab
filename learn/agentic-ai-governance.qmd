@@ -1,0 +1,103 @@
+---
+title: "Agentic AI Governance"
+description: "Governing AI systems that plan, use tools and act on delegated objectives."
+css: ../styles.css
+page-layout: article
+sidebar: learning
+toc: true
+toc-depth: 2
+toc-location: right
+---
+
+::::: {.learn-page .learn-reader}
+<div class="eyebrow">LEARNING CENTRE · INTRODUCTORY GUIDE</div>
+
+# Agentic AI Governance
+
+From governing generated outputs to governing delegated actions.
+
+<p class="learn-updated">Last updated: <time datetime="2026-12-17">17 December 2026</time></p>
+
+## 1. What is it?
+
+Agentic AI governance concerns the rules, responsibilities and technical controls governing AI systems that pursue objectives through actions in an environment. An agent may plan, use tools, observe results and adapt its next steps. Autonomy varies by design; not every tool-using system is highly autonomous.
+
+```{=html}
+<div class="challenge-flow" aria-label="Objective, plan, authorized action, observation and review">
+<div>Objective</div><span aria-hidden="true">→</span><div>Plan</div><span aria-hidden="true">→</span><div>Authorized action</div><span aria-hidden="true">→</span><div>Observe &amp; review</div>
+</div>
+```
+
+::: {.reader-note}
+The agent may repeat this cycle within defined limits. Human oversight, permissions, monitoring and stop conditions apply throughout, not only at the final output.
+:::
+
+## 2. What questions does it address?
+
+| Dimension | Governance question |
+|---|---|
+| Delegation | Who authorizes the objective and scope? |
+| Permissions | Which tools, data and actions are allowed? |
+| Oversight | When is human approval or intervention required? |
+| Accountability | Who owns the system and responds to failures? |
+| Traceability | Can actions and their consequences be reconstructed? |
+| Security | How are untrusted inputs and unauthorized actions handled? |
+| Assurance | What evidence supports safe and reliable operation? |
+
+## 3. Key concepts
+
+Bounded autonomy, least privilege, approval gates, action budgets, audit trails, prompt injection, runtime monitoring and multi-agent coordination. See the [glossary](glossary.qmd).
+
+A model evaluation alone is insufficient to establish the reliability of an agent: tools, permissions, environment and sequences of actions also need evaluation.
+
+## 4. A practical example
+
+::: {.reader-panel .home-sage}
+**Hypothetical case · Data platform agent**
+
+An agent investigates a failed data pipeline, reads logs and proposes a repair. It can query approved datasets using read-only credentials, but cannot deploy changes or access restricted customer data. A responsible engineer reviews proposed changes before deployment.
+:::
+
+| Risk | Illustrative control | Evidence to examine |
+|---|---|---|
+| Unauthorized access | Scoped credentials | Denied-access tests |
+| Incorrect pipeline change | Human approval and version control | Approval records and rollback tests |
+| Misleading metrics | Validated semantic definitions | Metric reconciliation |
+| Untrusted tool output | Treat external content as data, not authority | Adversarial test results |
+| Repeated or costly actions | Execution limits and stop conditions | Budget and termination tests |
+
+These controls are illustrative, not proof of compliance. Test both successful tasks and failure scenarios, including whether escalation and recovery work.
+
+## 5. Relationship with AI governance
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**Governance of AI**
+
+Define who can delegate authority to agents, what actions are acceptable and how institutions assess and monitor them.
+:::
+::: {.reader-panel .home-sage}
+**AI for Governance**
+
+Explore agents that support public services or policy workflows, while evaluating their effectiveness and maintaining institutional accountability.
+:::
+::::
+
+Agentic AI governance is a cross-cutting topic connecting [Technical AI Governance](technical-ai-governance.qmd), [AI Safety](ai-safety.qmd) and [Responsible AI](responsible-ai.qmd). Existing risk-management principles remain relevant; specific legal obligations depend on the system, use and jurisdiction.
+
+## 6. Curated learning resources
+
+- [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1) — general governance, mapping, measurement and risk management guidance.
+- [NIST Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1) — generative AI risk management guidance; not an agent-specific certification standard.
+- [OECD AI Principles](https://oecd.ai/en/ai-principles) — institutional principles for trustworthy AI.
+
+These are starting points for learning, not an exhaustive survey of agent-specific frameworks.
+
+## Related disciplines
+
+[Technical AI Governance](technical-ai-governance.qmd) · [AI Safety](ai-safety.qmd) · [Responsible AI](responsible-ai.qmd) · [Landscape](landscape.qmd)
+
+::: {.reader-note}
+**Learning motivation:** Stakeholder discussions during the December 2026 UN Global Dialogue consultation prompted this topic. This guide is an independent educational contribution, not an official UN position.
+:::
+:::::
