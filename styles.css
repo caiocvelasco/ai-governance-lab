@@ -485,3 +485,5 @@ main h2.agenda-applied { color: #526f61; }
 .discipline-directory a:hover,.discipline-directory a:focus-visible{border-color:var(--plum);}
 .discipline-directory strong{display:block;color:var(--plum);margin-bottom:5px;}
 .discipline-directory span{color:var(--muted);}
+
+.home-connect{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 22px;margin:20px 0 30px;border:1px solid var(--line);border-radius:12px;background:#fff;}.home-connect strong{font-size:1.1rem;color:var(--plum);}.home-connect p{margin:4px 0 0;color:var(--muted);font-size:.92rem;}.home-connect a{display:inline-block;background:var(--plum);color:#fff;padding:10px 16px;border-radius:7px;text-decoration:none;font-weight:600;white-space:nowrap;}.home-connect a:hover,.home-connect a:focus-visible{background:var(--plum-dark);color:#fff;}@media(max-width:600px){.home-connect{align-items:flex-start;flex-direction:column;gap:12px;}}

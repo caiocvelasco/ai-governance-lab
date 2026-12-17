@@ -19,6 +19,13 @@ AI Governance Lab is an independent research and innovation initiative exploring
 :::
 :::
 
+```{=html}
+<section class="home-connect" aria-label="Stay connected">
+<div><strong>Stay connected</strong><p>Follow new learning resources, research and projects from the Lab.</p></div>
+<a href="https://www.linkedin.com/in/caiovelasco/">Connect on LinkedIn</a>
+</section>
+```
+
 ## Our Approach {.home-section-heading}
 
 Two complementary pillars, one problem-driven approach.
@@ -64,13 +71,7 @@ AI governance is an interdisciplinary and collective endeavour. We welcome conne
 
 [Get to know the Lab and connect](about.qmd)
 
-::: {.reader-panel .home-plum}
-## Stay connected
 
-Interested in new learning resources, research and projects from the AI Governance Lab? Follow the founder on LinkedIn for updates, or send a message to express interest in future email updates.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/caiovelasco/){.hero-primary}
-:::
 
 <p class="quiet-note">The Lab is an independent, early-stage initiative. Previous project concepts do not represent validated products or completed studies.</p>
 :::
