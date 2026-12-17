@@ -48,7 +48,7 @@ Technical evidence supports accountable decisions but does not itself determine 
 
 ## Related disciplines
 
-[AI Safety](ai-safety.qmd) · [Responsible AI](responsible-ai.qmd)
+[AI Safety](ai-safety.qmd) · [Responsible AI](responsible-ai.qmd) · [Agentic AI Governance](agentic-ai-governance.qmd)
 
 ## Sources & Further Reading
 
