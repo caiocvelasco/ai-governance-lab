@@ -30,7 +30,7 @@ Choose a conceptual family or jump directly to the detailed concept spotlights.
 <a href="#governance-and-risk"><strong>Governance and risk</strong><span>6 terms →</span></a>
 <a href="#evaluation-and-assurance"><strong>Evaluation and assurance</strong><span>6 terms →</span></a>
 <a href="#trustworthiness-and-system-properties"><strong>Trustworthiness and system properties</strong><span>8 terms →</span></a>
-<a href="#emerging-ai-terminology"><strong>Emerging AI terminology</strong><span>6 terms →</span></a>
+<a href="#emerging-ai-terminology"><strong>Emerging AI terminology</strong><span>7 terms →</span></a>
 <a href="#ai-for-governance"><strong>AI for Governance</strong><span>6 terms →</span></a>
 </nav>
 ```
@@ -174,9 +174,13 @@ Efforts to make AI behavior consistent with intended objectives, constraints or 
 
 Risk of widespread or interconnected harm extending beyond an individual system or deployment.
 
-**AI agent**
+**[AI agent](agentic-ai-governance.qmd)**
 
 An AI-enabled system that can take actions toward objectives, often using tools or interacting with an environment.
+
+**[Agentic AI governance](agentic-ai-governance.qmd)**
+
+Rules, responsibilities and controls for AI systems that act on delegated objectives.
 :::
 
 ## AI for Governance {#ai-for-governance}
