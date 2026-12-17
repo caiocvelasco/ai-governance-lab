@@ -1,0 +1,48 @@
+---
+title: "Foundations"
+description: "A starting point for understanding AI, governance and risk."
+css: ../styles.css
+page-layout: article
+sidebar: learning
+toc: true
+toc-depth: 2
+toc-location: right
+bibliography: references.bib
+---
+
+::::: {.learn-page .learn-reader}
+[← Landscape](landscape.qmd){.learn-back}
+
+<div class="eyebrow">LEARNING CENTRE · INTRODUCTORY GUIDE</div>
+
+# Foundations
+
+A starting point for understanding AI, governance and risk.
+
+::: {.reader-progress}
+<span class="reader-tag reader-tag-neutral">INTRODUCTORY · WORK IN PROGRESS</span>
+
+Draft prepared 17 December 2026; editorial review pending. This is an introductory synthesis, not a definitive taxonomy.
+:::
+
+## Artificial intelligence
+
+AI systems produce outputs such as predictions, recommendations or generated content. Their behavior depends on design, data and context of use.
+
+## Governance
+
+Governance concerns rules, responsibilities and decisions shaping AI development and use. It includes organizational practices and public institutions.
+
+## Risks and impacts
+
+A risk assessment considers possible adverse outcomes, their likelihood and severity, and uncertainty. Actual impacts require evidence from deployment and affected populations. The NIST AI RMF provides a structured starting point [@nist2023].
+
+## Continue learning
+
+[Landscape & Disciplines](landscape.qmd) · [Real-world challenges](challenges.qmd) · [Glossary](glossary.qmd)
+
+## References
+
+::: {#refs}
+:::
+:::::

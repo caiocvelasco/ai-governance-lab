@@ -1,0 +1,109 @@
+---
+title: "AI Safety"
+description: "Understanding and mitigating risks arising from artificial intelligence systems."
+css: ../styles.css
+page-layout: article
+sidebar: learning
+toc: true
+toc-depth: 2
+toc-location: right
+bibliography: references.bib
+---
+
+::::: {.learn-page .learn-reader}
+[← Landscape](landscape.qmd){.learn-back}
+
+<div class="eyebrow">LEARNING CENTRE · INTRODUCTORY GUIDE</div>
+
+# AI Safety
+
+Understanding and mitigating risks arising from artificial intelligence systems.
+
+::: {.reader-progress}
+<span class="reader-tag reader-tag-neutral">INTRODUCTORY · WORK IN PROGRESS</span>
+
+Draft prepared 17 December 2026; editorial review pending. This is an introductory synthesis, not a definitive taxonomy.
+:::
+
+## 1. What is AI Safety?
+
+AI safety studies how to prevent and mitigate harmful outcomes from AI systems. It includes technical work on unintended behavior and reliability, and overlaps with security, misuse prevention and broader risk management. The scope varies across communities. A foundational research agenda identifies problems involving objectives, supervision and changing operating conditions [@amodei2016].
+
+## 2. What questions does it address?
+
+- How can systems behave as intended under unfamiliar conditions?
+- How can we detect harmful capabilities and failure modes before deployment?
+- How can people supervise, intervene in or stop systems effectively?
+
+## 3. Key concepts
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**Alignment**
+
+Making behavior consistent with intended objectives and constraints.
+:::
+::: {.reader-panel .home-sage}
+**Robustness**
+
+Maintaining acceptable behavior as conditions change.
+:::
+::: {.reader-panel .home-sage}
+**Interpretability**
+
+Understanding aspects of a system's behavior or internal processes.
+:::
+::: {.reader-panel .home-plum}
+**Evaluation**
+
+Examining capabilities, limitations and risks against defined criteria.
+:::
+::::
+
+See the [glossary](glossary.qmd) for related terminology.
+
+## 4. A practical example
+
+::: {.reader-panel .home-sage}
+**Hypothetical case · Public benefits assistant**
+
+An agency plans to use AI to help citizens understand eligibility. Incorrect advice could discourage eligible people from applying. Test representative and unusual cases, document errors, establish human escalation and monitor outcomes. Testing reduces uncertainty but cannot guarantee safety.
+:::
+
+```{=html}
+<div class="challenge-flow" aria-label="System, evaluation, mitigation, monitoring"><div>AI system</div><span aria-hidden="true">→</span><div>Evaluation</div><span aria-hidden="true">→</span><div>Mitigation</div><span aria-hidden="true">→</span><div>Monitoring</div></div>
+```
+
+## 5. Relationship with AI governance
+
+Safety evaluations can inform deployment decisions, oversight and risk management. Governance determines who is responsible, what evidence is required and when intervention is warranted [@nist2023]. Safety is not synonymous with compliance or responsible AI.
+
+## 6. Curated learning resources
+
+### Understand
+
+**AI Safety — community-shared video**
+
+Suggested through the AI Safety Barcelona community. Creator, title and content review pending; included as a learning suggestion, not scientific evidence.
+
+{{< video https://www.youtube.com/watch?v=-95jMiZiDB0 >}}
+
+[Watch directly on YouTube](https://www.youtube.com/watch?v=-95jMiZiDB0)
+
+### Explore
+
+[NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1) — institutional guidance on risk and trustworthiness.
+
+### Deepen
+
+[Concrete Problems in AI Safety](https://arxiv.org/abs/1606.06565) — foundational 2016 research preprint on accident risks; not a comprehensive account of current AI safety.
+
+## Related disciplines
+
+[Technical AI Governance](technical-ai-governance.qmd) · [Responsible AI](responsible-ai.qmd)
+
+## References
+
+::: {#refs}
+:::
+:::::

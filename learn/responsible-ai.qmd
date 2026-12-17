@@ -1,0 +1,66 @@
+---
+title: "Responsible AI"
+description: "Translating ethical and societal responsibilities into AI development and use."
+css: ../styles.css
+page-layout: article
+sidebar: learning
+toc: true
+toc-depth: 2
+toc-location: right
+bibliography: references.bib
+---
+
+::::: {.learn-page .learn-reader}
+[← Landscape](landscape.qmd){.learn-back}
+
+<div class="eyebrow">LEARNING CENTRE · INTRODUCTORY GUIDE</div>
+
+# Responsible AI
+
+Translating ethical and societal responsibilities into AI development and use.
+
+::: {.reader-progress}
+<span class="reader-tag reader-tag-neutral">INTRODUCTORY · WORK IN PROGRESS</span>
+
+Draft prepared 17 December 2026; editorial review pending. This is an introductory synthesis, not a definitive taxonomy.
+:::
+
+## 1. What is it?
+
+Responsible AI concerns the practices through which organizations address ethical, legal and societal responsibilities throughout the AI lifecycle. Definitions vary. The OECD principles provide one influential policy framework [@oecd2019].
+
+## 2. What questions does it address?
+
+Who might be affected? How can unfair outcomes be identified? Who is accountable, and how can people challenge decisions?
+
+## 3. Key concepts
+
+Fairness, transparency, privacy, accountability and human oversight. See the [glossary](glossary.qmd).
+
+## 4. A practical example
+
+::: {.reader-panel .home-sage}
+**Hypothetical case · Public benefits assistant**
+
+Consult affected communities, assess accessibility and error patterns across relevant groups, protect personal data and provide a route to human assistance.
+:::
+
+## 5. Relationship with AI governance
+
+Responsible AI translates governance objectives into organizational practices. It overlaps with safety and assurance but also addresses broader rights and societal impacts.
+
+## 6. Curated learning resources
+
+**Understand / Explore:** [OECD AI Principles](https://www.oecd.org/en/topics/ai-principles.html) — normative policy guidance.
+
+**Deepen:** Further research literature will be added after review.
+
+## Related disciplines
+
+[AI Safety](ai-safety.qmd) · [Technical AI Governance](technical-ai-governance.qmd)
+
+## References
+
+::: {#refs}
+:::
+:::::

@@ -48,7 +48,7 @@ Choose a conceptual family or jump directly to the detailed concept spotlights.
 
 Rules, institutions, responsibilities and processes that shape AI development and use.
 
-**Responsible AI**
+**[Responsible AI](responsible-ai.qmd)**
 
 Putting ethical, legal and societal responsibilities into practice when developing and using AI.
 
@@ -60,7 +60,7 @@ AI whose relevant characteristics and supporting evidence justify confidence in 
 
 Study of moral questions raised by AI, including fairness, rights and responsibility.
 
-**AI safety**
+**[AI safety](ai-safety.qmd)**
 
 Preventing or mitigating harm arising from AI systems and their use.
 :::

@@ -1,0 +1,13 @@
+# Project state — 2026-12-17
+
+## Current implementation
+Quarto website at aigovernancelab.org; source main, publication gh-pages. Existing Home, Learn, Projects and About preserved. Learning Centre MVP adds Foundations and three discipline pages, shared bibliography and glossary links. AI Safety is the pilot; other pages are shorter introductory drafts. Existing landscape spotlights and challenges retained.
+
+## Decisions
+Static Quarto, existing CSS and sidebar; no database or new dependencies. Discipline template: definition, questions, concepts, hypothetical case, governance relationship, curated resources, references and related links. Distinguish introductory media, institutional guidance and research. Manual curation; editorial review pending.
+
+## Pending / limitations
+Render locally, inspect desktop/mobile navigation and video playback, verify video metadata and content before editorial endorsement. Publish via quarto publish gh-pages after review. Deployment not verified for this batch. Expand learning content gradually. Opportunities MVP and research projects are separate pending work tracked in Trello.
+
+## Next steps
+git pull; quarto render; quarto preview; after review, quarto publish gh-pages. Keep this file current after substantial changes.

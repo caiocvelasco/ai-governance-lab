@@ -1,0 +1,66 @@
+---
+title: "Technical AI Governance"
+description: "Connecting technical evidence and infrastructure with institutional decisions."
+css: ../styles.css
+page-layout: article
+sidebar: learning
+toc: true
+toc-depth: 2
+toc-location: right
+bibliography: references.bib
+---
+
+::::: {.learn-page .learn-reader}
+[← Landscape](landscape.qmd){.learn-back}
+
+<div class="eyebrow">LEARNING CENTRE · INTRODUCTORY GUIDE</div>
+
+# Technical AI Governance
+
+Connecting technical evidence and infrastructure with institutional decisions.
+
+::: {.reader-progress}
+<span class="reader-tag reader-tag-neutral">INTRODUCTORY · WORK IN PROGRESS</span>
+
+Draft prepared 17 December 2026; editorial review pending. This is an introductory synthesis, not a definitive taxonomy.
+:::
+
+## 1. What is it?
+
+Technical AI governance explores how engineering and measurement can support governance decisions. It is an evolving interdisciplinary area rather than a single standardized profession.
+
+## 2. What questions does it address?
+
+How can institutions specify measurable requirements, assess evidence and monitor systems after deployment?
+
+## 3. Key concepts
+
+Evaluation, assurance, traceability and monitoring. See the [glossary](glossary.qmd).
+
+## 4. A practical example
+
+::: {.reader-panel .home-sage}
+**Hypothetical case · Public benefits assistant**
+
+Define acceptable error criteria, document test coverage and limitations, record model changes and establish escalation thresholds before deployment.
+:::
+
+## 5. Relationship with AI governance
+
+Technical evidence supports accountable decisions but does not itself determine acceptable risk or establish legal compliance. NIST's framework connects measurement with governance and risk management [@nist2023].
+
+## 6. Curated learning resources
+
+**Understand / Explore:** [NIST AI RMF](https://doi.org/10.6028/NIST.AI.100-1) — institutional guidance, not a certification standard.
+
+**Deepen:** Further research literature will be added after review.
+
+## Related disciplines
+
+[AI Safety](ai-safety.qmd) · [Responsible AI](responsible-ai.qmd)
+
+## References
+
+::: {#refs}
+:::
+:::::

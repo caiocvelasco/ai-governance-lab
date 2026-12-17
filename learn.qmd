@@ -19,6 +19,7 @@ A concise, evolving guide to the disciplines, real-world challenges and essentia
 
 ```{=html}
 <nav class="learn-paths" aria-label="Sections of this learning guide">
+<a class="learn-path home-neutral" href="learn/foundations.html"><h3>Foundations</h3><strong>Where do I start?</strong><p>Understand AI, governance and risk.</p><span>Start learning →</span></a>
 <a class="learn-path home-plum" href="learn/landscape.html"><svg class="learn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5H5v5m7-5h7v5"/></svg><h3>Landscape</h3><strong>What is this field?</strong><p>Explore the disciplines and how they connect.</p><span>Explore the field →</span></a>
 <a class="learn-path home-sage" href="learn/challenges.html"><svg class="learn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><h3>Real-world challenges</h3><strong>Why does it matter?</strong><p>Discover problems faced by organizations and society.</p><span>Discover challenges →</span></a>
 <a class="learn-path home-neutral" href="learn/glossary.html"><svg class="learn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3z"/></svg><h3>Glossary</h3><strong>What does it mean?</strong><p>Understand essential concepts and how they differ.</p><span>Explore concepts →</span></a>
@@ -26,5 +27,5 @@ A concise, evolving guide to the disciplines, real-world challenges and essentia
 ```
 
 
-<p class="quiet-note">Three learning paths. Explore at your own pace.</p>
+<p class="quiet-note">Four learning paths. Explore at your own pace.</p>
 :::

@@ -32,8 +32,14 @@ website:
       contents:
         - text: Learning overview
           href: learn.qmd
-        - text: Landscape
+        - text: Foundations
+          href: learn/foundations.qmd
+        - section: Landscape & Disciplines
           href: learn/landscape.qmd
+          contents:
+            - learn/ai-safety.qmd
+            - learn/technical-ai-governance.qmd
+            - learn/responsible-ai.qmd
         - text: Real-world challenges
           href: learn/challenges.qmd
         - text: Glossary
