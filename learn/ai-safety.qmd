@@ -7,27 +7,20 @@ sidebar: learning
 toc: true
 toc-depth: 2
 toc-location: right
-bibliography: references.bib
 ---
 
 ::::: {.learn-page .learn-reader}
-[← Landscape](landscape.qmd){.learn-back}
-
 <div class="eyebrow">LEARNING CENTRE · INTRODUCTORY GUIDE</div>
 
 # AI Safety
 
 Understanding and mitigating risks arising from artificial intelligence systems.
 
-::: {.reader-progress}
-<span class="reader-tag reader-tag-neutral">INTRODUCTORY · WORK IN PROGRESS</span>
-
-Draft prepared 17 December 2026; editorial review pending. This is an introductory synthesis, not a definitive taxonomy.
-:::
+<p class="learn-updated">Last updated: <time datetime="2026-12-17">17 December 2026</time></p>
 
 ## 1. What is AI Safety?
 
-AI safety studies how to prevent and mitigate harmful outcomes from AI systems. It includes technical work on unintended behavior and reliability, and overlaps with security, misuse prevention and broader risk management. The scope varies across communities. A foundational research agenda identifies problems involving objectives, supervision and changing operating conditions [@amodei2016].
+AI safety studies how to prevent and mitigate harmful outcomes from AI systems. It includes technical work on unintended behavior and reliability, and overlaps with security, misuse prevention and broader risk management. The scope varies across communities. A foundational research agenda identifies problems involving objectives, supervision and changing operating conditions (see [Concrete Problems in AI Safety (2016)](https://arxiv.org/abs/1606.06565)).
 
 ## 2. What questions does it address?
 
@@ -76,17 +69,19 @@ An agency plans to use AI to help citizens understand eligibility. Incorrect adv
 
 ## 5. Relationship with AI governance
 
-Safety evaluations can inform deployment decisions, oversight and risk management. Governance determines who is responsible, what evidence is required and when intervention is warranted [@nist2023]. Safety is not synonymous with compliance or responsible AI.
+Safety evaluations can inform deployment decisions, oversight and risk management. Governance determines who is responsible, what evidence is required and when intervention is warranted (see [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)). Safety is not synonymous with compliance or responsible AI.
 
 ## 6. Curated learning resources
 
 ### Understand
 
-**AI Safety — community-shared video**
+**A starting point for exploring AI Safety**
 
-Suggested through the AI Safety Barcelona community. Creator, title and content review pending; included as a learning suggestion, not scientific evidence.
+A video shared through the AI Safety Barcelona community that we found helpful for exploring the field. It complements the research and institutional guidance below.
 
 {{< video https://www.youtube.com/watch?v=-95jMiZiDB0 >}}
+
+*Resource discovered through AI Safety Barcelona.*
 
 [Watch directly on YouTube](https://www.youtube.com/watch?v=-95jMiZiDB0)
 
@@ -102,8 +97,8 @@ Suggested through the AI Safety Barcelona community. Creator, title and content 
 
 [Technical AI Governance](technical-ai-governance.qmd) · [Responsible AI](responsible-ai.qmd)
 
-## References
+## Sources & Further Reading
 
-::: {#refs}
-:::
+- [Concrete Problems in AI Safety (2016)](https://arxiv.org/abs/1606.06565)
+- [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)
 :::::

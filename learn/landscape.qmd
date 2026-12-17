@@ -1,31 +1,32 @@
 ---
-title: "AI Governance Landscape"
+title: "Landscape & Disciplines"
 description: "A concise map of the disciplines, professional activities and practical applications of AI governance."
 css: ../styles.css
 page-layout: article
 sidebar: learning
-toc: true
+toc: false
 toc-depth: 2
 toc-location: right
 ---
 
 ::::: {.learn-page .learn-reader .landscape-reader}
-:::: {.reader-header}
-[← Learning overview](../learn.qmd){.learn-back}
+<div class="eyebrow">LEARNING CENTRE · FIELD GUIDE</div>
 
-<div class="eyebrow">LANDSCAPE · FIELD GUIDE</div>
+# Landscape & Disciplines
 
-# Understanding the AI governance landscape
+AI governance brings together different fields of knowledge. Explore their questions, methods and practical contributions.
 
-A map of the field, its disciplines and the kinds of problems practitioners address.
+<p class="learn-updated">Last updated: <time datetime="2026-12-17">17 December 2026</time></p>
 
-::: {.reader-progress}
-<span class="reader-tag reader-tag-neutral">WORK IN PROGRESS</span>
+```{=html}
+<nav class="discipline-directory" aria-label="Discipline guides">
+<a href="ai-safety.html"><strong>AI Safety →</strong><span>Understanding and mitigating risks arising from AI systems.</span></a>
+<a href="technical-ai-governance.html"><strong>Technical AI Governance →</strong><span>Connecting technical evidence with governance decisions.</span></a>
+<a href="responsible-ai.html"><strong>Responsible AI →</strong><span>Translating ethical and societal responsibilities into practice.</span></a>
+</nav>
+```
 
-This guide is being developed progressively as we explore the field. The discipline spotlights are introductory examples, not an exhaustive or definitive classification.
-:::
-::::
-
+:::: {.callout-note collapse="true" title="Explore the broader landscape"}
 ## Two complementary domains
 
 The Lab distinguishes two purposes for working at the intersection of AI and governance.
@@ -52,10 +53,6 @@ Develop and evaluate applications for public services, policy analysis and organ
 
 The pillars describe purposes, not separate professions. A single project may contribute to both. For example, an AI tool for public services also needs responsible governance.
 :::
-
-## Explore the disciplines
-
-[AI Safety](ai-safety.qmd) · [Technical AI Governance](technical-ai-governance.qmd) · [Responsible AI](responsible-ai.qmd)
 
 ## The disciplines
 
@@ -136,9 +133,6 @@ Policy briefs, implementation plans, stakeholder consultations, impact evaluatio
 [OECD AI Principles](https://oecd.ai/en/ai-principles) — a starting point for exploring public policy objectives related to trustworthy AI.
 :::
 
-::: {.reader-footer}
-[← Learning overview](../learn.qmd)
 
-[Next: Real-world challenges →](challenges.qmd)
-:::
+::::
 :::::

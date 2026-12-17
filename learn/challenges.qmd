@@ -11,19 +11,15 @@ toc-location: right
 
 ::::: {.learn-page .learn-reader .challenges-reader}
 :::: {.reader-header}
-[← Learning overview](../learn.qmd){.learn-back}
-
 <div class="eyebrow">REAL-WORLD CHALLENGES · CASE GUIDE</div>
 
 # From real-world problems to possible solutions
 
 Explore how AI creates new governance challenges and how it can help institutions address existing ones.
 
-::: {.reader-progress}
-<span class="reader-tag reader-tag-neutral">WORK IN PROGRESS</span>
+<p class="learn-updated">Last updated: <time datetime="2026-12-17">17 December 2026</time></p>
 
-This collection will grow as we investigate new problems. The initial cases are hypothetical learning examples, not documented deployments or validated solutions.
-:::
+The cases below are hypothetical learning examples, not documented deployments.
 ::::
 
 ## How to explore a challenge

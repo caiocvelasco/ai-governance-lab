@@ -1,3 +1,6 @@
 # Learning Centre editorial guide
 
 Use the AI Safety page as the reusable template. Keep explanations concise, cite primary research or institutional sources with references.bib, identify preprints and normative guidance, label hypothetical examples, and avoid presenting a working taxonomy as definitive. Curate resources under Understand / Explore / Deepen; record creator, title, link and review date when verified. Link glossary entries rather than duplicating them. Check links, citations, mobile layout and video playback before publishing. Do not imply scientific peer review of Lab content.
+
+## Reading experience and SEO
+Use descriptive unique titles and descriptions, logical headings, accessible responsive layouts, meaningful internal links and original prose. Prefer contextual source links and a short Sources & Further Reading section over academic citation syntax; retain bibliographic records. Display last-updated dates when content changes. Avoid redundant back links and generic disclaimers; explain uncertainty where relevant. Attribute community-shared resources without implying endorsement or partnership. Verify creator and content before adding specific claims; formal partners require agreement.

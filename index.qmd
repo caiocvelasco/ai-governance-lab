@@ -58,5 +58,11 @@ These questions illustrate our interests, rather than define a fixed research ag
 
 [Explore our research questions →](projects.qmd#research-questions)
 
+## Learning together {.home-section-heading}
+
+AI governance is an interdisciplinary and collective endeavour. We welcome connections with researchers, practitioners, communities and institutions interested in sharing knowledge and exploring collaboration.
+
+[Get to know the Lab and connect](about.qmd)
+
 <p class="quiet-note">The Lab is an independent, early-stage initiative. Previous project concepts do not represent validated products or completed studies.</p>
 :::

@@ -475,3 +475,13 @@ main h2.agenda-applied { color: #526f61; }
 .glossary-terms p:nth-child(even) { padding:4px 0 14px; border-bottom:1px solid var(--line); }
 .glossary-terms p:last-child { border-bottom:0; }
 @media(max-width:540px) { .glossary-index { grid-template-columns:1fr; } }
+
+/* Learning Centre refinement */
+@media(min-width:701px){.learn-overview .learn-paths{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.learn-overview .learn-path{padding:clamp(18px,3vw,28px);}
+.learn-updated{color:var(--muted);font-size:.82rem;margin:12px 0 24px;}
+.discipline-directory{display:grid;gap:12px;margin:24px 0;}
+.discipline-directory a{display:block;border:1px solid var(--line);border-radius:10px;padding:18px;text-decoration:none;color:var(--ink);}
+.discipline-directory a:hover,.discipline-directory a:focus-visible{border-color:var(--plum);}
+.discipline-directory strong{display:block;color:var(--plum);margin-bottom:5px;}
+.discipline-directory span{color:var(--muted);}

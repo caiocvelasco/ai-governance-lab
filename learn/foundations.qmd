@@ -7,23 +7,16 @@ sidebar: learning
 toc: true
 toc-depth: 2
 toc-location: right
-bibliography: references.bib
 ---
 
 ::::: {.learn-page .learn-reader}
-[← Landscape](landscape.qmd){.learn-back}
-
 <div class="eyebrow">LEARNING CENTRE · INTRODUCTORY GUIDE</div>
 
 # Foundations
 
 A starting point for understanding AI, governance and risk.
 
-::: {.reader-progress}
-<span class="reader-tag reader-tag-neutral">INTRODUCTORY · WORK IN PROGRESS</span>
-
-Draft prepared 17 December 2026; editorial review pending. This is an introductory synthesis, not a definitive taxonomy.
-:::
+<p class="learn-updated">Last updated: <time datetime="2026-12-17">17 December 2026</time></p>
 
 ## Artificial intelligence
 
@@ -35,14 +28,13 @@ Governance concerns rules, responsibilities and decisions shaping AI development
 
 ## Risks and impacts
 
-A risk assessment considers possible adverse outcomes, their likelihood and severity, and uncertainty. Actual impacts require evidence from deployment and affected populations. The NIST AI RMF provides a structured starting point [@nist2023].
+A risk assessment considers possible adverse outcomes, their likelihood and severity, and uncertainty. Actual impacts require evidence from deployment and affected populations. The NIST AI RMF provides a structured starting point (see [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)).
 
 ## Continue learning
 
 [Landscape & Disciplines](landscape.qmd) · [Real-world challenges](challenges.qmd) · [Glossary](glossary.qmd)
 
-## References
+## Sources & Further Reading
 
-::: {#refs}
-:::
+- [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)
 :::::

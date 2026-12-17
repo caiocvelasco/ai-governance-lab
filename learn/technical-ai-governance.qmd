@@ -7,23 +7,16 @@ sidebar: learning
 toc: true
 toc-depth: 2
 toc-location: right
-bibliography: references.bib
 ---
 
 ::::: {.learn-page .learn-reader}
-[← Landscape](landscape.qmd){.learn-back}
-
 <div class="eyebrow">LEARNING CENTRE · INTRODUCTORY GUIDE</div>
 
 # Technical AI Governance
 
 Connecting technical evidence and infrastructure with institutional decisions.
 
-::: {.reader-progress}
-<span class="reader-tag reader-tag-neutral">INTRODUCTORY · WORK IN PROGRESS</span>
-
-Draft prepared 17 December 2026; editorial review pending. This is an introductory synthesis, not a definitive taxonomy.
-:::
+<p class="learn-updated">Last updated: <time datetime="2026-12-17">17 December 2026</time></p>
 
 ## 1. What is it?
 
@@ -47,20 +40,17 @@ Define acceptable error criteria, document test coverage and limitations, record
 
 ## 5. Relationship with AI governance
 
-Technical evidence supports accountable decisions but does not itself determine acceptable risk or establish legal compliance. NIST's framework connects measurement with governance and risk management [@nist2023].
+Technical evidence supports accountable decisions but does not itself determine acceptable risk or establish legal compliance. NIST's framework connects measurement with governance and risk management (see [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)).
 
 ## 6. Curated learning resources
 
 **Understand / Explore:** [NIST AI RMF](https://doi.org/10.6028/NIST.AI.100-1) — institutional guidance, not a certification standard.
 
-**Deepen:** Further research literature will be added after review.
-
 ## Related disciplines
 
 [AI Safety](ai-safety.qmd) · [Responsible AI](responsible-ai.qmd)
 
-## References
+## Sources & Further Reading
 
-::: {#refs}
-:::
+- [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)
 :::::

@@ -11,19 +11,13 @@ toc-location: right
 
 ::::: {.learn-page .learn-reader .glossary-reader}
 :::: {.reader-header}
-[← Learning overview](../learn.qmd){.learn-back}
-
 <div class="eyebrow">GLOSSARY · CONCEPT GUIDE</div>
 
 # Understanding the language of AI governance
 
 A concise reference for the concepts, acronyms and technical language encountered in AI governance and institutional innovation.
 
-::: {.reader-progress}
-<span class="reader-tag reader-tag-neutral">WORK IN PROGRESS</span>
-
-These introductory definitions are working explanations, informed by institutional references. Terminology varies across disciplines and legal frameworks. This is a curated starting vocabulary, not a frequency ranking or a formal legal glossary.
-:::
+<p class="learn-updated">Last updated: <time datetime="2026-12-17">17 December 2026</time></p>
 ::::
 
 ## Explore the vocabulary

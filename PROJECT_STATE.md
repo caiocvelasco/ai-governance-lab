@@ -11,3 +11,6 @@ Render locally, inspect desktop/mobile navigation and video playback, verify vid
 
 ## Next steps
 git pull; quarto render; quarto preview; after review, quarto publish gh-pages. Keep this file current after substantial changes.
+
+## UX refinement — 2026-12-17
+Responsive 2×2 overview, simplified headers and dates, discipline directory with expandable original landscape material, contextual source links, community video acknowledgement and homepage collaboration invitation. Foundations remains a single page until content warrants subdivision. No formal partners claimed. Video creator and playback still unverified; render, mobile review and publication pending.
