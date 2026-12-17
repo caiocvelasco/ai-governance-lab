@@ -40,6 +40,7 @@ website:
             - learn/ai-safety.qmd
             - learn/technical-ai-governance.qmd
             - learn/responsible-ai.qmd
+            - learn/agentic-ai-governance.qmd
         - text: Real-world challenges
           href: learn/challenges.qmd
         - text: Glossary
