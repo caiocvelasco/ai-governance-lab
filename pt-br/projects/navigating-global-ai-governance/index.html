@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.28">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Iniciativa exploratória independente sobre a navegação e a participação de partes interessadas na governança global de IA.">
+
+<title>Navegando pela governança global de IA – AI Governance Lab</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-b719d3d4935f2b08311a76135e2bf442.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-b7109b98a98da440eb9f51712a5a2e9b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-DVYD0LK26Z"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DVYD0LK26Z', { 'anonymize_ip': true});
+</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="alternate" hreflang="en" href="https://aigovernancelab.org/projects/navigating-global-ai-governance/">
+<link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/projects/navigating-global-ai-governance/">
+
+
+<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../../projects/navigating-global-ai-governance/navigation.css">
+<meta property="og:title" content="Navegando pela governança global de IA – AI Governance Lab">
+<meta property="og:description" content="Iniciativa exploratória independente sobre a navegação e a participação de partes interessadas na governança global de IA.">
+<meta property="og:image" content="https://aigovernancelab.org/pt-br/projects/navigating-global-ai-governance/images/social-preview.png">
+<meta property="og:site_name" content="AI Governance Lab">
+<meta name="twitter:title" content="Navegando pela governança global de IA – AI Governance Lab">
+<meta name="twitter:description" content="Iniciativa exploratória independente sobre a navegação e a participação de partes interessadas na governança global de IA.">
+<meta name="twitter:image" content="https://aigovernancelab.org/pt-br/projects/navigating-global-ai-governance/images/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">AI Governance Lab</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../learn.html"> 
+<span class="menu-text">Learn</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../pt-br/index.html"> 
+<span class="menu-text">PT-BR</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Navegando pela governança global de IA</h1>
+</div>
+
+<div>
+  <div class="description">
+    Iniciativa exploratória independente sobre a navegação e a participação de partes interessadas na governança global de IA.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<noscript><p><a href="../../../projects/navigating-global-ai-governance/index.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+<div class="ng-page">
+<p><a href="../../../pt-br/projects.html" class="learn-back">← Projetos</a></p>
+<div class="hero ng-hero">
+<div class="ng-tags">
+<span>INICIATIVA EXPLORATÓRIA</span><span>GOVERNANÇA DA IA</span>
+</div>
+<section id="navegando-pela-governança-global-de-ia" class="level1">
+<h1>Navegando pela governança global de IA</h1>
+<p><em>Compreender instituições, mecanismos e caminhos para a participação.</em></p>
+<p>Explorar como o ecossistema internacional de governança de IA pode se tornar mais acessível, compreensível e participativo.</p>
+</section>
+</div>
+<section id="motivação" class="level2">
+<h2 data-anchor-id="motivação">Motivação</h2>
+<p>Esta iniciativa surgiu de uma experiência prática: durante sua transição para a área de governança de IA, o fundador do Lab percebeu que identificar instituições relevantes, compreender suas atribuições e descobrir oportunidades de contribuir exigiam um esforço considerável, mesmo com formação em engenharia, políticas públicas e ciência de dados.</p>
+<p>Essa experiência individual levanta uma questão mais ampla que merece investigação. É um ponto de partida, não uma evidência de que outras partes interessadas enfrentem as mesmas barreiras.</p>
+</section>
+<section id="o-problema" class="level2">
+<h2 data-anchor-id="o-problema">O problema</h2>
+<p>O ecossistema internacional de governança de IA reúne instituições, iniciativas e mecanismos de participação com diferentes propósitos, públicos e responsabilidades. Compreender como navegar por eles pode ser especialmente desafiador para pessoas e organizações que não integram redes institucionais estabelecidas.</p>
+<div class="ng-problems">
+<div><svg class="ng-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"></rect><rect x="2" y="17" width="6" height="5" rx="1"></rect><rect x="16" y="17" width="6" height="5" rx="1"></rect><path d="M12 7v5H5v5m7-5h7v5"></path></svg><h3>Complexidade institucional</h3><p>Quem faz o quê e como as instituições se relacionam?</p></div>
+<div><svg class="ng-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3z"></path></svg><h3>Acessibilidade das informações</h3><p>Onde as partes interessadas podem encontrar e compreender informações relevantes?</p></div>
+<div><svg class="ng-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"></circle><path d="M2 20v-2a7 7 0 0 1 14 0v2M16 4a3 3 0 0 1 0 6m3 3a6 6 0 0 1 3 5v2"></path></svg><h3>Barreiras à participação</h3><p>Como passar da compreensão para a participação?</p></div>
+</div>
+<div class="ng-hypothesis">
+<div class="eyebrow">
+HIPÓTESE PRELIMINAR
+</div>
+<p>A própria complexidade institucional e informacional pode constituir uma barreira à participação significativa das partes interessadas, especialmente para aquelas com recursos ou redes estabelecidas limitados.</p>
+<p>Esta é uma hipótese, não uma conclusão empírica estabelecida.</p>
+</div>
+<div class="ng-mechanism">
+<div class="ng-small-label">POSSÍVEL MECANISMO · A INVESTIGAR</div>
+<div class="ng-flow"><div>Complexidade institucional</div><span aria-hidden="true">→</span><div>Custos de navegação</div><span aria-hidden="true">→</span><div>Barreiras à participação</div><span aria-hidden="true">→</span><div>Oportunidades desiguais de contribuir</div></div>
+<p>Recursos, idioma, elegibilidade, acessibilidade e poder institucional também podem influenciar a participação. As relações acima ainda não foram testadas.</p>
+</div>
+<div class="ng-question">
+<div class="eyebrow">
+QUESTÃO CENTRAL
+</div>
+<section id="como-o-ecossistema-global-de-governança-de-ia-pode-se-tornar-mais-acessível-compreensível-e-participativo" class="level2">
+<h2 data-anchor-id="como-o-ecossistema-global-de-governança-de-ia-pode-se-tornar-mais-acessível-compreensível-e-participativo">Como o ecossistema global de governança de IA pode se tornar mais acessível, compreensível e participativo?</h2>
+</section>
+</div>
+</section>
+<section id="quatro-áreas-de-contribuição" class="level2">
+<h2 data-anchor-id="quatro-áreas-de-contribuição">Quatro áreas de contribuição</h2>
+<p>Quatro áreas complementares orientam a exploração. As entregas são possibilidades, não compromissos.</p>
+<div class="ng-framework">
+<div class="ng-framework-top">Compreender e navegar pelo ecossistema</div>
+<div class="ng-connector" aria-hidden="true"></div>
+<div class="ng-areas">
+<article class="home-plum"><svg class="ng-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"></rect><rect x="2" y="17" width="6" height="5" rx="1"></rect><rect x="16" y="17" width="6" height="5" rx="1"></rect><path d="M12 7v5H5v5m7-5h7v5"></path></svg><h3>Mapeamento institucional</h3><strong>Quem faz o quê?</strong><p>Atribuições, autoridade, responsabilidades e relações.</p><div class="ng-output"><b>Possível entrega</b><br>Mapa ou diretório institucional.</div></article>
+<article class="home-sage"><svg class="ng-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3z"></path></svg><h3>Acessibilidade do conhecimento</h3><strong>Como funciona?</strong><p>Explicações claras de mecanismos, conceitos e processos de governança.</p><div class="ng-output"><b>Possível entrega</b><br>Materiais educacionais e guias.</div></article>
+<article class="home-sage"><svg class="ng-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"></circle><path d="M2 20v-2a7 7 0 0 1 14 0v2M16 4a3 3 0 0 1 0 6m3 3a6 6 0 0 1 3 5v2"></path></svg><h3>Caminhos de participação</h3><strong>Como posso contribuir?</strong><p>Oportunidades, elegibilidade, mecanismos de participação e orientações práticas.</p><div class="ng-output"><b>Possível entrega</b><br>Guia de participação das partes interessadas.</div></article>
+<article class="home-plum"><svg class="ng-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6"></circle><path d="m15 15 6 6"></path></svg><h3>Evidências e pesquisa</h3><strong>O que realmente ajuda?</strong><p>Investigar barreiras, compreender necessidades das partes interessadas e avaliar intervenções.</p><div class="ng-output"><b>Possível entrega</b><br>Pesquisa e recomendações de políticas públicas.</div></article>
+</div>
+<div class="ng-connector" aria-hidden="true"></div>
+<div class="ng-framework-bottom">Em busca de participação mais acessível e significativa</div>
+</div>
+</section>
+<section id="como-isso-poderia-funcionar-na-prática" class="level2">
+<h2 data-anchor-id="como-isso-poderia-funcionar-na-prática">Como isso poderia funcionar na prática?</h2>
+<p>Uma trajetória ilustrativa: um profissional independente ou uma organização emergente deseja contribuir para a governança internacional de IA, mas não sabe por onde começar.</p>
+<div class="ng-journey">
+<div class="ng-journey-start"><strong>Por onde começar?</strong><small>Identificar interesses, objetivos e questões relevantes de governança.</small></div>
+<div class="ng-down" aria-hidden="true">↓</div>
+<div class="ng-journey-middle"><strong>Compreender e navegar</strong><small>Conhecer instituições relevantes, compreender suas atribuições e identificar formas de participação.</small></div>
+<div class="ng-down" aria-hidden="true">↓</div>
+<div class="ng-paths">
+<a href="https://www.un.org/global-dialogue-ai-governance/en/consultations-2027">Consultas e diálogos <span>→</span></a>
+<a href="https://oecd.ai/en/">Conhecimento e redes de políticas públicas <span>→</span></a>
+<a href="https://www.un.org/global-dialogue-ai-governance/en/ai-dialogue-partnerships-hub">Hub de parcerias e iniciativas <span>→</span></a>
+</div>
+<div class="ng-down" aria-hidden="true">↓</div>
+<div class="ng-framework-bottom">Em busca de participação significativa por meio dos mecanismos existentes</div>
+</div>
+<p class="ng-caption">
+Caminho ilustrativo com pontos de partida externos selecionados, não um guia operacional ou uma avaliação de elegibilidade. A participação depende dos requisitos de cada mecanismo.
+</p>
+</section>
+<section id="questões-para-investigação" class="level2">
+<h2 data-anchor-id="questões-para-investigação">Questões para investigação</h2>
+<ul>
+<li>Em que pontos as partes interessadas enfrentam dificuldades ao identificar instituições relevantes e mecanismos de participação?</li>
+<li>Quais barreiras decorrem da complexidade das informações e quais refletem outras restrições, como recursos, idioma ou elegibilidade?</li>
+<li>Recursos de navegação mais claros podem reduzir o esforço de busca e melhorar a capacidade das partes interessadas de identificar oportunidades adequadas de participação?</li>
+<li>Como avaliar possíveis intervenções sem presumir que uma navegação mais fácil necessariamente resulte em influência significativa?</li>
+</ul>
+</section>
+<section id="partindo-de-trabalhos-existentes" class="level2">
+<h2 data-anchor-id="partindo-de-trabalhos-existentes">Partindo de trabalhos existentes</h2>
+<p>O projeto procura complementar recursos existentes, não duplicá-los. Um primeiro passo é investigar seu escopo, público e acessibilidade prática.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Iniciativa</th>
+<th>Relevância para esta exploração</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.un.org/global-dialogue-ai-governance/en/ai-dialogue-partnerships-hub">UN AI Dialogue Partnerships Hub</a></td>
+<td>Iniciativas, compromissos e parcerias vinculados ao Diálogo Global.</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.governance-lab.ai/">AI Governance for Humanity Lab</a></td>
+<td>Cooperação internacional, interoperabilidade e participação inclusiva.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.gp-digital.org/navigating-the-global-ai-governance-landscape/">Global Partners Digital</a></td>
+<td>Mapeamento existente do panorama e recursos de participação.</td>
+</tr>
+<tr class="even">
+<td><a href="https://oecd.ai/en/">OECD AI Policy Observatory</a></td>
+<td>Informações sobre políticas de IA, iniciativas e cooperação internacional.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.unesco.org/ethics-ai/en">UNESCO Global AI Ethics and Governance Observatory</a></td>
+<td>Recursos de conhecimento em ética e governança de IA.</td>
+</tr>
+</tbody>
+</table>
+<p class="ng-caption">
+Pontos de partida selecionados para uma revisão preliminar. Não se trata de um inventário completo nem de uma afirmação verificada sobre uma necessidade não atendida.
+</p>
+</section>
+<section id="conexão-com-o-diálogo-global" class="level2">
+<h2 data-anchor-id="conexão-com-o-diálogo-global">Conexão com o Diálogo Global</h2>
+<p>A consulta das Nações Unidas às partes interessadas em 17 de dezembro de 2026, que antecede o Diálogo Global sobre Governança de IA de 2027, oferece um contexto oportuno para explorar três ideias preliminares de políticas públicas:</p>
+<div class="ng-policy">
+<section id="facilitar-a-navegação-pelo-ecossistema" class="level3 ng-policy-item">
+<h3 data-anchor-id="facilitar-a-navegação-pelo-ecossistema">Facilitar a navegação pelo ecossistema</h3>
+<p>Mapas institucionais acessíveis, atribuições claras e conexões com recursos existentes.</p>
+</section>
+<section id="reduzir-barreiras-à-participação" class="level3 ng-policy-item">
+<h3 data-anchor-id="reduzir-barreiras-à-participação">Reduzir barreiras à participação</h3>
+<p>Orientações claras sobre oportunidades, elegibilidade e mecanismos de contribuição.</p>
+</section>
+<section id="apoiar-a-participação-contínua" class="level3 ng-policy-item">
+<h3 data-anchor-id="apoiar-a-participação-contínua">Apoiar a participação contínua</h3>
+<p>Explorar como os mecanismos existentes, incluindo o Partnerships Hub, poderiam apoiar a troca de conhecimentos entre reuniões anuais.</p>
+</section>
+</div>
+<p><a href="https://www.un.org/global-dialogue-ai-governance/en/consultations-2027">Informações oficiais sobre a consulta de 2027 →</a></p>
+<p>São ideias exploratórias, não contribuições formais ou recomendações adotadas pelas Nações Unidas.</p>
+<div class="ng-status">
+<div class="ng-tags">
+<span>EXPLORAÇÃO E DEFINIÇÃO DO PROBLEMA</span>
+</div>
+<section id="estágio-atual" class="level2">
+<h2 data-anchor-id="estágio-atual">Estágio atual</h2>
+<p>O trabalho inicial consiste em revisar iniciativas existentes, esclarecer necessidades das partes interessadas e investigar oportunidades de contribuições complementares. Um pequeno mapa institucional ou protótipo de navegação poderá surgir se a exploração o justificar.</p>
+<p>Ainda não foram entregues pesquisa empírica, intervenção validada ou ferramenta completa de navegação.</p>
+</section>
+</div>
+<p class="quiet-note">
+Iniciativa independente do AI Governance Lab · dezembro de 2026. Não se pressupõe vínculo, endosso ou parceria com as Nações Unidas ou as organizações mencionadas.
+</p>
+<p><a href="../../../pt-br/projects.html" class="learn-back">← Voltar aos projetos</a></p>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<script>
+
+/* Keep Quarto's native navbar and use the page's language/alternate links.
+
+   The static PT-BR navbar link remains a valid entry point without JS. */
+
+(function () {
+
+  function localizeNavigation() {
+
+    const links = Array.from(document.querySelectorAll('#quarto-header .navbar a.nav-link'));
+
+    const find = (label) => links.find(a => a.textContent.trim() === label);
+
+    const home = find('Home');
+
+    const toggle = find('PT-BR');
+
+    if (!home || !toggle) return;
+
+
+
+    const root = new URL('.', home.href);
+
+    const ptHome = new URL('pt-br/index.html', root);
+
+    const isPortuguese = document.documentElement.lang.toLowerCase() === 'pt-br';
+
+    const locale = isPortuguese ? 'en' : 'pt-BR';
+
+    const alternate = document.querySelector('link[rel="alternate"][hreflang="' + locale + '"]');
+
+    // Use the alternate's path, not its production hostname, in local previews.
+
+    if (alternate) {
+
+      let path = new URL(alternate.href).pathname.replace(/^\//, '');
+
+      if (!path || path.endsWith('/')) path += 'index.html';
+
+      toggle.href = new URL(path, root).href;
+
+    } else {
+
+      toggle.href = isPortuguese ? home.href : ptHome.href;
+
+    }
+
+    const setLabel = (link, label) => {
+
+      (link.querySelector('.menu-text') || link).textContent = label;
+
+    };
+
+    setLabel(toggle, isPortuguese ? 'EN' : 'PT-BR');
+
+    toggle.setAttribute('lang', locale);
+
+    toggle.setAttribute('hreflang', locale);
+
+    const switchLabel = isPortuguese
+
+      ? 'Read in English'
+
+      : (alternate ? 'Ler em português (Brasil)' : 'Início em português (Brasil)');
+
+    toggle.setAttribute('aria-label', switchLabel);
+
+    toggle.title = switchLabel;
+
+    toggle.classList.remove('active');
+
+    toggle.removeAttribute('aria-current');
+
+
+
+    if (!isPortuguese) return;
+
+    // Localized counterparts for top-level navigation.
+
+    const nav = {
+
+      Home: ['Início', 'pt-br/index.html'],
+
+      Learn: ['Aprender', 'pt-br/learn.html'],
+
+      Projects: ['Projetos', 'pt-br/projects.html'],
+
+      About: ['Sobre', 'pt-br/about.html']
+
+    };
+
+    const normalize = (path) => path.replace(/index\.html$/, '');
+
+    for (const [english, [label, path]] of Object.entries(nav)) {
+
+      const link = find(english);
+
+      if (!link) continue;
+
+      setLabel(link, label);
+
+      if (path) link.href = new URL(path, root).href;
+
+      else link.setAttribute('hreflang', 'en');
+
+      const current = normalize(location.pathname);
+
+      const exact = normalize(new URL(link.href).pathname) === current;
+
+      const section = english === 'Learn'
+
+        ? current.startsWith(new URL('pt-br/learn/', root).pathname)
+
+        : english === 'Projects' &&
+
+          (current.startsWith(new URL('pt-br/projects/', root).pathname) ||
+
+           current === new URL('pt-br/research.html', root).pathname);
+
+      link.classList.toggle('active', exact || section);
+
+      if (exact) link.setAttribute('aria-current', 'page');
+
+      else link.removeAttribute('aria-current');
+
+    }
+
+    const brand = document.querySelector('#quarto-header a.navbar-brand');
+
+    if (brand) brand.href = ptHome.href;
+
+    const footer = document.querySelector('.nav-footer-left');
+
+    if (footer && footer.textContent.includes('Independent Initiative')) {
+
+      const target = footer.querySelector('p') || footer;
+
+      target.textContent = 'AI Governance Lab · Iniciativa independente';
+
+    }
+
+  }
+
+  if (document.readyState === 'loading') {
+
+    document.addEventListener('DOMContentLoaded', localizeNavigation);
+
+  } else {
+
+    localizeNavigation();
+
+  }
+
+})();
+
+</script>
+
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/aigovernancelab\.org");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>AI Governance Lab · Independent Initiative</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>© 2026 Caio Velasco</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

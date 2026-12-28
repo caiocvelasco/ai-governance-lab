@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.28">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Conceito de pesquisa sobre a credibilidade das evidências relativas a sistemas de IA e suas implicações para decisões de governança.">
+
+<title>Das afirmações sobre IA às evidências – AI Governance Lab</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-b719d3d4935f2b08311a76135e2bf442.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-0f7c6b4f8c58de5787d7e7e774303420.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-DVYD0LK26Z"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-DVYD0LK26Z', { 'anonymize_ip': true});
+</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="alternate" hreflang="en" href="https://aigovernancelab.org/projects/ai-claims-to-evidence/">
+<link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/projects/ai-claims-to-evidence/">
+
+
+<link rel="stylesheet" href="../../../projects/ai-claims-to-evidence/styles.css">
+<meta property="og:title" content="Das afirmações sobre IA às evidências – AI Governance Lab">
+<meta property="og:description" content="Conceito de pesquisa sobre a credibilidade das evidências relativas a sistemas de IA e suas implicações para decisões de governança.">
+<meta property="og:image" content="https://aigovernancelab.org/images/caio_ucla.JPG">
+<meta property="og:site_name" content="AI Governance Lab">
+<meta property="og:image:alt" content="Retrato de Caio Velasco">
+<meta name="twitter:title" content="Das afirmações sobre IA às evidências – AI Governance Lab">
+<meta name="twitter:description" content="Conceito de pesquisa sobre a credibilidade das evidências relativas a sistemas de IA e suas implicações para decisões de governança.">
+<meta name="twitter:image" content="https://aigovernancelab.org/images/caio_ucla.JPG">
+<meta name="twitter:image:alt" content="Retrato de Caio Velasco">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../../index.html">
+    <span class="navbar-title">AI Governance Lab</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Procurar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../learn.html"> 
+<span class="menu-text">Learn</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../../pt-br/index.html"> 
+<span class="menu-text">PT-BR</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Das afirmações sobre IA às evidências</h1>
+<p class="subtitle lead">Das afirmações sobre IA a decisões de governança fundamentadas em evidências</p>
+</div>
+
+<div>
+  <div class="description">
+    Conceito de pesquisa sobre a credibilidade das evidências relativas a sistemas de IA e suas implicações para decisões de governança.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<noscript><p><a href="../../../projects/ai-claims-to-evidence/index.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+<div class="lab-project-tags" aria-label="Classificação do projeto">
+  <span class="pillar-tag">Governança da IA</span>
+  <span class="application-tag">Emprego e recrutamento</span>
+</div>
+<div class="eyebrow lab-project-stage">PROJETO DE PESQUISA · FASE CONCEITUAL · NOVEMBRO DE 2026</div>
+<div class="hero">
+<section id="das-afirmações-sobre-ia-às-evidências" class="level1 hero-content">
+<h1>Das afirmações sobre IA às evidências</h1>
+<p><strong>Como saber se afirmações sobre sistemas de IA são suficientemente confiáveis para fundamentar decisões de governança?</strong></p>
+<p>Desenvolvedores de IA e organizações que implantam esses sistemas fazem afirmações sobre segurança, equidade e benefícios sociais. Este projeto explora <strong>quais evidências sustentam essas afirmações, quais conclusões podem ser razoavelmente extraídas e o que os responsáveis pelas decisões deveriam fazer quando ainda existem incertezas importantes.</strong></p>
+<div class="hero-links">
+<p><a class="button-main" href="#case-study">Veja um exemplo concreto <span aria-hidden="true">↘</span></a> <a class="text-link" href="#questions">Veja a estrutura de pesquisa <span aria-hidden="true">↗</span></a></p>
+</div>
+</section>
+<div class="hero-decoration" aria-hidden="true">
+<div class="orbit orbit-one">
+
+</div>
+<div class="orbit orbit-two">
+
+</div>
+<div class="orbit orbit-three">
+
+</div>
+<div class="orbit-core">
+?
+</div>
+</div>
+</div>
+<div class="intro-grid">
+<section id="o-propósito" class="level3 intro-label">
+<h3 data-anchor-id="o-propósito">O PROPÓSITO</h3>
+</section>
+<div class="intro-copy">
+<p><em>Uma afirmação não é o mesmo que uma evidência, e uma evidência não é o mesmo que uma prova.</em></p>
+<p>Este projeto é uma <strong>estrutura de pesquisa em estágio inicial para rastrear afirmações relacionadas à IA até as informações que as sustentam</strong> — como resultados de avaliações, relatórios de auditoria, documentação ou resultados observados — e perguntar o que essas informações efetivamente demonstram. A contribuição pretendida é uma forma transparente de analisar a qualidade das evidências e suas implicações para a supervisão, não uma nova ferramenta que certifique sistemas de IA automaticamente.</p>
+</div>
+</div>
+<section id="case-study" class="level2">
+<h2 data-anchor-id="case-study">Estudo de caso: a IA pode tornar a contratação mais justa?</h2>
+<div class="section-subtitle">
+<p><strong>Uma possível direção de pesquisa.</strong> O recrutamento apoiado por IA é um caso de teste útil porque desenvolvedores de IA (como empresas que oferecem ferramentas automatizadas de triagem de currículos e classificação de candidatos) podem afirmar que seus sistemas tornam as contratações mais justas, enquanto candidatos, empregadores e reguladores precisam saber se as evidências sustentam essas afirmações.</p>
+</div>
+<div class="platform-panel">
+<div class="platform-head">
+<div class="platform-eyebrow">
+AFIRMAÇÃO ILUSTRATIVA
+</div>
+<h3>
+“Nosso sistema de IA reduz a discriminação na contratação.”
+</h3>
+<p>
+O que precisaríamos saber antes de confiar nessa afirmação?
+</p>
+</div>
+<div class="platform-branches" aria-label="Exemplo de evidências sobre IA na contratação">
+<div class="platform-branch">
+<span class="branch-number">01 · EVIDÊNCIAS</span> <strong>O que foi efetivamente medido?</strong> <span>Suponha que um fornecedor relate 90% de acurácia preditiva e uma auditoria de viés concluída. Perguntaríamos: acurácia sobre quais candidatos, em relação a quais rótulos, com quais resultados por subgrupo e sob quais condições de teste?</span> <em>Uma métrica de desempenho, isoladamente, não demonstra uma contratação mais justa.</em>
+</div>
+<div class="platform-branch">
+<span class="branch-number">02 · INFERÊNCIA</span> <strong>As evidências sustentam a afirmação?</strong> <span>As taxas de erro e os resultados de seleção foram comparados entre grupos relevantes? A amostra representa os candidatos reais? Para afirmar que o sistema <i>reduz</i> a discriminação, que comparação confiável com a contratação sem o sistema está disponível?</span> <em>Associação, previsão e impacto causal são coisas diferentes.</em>
+</div>
+<div class="platform-branch">
+<span class="branch-number">03 · GOVERNANÇA</span> <strong>O que os responsáveis pelas decisões deveriam fazer?</strong> <span>O empregador deveria solicitar mais documentação, encomendar uma auditoria independente, testar a ferramenta com salvaguardas, monitorar resultados ou evitar a implantação até que as evidências melhorem?</span> <em>O padrão de evidência deve ser adequado à decisão e às consequências envolvidas.</em>
+</div>
+</div>
+</div>
+<p><br></p>
+<p><strong>Por que isso importa na prática:</strong> governos já enfrentam essas questões.</p>
+<ul>
+<li><p>No Reino Unido, <a href="https://www.gov.uk/government/publications/responsible-ai-in-recruitment-guide/responsible-ai-in-recruitment">orientações oficiais</a> discutem evidências de auditorias de viés, enquanto o <a href="https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/11/ico-intervention-into-ai-recruitment-tools-leads-to-better-data-protection-for-job-seekers/">Information Commissioner’s Office</a> investigou ferramentas de IA para recrutamento.</p></li>
+<li><p>Nos Estados Unidos, a <a href="https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page">Local Law 144 da cidade de Nova York</a> exige auditorias de viés e resumos públicos de seus resultados para ferramentas automatizadas de decisão de emprego abrangidas pela lei.</p></li>
+<li><p>Por sua vez, o <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai">Regulamento Europeu de IA (EU AI Act)</a> classifica determinados sistemas de IA utilizados no recrutamento como de alto risco, estabelecendo requisitos adicionais para seus fornecedores e responsáveis pela implantação.</p></li>
+</ul>
+<p>Esses exemplos levantam uma questão de pesquisa comum: <strong>quais evidências são suficientes para demonstrar que um sistema de IA é justo, confiável e adequado ao uso no mundo real?</strong></p>
+<p><strong>Possível contribuição da pesquisa:</strong></p>
+<ul>
+<li><p>Um estudo comparativo de afirmações publicamente documentadas sobre equidade no recrutamento apoiado por IA, examinando as evidências utilizadas para sustentá-las, a solidez das conclusões possíveis e as implicações para a governança.</p></li>
+<li><p>O estudo poderia produzir uma matriz estruturada de evidências e um artigo de políticas públicas que identifique lacunas nas práticas atuais de avaliação e recomende formas de melhorar transparência, responsabilização e supervisão regulatória.</p></li>
+</ul>
+</section>
+<section id="questions" class="level2">
+<h2 data-anchor-id="questions">Como o projeto de pesquisa aborda o problema</h2>
+<div class="section-subtitle">
+<p>Este projeto se organiza em torno de três questões interconectadas: como avaliar a credibilidade das evidências sobre sistemas de IA, determinar quais conclusões elas sustentam e traduzir esses resultados em decisões de governança fundamentadas.</p>
+</div>
+<div class="workflow" aria-label="Três questões e um processo de pesquisa proposto">
+<div class="step">
+<div class="step-top">
+<span class="step-number">01</span><span class="step-tag">QUALIDADE DAS EVIDÊNCIAS</span>
+</div>
+<h3>
+O que torna confiáveis as evidências para a governança de IA?
+</h3>
+<p>
+Como os responsáveis pelas decisões deveriam avaliar a origem, a independência, as limitações e a reprodutibilidade de afirmações de desenvolvedores, avaliações, auditorias e relatórios de incidentes? Quais afirmações são efetivamente sustentadas?
+</p>
+<div class="step-prompt">
+Fontes · Incentivos · Validação · Incerteza
+</div>
+</div>
+<div class="connector" aria-hidden="true">
+↓
+</div>
+<div class="step">
+<div class="step-top">
+<span class="step-number">02</span><span class="step-tag">MENSURAÇÃO</span>
+</div>
+<h3>
+O que as avaliações nos dizem sobre resultados no mundo real?
+</h3>
+<p>
+Sob quais pressupostos resultados de benchmarks, testes antes da implantação, dados de monitoramento e incidentes observados podem ser generalizados para riscos ou benefícios reais? Onde métodos estatísticos ou causais poderiam melhorar a inferência?
+</p>
+<div class="step-prompt">
+Validade externa · Mensuração · Identificação causal
+</div>
+</div>
+<div class="connector" aria-hidden="true">
+↓
+</div>
+<div class="step step-final">
+<div class="step-top">
+<span class="step-number">03</span><span class="step-tag">GOVERNANÇA</span>
+</div>
+<h3>
+Quando as evidências deveriam mudar uma decisão de governança?
+</h3>
+<p>
+Quais limiares de evidência e procedimentos de encaminhamento poderiam fundamentar implantação, monitoramento, divulgação, avaliação independente ou intervenção regulatória? Como as instituições deveriam agir quando a incerteza permanece substancial?
+</p>
+<div class="step-prompt">
+Limiares de decisão · Responsabilização · Trade-offs
+</div>
+</div>
+</div>
+</section>
+<section id="workflow" class="level2">
+<h2 data-anchor-id="workflow">Como investigamos essas questões</h2>
+<div class="section-subtitle">
+<p>Este projeto combina pesquisa em políticas públicas, estudos de caso comparativos e análise quantitativa para examinar como afirmações ligadas à IA são sustentadas por evidências e como essas evidências podem fundamentar decisões de governança.</p>
+</div>
+<div class="output-grid">
+<div class="output-card">
+<div class="output-index">
+MÉTODO 01
+</div>
+<h3>
+Mapear requisitos de evidência
+</h3>
+<p>
+Comparar abordagens públicas de avaliação, assurance e governança; identificar quais decisões apoiam e de quais informações necessitam.
+</p>
+</div>
+<div class="output-card">
+<div class="output-index">
+MÉTODO 02
+</div>
+<h3>
+Analisar casos selecionados
+</h3>
+<p>
+Rastrear afirmações até as evidências subjacentes em uma amostra pequena e transparente; codificar lacunas, incertezas, incentivos e limitações. Entrevistas são opcionais e dependem do acesso.
+</p>
+</div>
+<div class="output-card">
+<div class="output-index">
+MÉTODO 03
+</div>
+<h3>
+Testar implicações para decisões
+</h3>
+<p>
+Desenvolver uma comparação orientada a decisões sobre limiares de evidência ou critérios para revisão; utilizar análise quantitativa apenas quando justificada pelas evidências disponíveis.
+</p>
+</div>
+</div>
+<div class="integrity-note">
+<div class="note-symbol" aria-hidden="true">
+↗
+</div>
+<div>
+<p><strong>Integridade e limites da pesquisa</strong></p>
+<p>Um resumo gerado por um modelo não constitui verificação independente. Uma auditoria não é necessariamente evidência de segurança no mundo real, e uma associação observada não é necessariamente um efeito causal. Este conceito exige fontes rastreáveis, pressupostos explícitos, consideração das partes afetadas e separação clara entre resultados empíricos e juízos normativos. Não foram concluídas coleta de evidências, entrevistas, avaliações de modelos ou validação empírica para este conceito.</p>
+</div>
+</div>
+</section>
+<section id="output" class="level2">
+<h2 data-anchor-id="output">Da pesquisa às recomendações de políticas públicas</h2>
+<div class="intro-grid">
+<section id="contribuição-esperada" class="level3 intro-label">
+<h3 data-anchor-id="contribuição-esperada">CONTRIBUIÇÃO ESPERADA</h3>
+</section>
+<div class="intro-copy">
+<p><strong>Questão central:</strong> <em>Quais evidências deveriam ser exigidas pelos responsáveis pelas decisões antes de confiar em afirmações sobre sistemas de IA?</em></p>
+<p>Este projeto pretende traduzir pesquisa em contribuições práticas para a governança de IA. Uma contribuição inicial poderia ser um estudo comparativo de práticas de avaliação e assurance de IA documentadas publicamente, examinando a credibilidade das evidências de apoio, identificando lacunas e limitações e avaliando suas implicações para decisões de governança.</p>
+<p>A pesquisa poderia produzir um <strong>artigo de políticas públicas ou relatório de pesquisa</strong>, acompanhado de uma <strong>matriz estruturada de evidências</strong> que documente as evidências de apoio, suas limitações e as conclusões que podem razoavelmente sustentar. Juntas, essas entregas ofereceriam recomendações práticas para fortalecer transparência, responsabilização e supervisão regulatória.</p>
+</div>
+</div>
+</section>
+<section id="about" class="level2">
+<h2 data-anchor-id="about">Sobre mim</h2>
+<div class="about-panel">
+<div class="about-portrait">
+<p><img src="../../../images/caio_ucla.JPG" alt="Retrato de Caio Velasco" class="about-photo"></p>
+</div>
+<div class="about-main">
+<p><strong><a href="https://caiocvelasco.github.io/">Caio Velasco</a></strong> · Ciência de dados · Economia e políticas públicas</p>
+<p>Sou engenheiro mecânico brasileiro (UFRJ), com mestrado em Economia e Políticas Públicas pela UCLA (bolsa da Fundação Lemann). Trabalhei internacionalmente com ciência de dados, econometria aplicada, aprendizado de máquina e engenharia de dados, desenvolvendo plataformas de dados em produção e colaborando com equipes técnicas e de negócios nos Estados Unidos, na Europa e no Brasil.</p>
+<p>Minha trajetória acadêmica também recebeu reconhecimento da <em>UCLA</em>, <em>Fundação Lemann</em>, <em>General Electric Foundation</em>, <em>Universidade Yale</em> e do <em>Clube de Roma</em>.</p>
+<p><strong>Meu interesse de pesquisa:</strong> trazer rigor quantitativo e uma perspectiva de políticas públicas a questões de <strong>governança de IA, evidências confiáveis e tomada de decisões institucionais</strong>.</p>
+</div>
+<div class="about-aside">
+<div class="about-small-heading">
+FORMAÇÃO E LINKS
+</div>
+<a href="https://www.linkedin.com/in/caiovelasco/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<div class="about-aside-note">
+Engenharia · Pesquisa empírica · Políticas públicas
+</div>
+</div>
+</div>
+<div class="disclaimer">
+<p>Este é um conceito de pesquisa independente e exploratório, não um sistema de software funcional, um estudo empírico concluído, uma avaliação oficial ou um projeto endossado por qualquer fellowship ou organização de pesquisa. Todos os métodos, estudos de caso e possíveis entregas são propostas sujeitas a pesquisa adicional e avaliação de viabilidade.</p>
+<p>© 2026 Caio Velasco. Conceito e texto originais. As metodologias referenciadas permanecem atribuídas aos respectivos autores.</p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+
+/* Keep Quarto's native navbar and use the page's language/alternate links.
+
+   The static PT-BR navbar link remains a valid entry point without JS. */
+
+(function () {
+
+  function localizeNavigation() {
+
+    const links = Array.from(document.querySelectorAll('#quarto-header .navbar a.nav-link'));
+
+    const find = (label) => links.find(a => a.textContent.trim() === label);
+
+    const home = find('Home');
+
+    const toggle = find('PT-BR');
+
+    if (!home || !toggle) return;
+
+
+
+    const root = new URL('.', home.href);
+
+    const ptHome = new URL('pt-br/index.html', root);
+
+    const isPortuguese = document.documentElement.lang.toLowerCase() === 'pt-br';
+
+    const locale = isPortuguese ? 'en' : 'pt-BR';
+
+    const alternate = document.querySelector('link[rel="alternate"][hreflang="' + locale + '"]');
+
+    // Use the alternate's path, not its production hostname, in local previews.
+
+    if (alternate) {
+
+      let path = new URL(alternate.href).pathname.replace(/^\//, '');
+
+      if (!path || path.endsWith('/')) path += 'index.html';
+
+      toggle.href = new URL(path, root).href;
+
+    } else {
+
+      toggle.href = isPortuguese ? home.href : ptHome.href;
+
+    }
+
+    const setLabel = (link, label) => {
+
+      (link.querySelector('.menu-text') || link).textContent = label;
+
+    };
+
+    setLabel(toggle, isPortuguese ? 'EN' : 'PT-BR');
+
+    toggle.setAttribute('lang', locale);
+
+    toggle.setAttribute('hreflang', locale);
+
+    const switchLabel = isPortuguese
+
+      ? 'Read in English'
+
+      : (alternate ? 'Ler em português (Brasil)' : 'Início em português (Brasil)');
+
+    toggle.setAttribute('aria-label', switchLabel);
+
+    toggle.title = switchLabel;
+
+    toggle.classList.remove('active');
+
+    toggle.removeAttribute('aria-current');
+
+
+
+    if (!isPortuguese) return;
+
+    // Localized counterparts for top-level navigation.
+
+    const nav = {
+
+      Home: ['Início', 'pt-br/index.html'],
+
+      Learn: ['Aprender', 'pt-br/learn.html'],
+
+      Projects: ['Projetos', 'pt-br/projects.html'],
+
+      About: ['Sobre', 'pt-br/about.html']
+
+    };
+
+    const normalize = (path) => path.replace(/index\.html$/, '');
+
+    for (const [english, [label, path]] of Object.entries(nav)) {
+
+      const link = find(english);
+
+      if (!link) continue;
+
+      setLabel(link, label);
+
+      if (path) link.href = new URL(path, root).href;
+
+      else link.setAttribute('hreflang', 'en');
+
+      const current = normalize(location.pathname);
+
+      const exact = normalize(new URL(link.href).pathname) === current;
+
+      const section = english === 'Learn'
+
+        ? current.startsWith(new URL('pt-br/learn/', root).pathname)
+
+        : english === 'Projects' &&
+
+          (current.startsWith(new URL('pt-br/projects/', root).pathname) ||
+
+           current === new URL('pt-br/research.html', root).pathname);
+
+      link.classList.toggle('active', exact || section);
+
+      if (exact) link.setAttribute('aria-current', 'page');
+
+      else link.removeAttribute('aria-current');
+
+    }
+
+    const brand = document.querySelector('#quarto-header a.navbar-brand');
+
+    if (brand) brand.href = ptHome.href;
+
+    const footer = document.querySelector('.nav-footer-left');
+
+    if (footer && footer.textContent.includes('Independent Initiative')) {
+
+      const target = footer.querySelector('p') || footer;
+
+      target.textContent = 'AI Governance Lab · Iniciativa independente';
+
+    }
+
+  }
+
+  if (document.readyState === 'loading') {
+
+    document.addEventListener('DOMContentLoaded', localizeNavigation);
+
+  } else {
+
+    localizeNavigation();
+
+  }
+
+})();
+
+</script>
+
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/aigovernancelab\.org");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>AI Governance Lab · Independent Initiative</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>© 2026 Caio Velasco</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

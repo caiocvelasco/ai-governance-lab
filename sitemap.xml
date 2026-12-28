@@ -2,78 +2,146 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aigovernancelab.org/research.html</loc>
-    <lastmod>2026-12-10T23:39:55.102Z</lastmod>
+    <lastmod>2026-12-28T16:49:29.599Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/projects.html</loc>
-    <lastmod>2026-12-11T02:23:18.594Z</lastmod>
+    <loc>https://aigovernancelab.org/pt-br/projects.html</loc>
+    <lastmod>2026-12-28T16:49:29.579Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/projects/impact-self-assessment/index.html</loc>
-    <lastmod>2026-11-26T01:24:07.631Z</lastmod>
+    <loc>https://aigovernancelab.org/pt-br/projects/impact-self-assessment/index.html</loc>
+    <lastmod>2026-12-28T16:49:29.593Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/projects/ai-claims-to-evidence/index.html</loc>
-    <lastmod>2026-11-26T01:24:07.596Z</lastmod>
+    <loc>https://aigovernancelab.org/pt-br/projects/ai-claims-to-evidence/index.html</loc>
+    <lastmod>2026-12-28T16:49:29.582Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/learn/technical-ai-governance.html</loc>
-    <lastmod>2026-12-17T16:29:57.831Z</lastmod>
+    <loc>https://aigovernancelab.org/pt-br/learn/technical-ai-governance.html</loc>
+    <lastmod>2026-12-28T16:49:29.577Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/learn/landscape.html</loc>
-    <lastmod>2026-12-17T16:29:57.830Z</lastmod>
+    <loc>https://aigovernancelab.org/pt-br/learn/landscape.html</loc>
+    <lastmod>2026-12-28T16:49:29.574Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/learn/foundations.html</loc>
-    <lastmod>2026-12-17T15:23:18.621Z</lastmod>
+    <loc>https://aigovernancelab.org/pt-br/learn/foundations.html</loc>
+    <lastmod>2026-12-28T16:49:29.571Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/learn/challenges.html</loc>
-    <lastmod>2026-12-17T15:23:18.619Z</lastmod>
+    <loc>https://aigovernancelab.org/pt-br/learn/ai-safety.html</loc>
+    <lastmod>2026-12-28T16:49:29.562Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/learn/agentic-ai-governance.html</loc>
-    <lastmod>2026-12-17T16:29:57.827Z</lastmod>
+    <loc>https://aigovernancelab.org/pt-br/index.html</loc>
+    <lastmod>2026-12-28T16:49:29.556Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/about.html</loc>
-    <lastmod>2026-12-10T23:39:55.094Z</lastmod>
+    <loc>https://aigovernancelab.org/PROJECT_STATE.html</loc>
+    <lastmod>2026-12-28T16:49:29.502Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/index.html</loc>
-    <lastmod>2026-12-17T15:34:43.961Z</lastmod>
+    <loc>https://aigovernancelab.org/projects/navigating-global-ai-governance/index.html</loc>
+    <lastmod>2026-12-28T16:49:29.551Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/learn/ai-safety.html</loc>
-    <lastmod>2026-12-17T15:23:18.619Z</lastmod>
+    <loc>https://aigovernancelab.org/projects/frontier-ai-risk-governance/index.html</loc>
+    <lastmod>2026-12-28T16:49:29.546Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/learn.html</loc>
+    <lastmod>2026-12-28T16:49:29.519Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/learn/responsible-ai.html</loc>
+    <lastmod>2026-12-28T16:49:29.535Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/learn/glossary.html</loc>
+    <lastmod>2026-12-28T16:49:29.530Z</lastmod>
   </url>
   <url>
     <loc>https://aigovernancelab.org/learn/EDITORIAL.html</loc>
     <lastmod>2026-12-17T15:23:18.617Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/learn/glossary.html</loc>
-    <lastmod>2026-12-17T16:29:57.829Z</lastmod>
+    <loc>https://aigovernancelab.org/learn/ai-safety.html</loc>
+    <lastmod>2026-12-28T16:49:29.523Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/learn/responsible-ai.html</loc>
-    <lastmod>2026-12-17T15:23:18.625Z</lastmod>
+    <loc>https://aigovernancelab.org/index.html</loc>
+    <lastmod>2026-12-28T16:49:29.514Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/learn.html</loc>
-    <lastmod>2026-12-17T15:23:18.615Z</lastmod>
+    <loc>https://aigovernancelab.org/about.html</loc>
+    <lastmod>2026-12-28T16:49:29.509Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/projects/frontier-ai-risk-governance/index.html</loc>
-    <lastmod>2026-11-26T17:51:06.677Z</lastmod>
+    <loc>https://aigovernancelab.org/learn/agentic-ai-governance.html</loc>
+    <lastmod>2026-12-28T16:49:29.521Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/projects/navigating-global-ai-governance/index.html</loc>
-    <lastmod>2026-12-11T02:23:18.605Z</lastmod>
+    <loc>https://aigovernancelab.org/learn/challenges.html</loc>
+    <lastmod>2026-12-28T16:49:29.526Z</lastmod>
   </url>
   <url>
-    <loc>https://aigovernancelab.org/PROJECT_STATE.html</loc>
-    <lastmod>2026-12-17T16:29:57.823Z</lastmod>
+    <loc>https://aigovernancelab.org/learn/foundations.html</loc>
+    <lastmod>2026-12-28T16:49:29.526Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/learn/landscape.html</loc>
+    <lastmod>2026-12-28T16:49:29.533Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/learn/technical-ai-governance.html</loc>
+    <lastmod>2026-12-28T16:49:29.537Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/projects/ai-claims-to-evidence/index.html</loc>
+    <lastmod>2026-12-28T16:49:29.542Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/projects/impact-self-assessment/index.html</loc>
+    <lastmod>2026-12-28T16:49:29.548Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/projects.html</loc>
+    <lastmod>2026-12-28T16:49:29.539Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/pt-br/about.html</loc>
+    <lastmod>2026-12-28T16:49:29.555Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/pt-br/learn/agentic-ai-governance.html</loc>
+    <lastmod>2026-12-28T16:49:29.562Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/pt-br/learn/challenges.html</loc>
+    <lastmod>2026-12-28T16:49:29.567Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/pt-br/learn/glossary.html</loc>
+    <lastmod>2026-12-28T16:49:29.572Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/pt-br/learn/responsible-ai.html</loc>
+    <lastmod>2026-12-28T16:49:29.576Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/pt-br/learn.html</loc>
+    <lastmod>2026-12-28T16:49:29.559Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/pt-br/projects/frontier-ai-risk-governance/index.html</loc>
+    <lastmod>2026-12-28T16:49:29.588Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/pt-br/projects/navigating-global-ai-governance/index.html</loc>
+    <lastmod>2026-12-28T16:49:29.595Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aigovernancelab.org/pt-br/research.html</loc>
+    <lastmod>2026-12-28T16:49:29.595Z</lastmod>
   </url>
 </urlset>
