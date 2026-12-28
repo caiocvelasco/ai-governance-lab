@@ -49,6 +49,26 @@ website:
           href: learn/challenges.qmd
         - text: Glossary
           href: learn/glossary.qmd
+    - id: learning-pt
+      title: Guia de aprendizado
+      style: docked
+      collapse-level: 2
+      contents:
+        - text: Visão geral
+          href: pt-br/learn.qmd
+        - text: Fundamentos
+          href: pt-br/learn/foundations.qmd
+        - section: Panorama e disciplinas
+          href: pt-br/learn/landscape.qmd
+          contents:
+            - pt-br/learn/ai-safety.qmd
+            - pt-br/learn/technical-ai-governance.qmd
+            - pt-br/learn/responsible-ai.qmd
+            - pt-br/learn/agentic-ai-governance.qmd
+        - text: Desafios reais
+          href: pt-br/learn/challenges.qmd
+        - text: Glossário
+          href: pt-br/learn/glossary.qmd
   page-footer:
     left: AI Governance Lab · Independent Initiative
     right: © 2026 Caio Velasco

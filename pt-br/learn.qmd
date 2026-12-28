@@ -1,0 +1,39 @@
+---
+title: "Aprenda governança de IA"
+description: "Guia introdutório aberto sobre governança de IA, suas disciplinas, desafios reais e conceitos essenciais."
+css: ../styles.css
+sidebar: learning-pt
+page-layout: full
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/learn.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/learn.html">
+---
+
+```{=html}
+<noscript><p><a href="../learn.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::: {.learn-page .learn-overview}
+::: {.hero .learn-hero}
+<div class="eyebrow">AMBIENTE ABERTO DE APRENDIZADO</div>
+
+# Conheça a governança de IA.
+
+Um guia conciso e em constante evolução sobre as disciplinas, os desafios reais e os conceitos essenciais da governança de IA.
+:::
+
+## Explore o guia {#learning-paths}
+
+```{=html}
+<nav class="learn-paths" aria-label="Seções deste guia de aprendizado">
+<a class="learn-path home-neutral" href="learn/foundations.html"><svg class="learn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3z"/></svg><h3>Fundamentos</h3><strong>Por onde começar?</strong><p>Compreenda a IA, a governança e os riscos.</p><span>Comece a aprender →</span></a>
+<a class="learn-path home-plum" href="learn/landscape.html"><svg class="learn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5H5v5m7-5h7v5"/></svg><h3>Panorama e disciplinas</h3><strong>O que é esta área?</strong><p>Explore as disciplinas e suas conexões.</p><span>Conheça a área →</span></a>
+<a class="learn-path home-sage" href="learn/challenges.html"><svg class="learn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><h3>Desafios reais</h3><strong>Por que isso importa?</strong><p>Conheça problemas enfrentados por organizações e pela sociedade.</p><span>Explore os desafios →</span></a>
+<a class="learn-path home-neutral" href="learn/glossary.html"><svg class="learn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3z"/></svg><h3>Glossário</h3><strong>O que significa?</strong><p>Entenda conceitos essenciais e suas diferenças.</p><span>Explore os conceitos →</span></a>
+</nav>
+```
+
+
+<p class="quiet-note">Quatro caminhos de aprendizado. Explore no seu ritmo.</p>
+:::

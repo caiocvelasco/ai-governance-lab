@@ -4,6 +4,10 @@ description: "An open introductory learning guide to AI governance, its discipli
 css: styles.css
 sidebar: learning
 page-layout: full
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/learn.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/learn.html">
 ---
 
 ::: {.learn-page .learn-overview}

@@ -1,0 +1,143 @@
+---
+title: "Pesquisa e projetos"
+css: ../styles.css
+description: "Conheça as explorações, questões de pesquisa e conceitos de projetos do AI Governance Lab em evidências e governança de IA."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/projects.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/projects.html">
+---
+
+```{=html}
+<noscript><p><a href="../projects.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::: {.page-intro}
+<div class="eyebrow">PESQUISA E PROJETOS</div>
+
+# Pesquisa e projetos
+
+Nosso trabalho parte de questões concretas sobre IA, evidências e governança. As direções de pesquisa permanecem abertas à medida que o Lab desenvolve sua compreensão da área.
+:::
+
+## Explorações atuais
+
+::: {.featured-project}
+<div class="eyebrow">INICIATIVA EXPLORATÓRIA · EM DESENVOLVIMENTO</div>
+
+### Navegando pela governança global de IA
+
+```{=html}
+<div class="project-tags"><span>Governança da IA</span></div>
+<div class="application-tags"><span>Cooperação internacional</span><span>Participação das partes interessadas</span></div>
+```
+
+Compreender instituições, mecanismos e caminhos para a participação. Uma exploração independente sobre se a complexidade institucional e informacional cria barreiras à participação significativa na governança global de IA e como essas barreiras poderiam ser enfrentadas.
+
+[Explore o projeto →](projects/navigating-global-ai-governance/index.qmd)
+:::
+
+## Questões de pesquisa {#research-questions}
+
+:::: {.work-grid}
+::: {.work-card}
+### Avaliação e garantia de IA (AI Assurance)
+
+Quais evidências são suficientes para estabelecer confiança em um sistema de IA e em suas salvaguardas?
+:::
+::: {.work-card}
+### Tomada de decisão humano–IA
+
+Quando a IA melhora as decisões e quando as pessoas deveriam questionar suas recomendações?
+:::
+::: {.work-card}
+### Impactos sociais e ambientais
+
+Como podemos mensurar os efeitos da IA sobre trabalhadores, comunidades e recursos naturais?
+:::
+::: {.work-card}
+### Políticas públicas fundamentadas em evidências
+
+Como instituições podem traduzir evidências e incertezas em decisões responsáveis, pelas quais se possa responder?
+:::
+::::
+
+Esses são interesses exploratórios, não compromissos com estudos em andamento.
+
+[Explore outras questões de pesquisa →](research.qmd)
+
+## Conceitos de projetos anteriores {#previous-project-concepts}
+
+Os conceitos a seguir foram desenvolvidos durante explorações anteriores sobre governança de IA. São preservados como registro desse trabalho, não como agenda permanente de pesquisa do Lab. Nenhum constitui um estudo concluído ou produto validado.
+
+::: {.featured-project}
+<div class="eyebrow">PROJETO DE PESQUISA · FASE CONCEITUAL</div>
+
+## Das afirmações sobre IA às evidências
+
+```{=html}
+<div class="project-tags" aria-label="Pilares relacionados">
+  <span>Governança da IA</span>
+</div>
+<div class="application-tags" aria-label="Áreas de aplicação potenciais">
+  <span>Emprego e recrutamento</span>
+</div>
+```
+
+Um conceito de pesquisa independente que examina as evidências por trás de afirmações sobre sistemas de IA: o que auditorias e avaliações podem demonstrar, o que permanece incerto e como os resultados poderiam fundamentar decisões de supervisão.
+
+Seu caso ilustrativo de contratação apoiada por IA é hipotético. Trata-se de uma proposta de estrutura de pesquisa, não de uma avaliação concluída.
+
+[Explore o conceito de pesquisa →](projects/ai-claims-to-evidence/index.qmd)
+:::
+
+::: {.featured-project}
+<div class="eyebrow">PROJETO APLICADO · FASE CONCEITUAL</div>
+
+## Autoavaliação de impacto de IA
+
+```{=html}
+<div class="project-tags" aria-label="Pilares relacionados">
+  <span>Governança da IA</span>
+  <span class="pillar-tag-sage">IA para a governança</span>
+</div>
+<div class="application-tags" aria-label="Áreas de aplicação potenciais">
+  <span>Administração pública</span>
+  <span>Setores regulados</span>
+</div>
+```
+
+Um conceito de ferramenta apoiada por IA, com participação humana (human-in-the-loop), que poderia ajudar organizações a examinar impactos sociais, avaliar riscos potenciais e refletir sobre a qualidade das evidências de apoio.
+
+Reúne governança e o possível desenvolvimento de uma ferramenta de IA aplicada, mas não é um produto de avaliação operacional ou validado.
+
+[Explore o conceito da ferramenta →](projects/impact-self-assessment/index.qmd)
+:::
+
+::: {.featured-project}
+<div class="eyebrow">PROJETO DE PESQUISA · FASE CONCEITUAL</div>
+
+## Governança de riscos da IA de fronteira
+
+```{=html}
+<div class="project-tags" aria-label="Pilares relacionados">
+  <span>Governança da IA</span>
+</div>
+<div class="application-tags" aria-label="Áreas de aplicação potenciais">
+  <span>IA de fronteira</span>
+  <span>Riscos e regulação</span>
+</div>
+```
+
+Um conceito de pesquisa em políticas públicas que examina como autoridades europeias poderiam interpretar avaliações de segurança da IA de fronteira, considerar incertezas e utilizar evidências de avaliação para fundamentar a supervisão e as salvaguardas.
+
+O resultado proposto é uma nota de políticas públicas apoiada por uma matriz de evidências, não um estudo concluído ou uma avaliação real de um modelo.
+
+[Explore o conceito de pesquisa em políticas públicas →](projects/frontier-ai-risk-governance/index.qmd)
+:::
+
+## Publicações e trabalho aplicado
+
+Artigos de pesquisa, notas técnicas e protótipos funcionais serão adicionados à medida que trabalhos concretos se desenvolverem.
+
+<p class="quiet-note">Não se pressupõe certificação independente de garantia, avaliação encomendada ou endosso institucional.</p>

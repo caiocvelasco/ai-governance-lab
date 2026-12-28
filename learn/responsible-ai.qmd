@@ -7,6 +7,10 @@ sidebar: learning
 toc: true
 toc-depth: 2
 toc-location: right
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/learn/responsible-ai.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/learn/responsible-ai.html">
 ---
 
 ::::: {.learn-page .learn-reader}

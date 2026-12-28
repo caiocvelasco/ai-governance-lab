@@ -1,0 +1,111 @@
+---
+title: "Governança de IA agêntica"
+description: "Governar sistemas de IA que planejam, utilizam ferramentas e atuam em função de objetivos delegados."
+css: ../../styles.css
+page-layout: article
+sidebar: learning-pt
+toc: true
+toc-depth: 2
+toc-location: right
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/learn/agentic-ai-governance.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/learn/agentic-ai-governance.html">
+---
+
+```{=html}
+<noscript><p><a href="../../learn/agentic-ai-governance.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::::: {.learn-page .learn-reader}
+<div class="eyebrow">CENTRO DE APRENDIZADO · GUIA INTRODUTÓRIO</div>
+
+# Governança de IA agêntica (Agentic AI Governance)
+
+De governar resultados gerados a governar ações delegadas.
+
+<p class="learn-updated">Última atualização: <time datetime="2026-12-17">17 de dezembro de 2026</time></p>
+
+## 1. O que é?
+
+A governança de IA agêntica diz respeito às regras, responsabilidades e controles técnicos que orientam sistemas de IA capazes de perseguir objetivos por meio de ações em um ambiente. Um agente pode planejar, utilizar ferramentas, observar resultados e adaptar seus próximos passos. A autonomia varia conforme o projeto do sistema; nem todo sistema que utiliza ferramentas é altamente autônomo.
+
+```{=html}
+<div class="challenge-flow" aria-label="Objetivo, plano, ação autorizada, observação e revisão">
+<div>Objetivo</div><span aria-hidden="true">→</span><div>Plano</div><span aria-hidden="true">→</span><div>Ação autorizada</div><span aria-hidden="true">→</span><div>Observar e revisar</div>
+</div>
+```
+
+::: {.reader-note}
+O agente pode repetir esse ciclo dentro de limites definidos. A supervisão humana, as permissões, o monitoramento e as condições de interrupção aplicam-se a todo o processo, não apenas ao resultado final.
+:::
+
+## 2. Que questões aborda?
+
+| Dimensão | Questão de governança |
+|---|---|
+| Delegação | Quem autoriza o objetivo e o escopo? |
+| Permissões | Quais ferramentas, dados e ações são permitidos? |
+| Supervisão | Quando se exige aprovação ou intervenção humana? |
+| Responsabilização | Quem é responsável pelo sistema e responde por falhas? |
+| Rastreabilidade | É possível reconstruir as ações e suas consequências? |
+| Segurança | Como são tratadas entradas não confiáveis e ações não autorizadas? |
+| Garantia (assurance) | Quais evidências sustentam uma operação segura e confiável? |
+
+## 3. Conceitos essenciais
+
+Autonomia limitada, princípio do menor privilégio, pontos de aprovação, limites de ações, trilhas de auditoria, injeção de prompt, monitoramento em tempo de execução e coordenação entre múltiplos agentes. Consulte o [glossário](glossary.qmd).
+
+A avaliação do modelo, isoladamente, não basta para demonstrar a confiabilidade de um agente: ferramentas, permissões, ambiente e sequências de ações também precisam ser avaliados.
+
+## 4. Um exemplo prático
+
+::: {.reader-panel .home-sage}
+**Caso hipotético · Agente em uma plataforma de dados**
+
+Um agente investiga uma falha em um pipeline de dados, lê registros de execução (logs) e propõe uma correção. Pode consultar conjuntos de dados aprovados com credenciais somente de leitura, mas não pode implantar mudanças nem acessar dados restritos de clientes. Um engenheiro responsável revisa as alterações propostas antes da implantação.
+:::
+
+| Risco | Controle ilustrativo | Evidência a examinar |
+|---|---|---|
+| Acesso não autorizado | Credenciais com escopo limitado | Testes de acesso negado |
+| Alteração incorreta do pipeline | Aprovação humana e controle de versão | Registros de aprovação e testes de reversão |
+| Métricas enganosas | Definições semânticas validadas | Reconciliação de métricas |
+| Saída não confiável de ferramentas | Tratar conteúdo externo como dado, não como autoridade | Resultados de testes adversariais |
+| Ações repetidas ou custosas | Limites de execução e condições de interrupção | Testes de orçamento e encerramento |
+
+Esses controles são ilustrativos, não provas de conformidade. Teste tanto tarefas bem-sucedidas quanto cenários de falha, incluindo o funcionamento do encaminhamento de problemas e da recuperação.
+
+## 5. Relação com a governança de IA
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**Governança da IA**
+
+Definir quem pode delegar autoridade a agentes, quais ações são aceitáveis e como as instituições os avaliam e monitoram.
+:::
+::: {.reader-panel .home-sage}
+**IA para a governança**
+
+Explorar agentes que apoiem serviços públicos ou fluxos de trabalho de políticas públicas, avaliando sua eficácia e mantendo a responsabilização institucional.
+:::
+::::
+
+A governança de IA agêntica é um tema transversal que conecta [governança técnica de IA](technical-ai-governance.qmd), [segurança de IA](ai-safety.qmd) e [IA responsável](responsible-ai.qmd). Os princípios existentes de gestão de riscos continuam relevantes; obrigações legais específicas dependem do sistema, do uso e da jurisdição.
+
+## 6. Materiais selecionados para aprendizado
+
+- [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1) — orientação geral sobre governança, mapeamento, mensuração e gestão de riscos.
+- [NIST Generative AI Profile](https://doi.org/10.6028/NIST.AI.600-1) — orientação sobre gestão de riscos de IA generativa; não é uma norma de certificação específica para agentes.
+- [OECD AI Principles](https://oecd.ai/en/ai-principles) — princípios institucionais para IA confiável.
+
+São pontos de partida para o aprendizado, não um levantamento exaustivo de estruturas específicas para agentes.
+
+## Disciplinas relacionadas
+
+[Governança técnica de IA](technical-ai-governance.qmd) · [Segurança de IA](ai-safety.qmd) · [IA responsável](responsible-ai.qmd) · [Panorama](landscape.qmd)
+
+::: {.reader-note}
+**Motivação para o aprendizado:** discussões entre partes interessadas durante a consulta do Diálogo Global da ONU, em dezembro de 2026, motivaram este tema. Este guia é uma contribuição educacional independente, não uma posição oficial da ONU.
+:::
+:::::

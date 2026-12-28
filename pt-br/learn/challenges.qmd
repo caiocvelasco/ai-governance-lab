@@ -1,0 +1,136 @@
+---
+title: "Desafios reais da governança de IA"
+description: "Explore desafios práticos da governança de IA e de seu uso no setor público por meio de estudos de caso introdutórios."
+css: ../../styles.css
+page-layout: article
+sidebar: learning-pt
+toc: true
+toc-depth: 2
+toc-location: right
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/learn/challenges.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/learn/challenges.html">
+---
+
+```{=html}
+<noscript><p><a href="../../learn/challenges.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::::: {.learn-page .learn-reader .challenges-reader}
+:::: {.reader-header}
+<div class="eyebrow">DESAFIOS REAIS · GUIA DE CASOS</div>
+
+# De problemas reais a possíveis soluções
+
+Explore como a IA cria novos desafios de governança e como pode ajudar instituições a enfrentar desafios já existentes.
+
+<p class="learn-updated">Última atualização: <time datetime="2026-12-17">17 de dezembro de 2026</time></p>
+
+Os casos a seguir são exemplos hipotéticos para aprendizado, não implantações documentadas.
+::::
+
+## Como explorar um desafio
+
+Partimos do problema, identificamos quem é afetado, consideramos possíveis respostas e perguntamos quais evidências demonstrariam que elas funcionam.
+
+```{=html}
+<div class="challenge-flow" aria-label="Problema, possível resposta, evidências, resultados">
+  <div>Problema</div><span aria-hidden="true">→</span><div>Possível resposta</div><span aria-hidden="true">→</span><div>Evidências</div><span aria-hidden="true">→</span><div>Resultados</div>
+</div>
+```
+
+<div class="reader-spotlight-label"><span class="reader-tag">GOVERNANÇA DA IA</span><span class="reader-tag reader-tag-neutral">CASO ILUSTRATIVO</span></div>
+
+## As organizações podem confiar no recrutamento apoiado por IA? {.reader-spotlight-title}
+
+::: {.reader-panel .home-plum}
+**O desafio**
+
+Um empregador deseja usar IA para fazer a triagem de candidaturas a vagas. Como demonstrar que o sistema é confiável, adequado à função e não introduz desvantagens injustificadas para os candidatos?
+:::
+
+### Quem é afetado?
+
+Candidatos, recrutadores, gestores responsáveis pela contratação e a organização responsável pelo sistema.
+
+### O que poderíamos fazer?
+
+Desenvolver um processo de avaliação que examine a relevância para o cargo, os erros entre grupos relevantes, a qualidade dos dados, a supervisão humana e a possibilidade de contestar decisões. Uma ferramenta de AI Assurance ou avaliação de impacto poderia ajudar a organizar as evidências de apoio, mas não demonstraria por si só que o sistema é aceitável.
+
+### O que precisaríamos investigar?
+
+:::: {.reader-split}
+::: {.reader-panel .home-neutral}
+**Evidências a coletar**
+
+Erros de triagem, desempenho relevante para o cargo, resultados entre grupos relevantes e qualidade da revisão humana.
+:::
+::: {.reader-panel .home-neutral}
+**Riscos a enfrentar**
+
+Exclusão injustificada, vieses históricos, riscos à privacidade e dependência excessiva das recomendações do modelo.
+:::
+::::
+
+::: {.reader-note}
+**Como seria um bom resultado?**
+
+Um processo de contratação com desempenho comprovadamente adequado, decisões pelas quais se possa responder e salvaguardas eficazes, avaliado em relação a uma referência definida e aos requisitos aplicáveis.
+:::
+
+**Disciplinas relacionadas:** [Governança técnica de IA](landscape.qmd#technical-ai-governance), garantia e auditoria, direito e regulação.
+
+**Leitura complementar:** [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework).
+
+<div class="reader-spotlight-label"><span class="reader-tag reader-tag-sage">IA PARA A GOVERNANÇA</span><span class="reader-tag reader-tag-neutral">CASO ILUSTRATIVO</span></div>
+
+## A IA pode melhorar a administração de benefícios sociais? {.reader-spotlight-title}
+
+::: {.reader-panel .home-sage}
+**O desafio**
+
+Um órgão público enfrenta um acúmulo de solicitações de benefícios sociais. Os servidores precisam revisar documentos e verificar requisitos de elegibilidade, ao mesmo tempo que garantem decisões justas e tempestivas aos cidadãos.
+:::
+
+### Quem é afetado?
+
+Solicitantes, servidores públicos, gestores do órgão e comunidades que dependem dos serviços públicos.
+
+### O que poderíamos fazer?
+
+Um assistente de IA poderia identificar informações faltantes e resumir documentos para revisão dos servidores, sem decidir de forma autônoma sobre a elegibilidade. O órgão precisaria primeiro investigar se o acúmulo decorre de tarefas nas quais a IA pode contribuir de maneira significativa.
+
+### O que precisaríamos investigar?
+
+:::: {.reader-split}
+::: {.reader-panel .home-neutral}
+**Evidências a coletar**
+
+Tempo de processamento, carga de trabalho dos servidores, taxas de erro e solicitantes elegíveis que deixaram de ser identificados, em comparação ao processo existente.
+:::
+::: {.reader-panel .home-neutral}
+**Riscos a enfrentar**
+
+Resumos incorretos, violações de privacidade, resultados desiguais e dependência excessiva da IA. A revisão humana, isoladamente, não demonstra que esses riscos estão controlados.
+:::
+::::
+
+::: {.reader-note}
+**Como seria um bom resultado?**
+
+Serviços mais rápidos e precisos, sem comprometer a equidade, a responsabilização ou a possibilidade de os solicitantes contestarem decisões. Os benefícios devem ser demonstrados, não presumidos.
+:::
+
+**Disciplinas relacionadas:** [Políticas públicas](landscape.qmd#public-policy), avaliação de impacto, tomada de decisão humano–IA e gestão de riscos.
+
+**Leituras complementares:** [OECD AI Principles](https://oecd.ai/en/ai-principles) e [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework).
+
+::: {.reader-footer}
+[← Visão geral do aprendizado](../learn.qmd)
+
+[Panorama](landscape.qmd)
+
+[Próximo: Glossário →](glossary.qmd)
+:::
+:::::

@@ -1,0 +1,48 @@
+---
+title: "Fundamentos"
+description: "Um ponto de partida para compreender a IA, a governança e os riscos."
+css: ../../styles.css
+page-layout: article
+sidebar: learning-pt
+toc: true
+toc-depth: 2
+toc-location: right
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/learn/foundations.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/learn/foundations.html">
+---
+
+```{=html}
+<noscript><p><a href="../../learn/foundations.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::::: {.learn-page .learn-reader}
+<div class="eyebrow">CENTRO DE APRENDIZADO · GUIA INTRODUTÓRIO</div>
+
+# Fundamentos
+
+Um ponto de partida para compreender a IA, a governança e os riscos.
+
+<p class="learn-updated">Última atualização: <time datetime="2026-12-17">17 de dezembro de 2026</time></p>
+
+## Inteligência artificial
+
+Sistemas de IA produzem resultados como previsões, recomendações ou conteúdos gerados. Seu comportamento depende do projeto do sistema, dos dados e do contexto de uso.
+
+## Governança
+
+A governança diz respeito às regras, responsabilidades e decisões que orientam o desenvolvimento e o uso da IA. Abrange práticas organizacionais e instituições públicas.
+
+## Riscos e impactos
+
+Uma avaliação de riscos considera possíveis resultados adversos, sua probabilidade e gravidade, e as incertezas existentes. Para avaliar impactos reais, são necessárias evidências sobre o uso do sistema e as populações afetadas. O NIST AI RMF oferece um ponto de partida estruturado (veja [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)).
+
+## Continue aprendendo
+
+[Panorama e disciplinas](landscape.qmd) · [Desafios reais](challenges.qmd) · [Glossário](glossary.qmd)
+
+## Fontes e leituras complementares
+
+- [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)
+:::::

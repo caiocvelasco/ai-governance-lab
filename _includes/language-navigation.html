@@ -37,12 +37,11 @@
     toggle.removeAttribute('aria-current');
 
     if (!isPortuguese) return;
-    // Localized counterparts available in batch 1. Keep unlocalized sections
-    // accessible but mark the language explicitly. Extend this list in batch 2/3.
+    // Localized counterparts for top-level navigation.
     const nav = {
       Home: ['Início', 'pt-br/index.html'],
-      Learn: ['Aprender (EN)', null],
-      Projects: ['Projetos (EN)', null],
+      Learn: ['Aprender', 'pt-br/learn.html'],
+      Projects: ['Projetos', 'pt-br/projects.html'],
       About: ['Sobre', 'pt-br/about.html']
     };
     const normalize = (path) => path.replace(/index\.html$/, '');
@@ -52,9 +51,15 @@
       setLabel(link, label);
       if (path) link.href = new URL(path, root).href;
       else link.setAttribute('hreflang', 'en');
-      const active = normalize(new URL(link.href).pathname) === normalize(location.pathname);
-      link.classList.toggle('active', active);
-      if (active) link.setAttribute('aria-current', 'page');
+      const current = normalize(location.pathname);
+      const exact = normalize(new URL(link.href).pathname) === current;
+      const section = english === 'Learn'
+        ? current.startsWith(new URL('pt-br/learn/', root).pathname)
+        : english === 'Projects' &&
+          (current.startsWith(new URL('pt-br/projects/', root).pathname) ||
+           current === new URL('pt-br/research.html', root).pathname);
+      link.classList.toggle('active', exact || section);
+      if (exact) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     }
     const brand = document.querySelector('#quarto-header a.navbar-brand');
