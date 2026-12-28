@@ -1,0 +1,49 @@
+---
+title: "Sobre"
+description: "Conheça o AI Governance Lab, uma iniciativa independente de aprendizado, pesquisa e exploração prática em governança de IA, e seu fundador Caio Velasco."
+css: ../styles.css
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/about.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/about.html">
+---
+
+```{=html}
+<noscript><p><a href="../about.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::: {.page-intro}
+<div class="eyebrow">SOBRE</div>
+
+# Sobre o Lab
+
+O AI Governance Lab é uma iniciativa independente dedicada ao aprendizado, à pesquisa e à exploração prática da governança de IA, com foco em evidências, avaliação e impactos no mundo real.
+
+Seu propósito é investigar questões relevantes sobre a IA e contribuir para uma governança baseada em conhecimento e evidências. O Lab parte de problemas concretos, estuda as evidências disponíveis e utiliza métodos adequados para produzir conhecimento e contribuições práticas.
+:::
+
+::: {.about-profile}
+<div class="about-profile-photo">
+  <img src="../images/caio_ucla.JPG" alt="Retrato de Caio Velasco" loading="lazy">
+</div>
+
+<div class="about-profile-text">
+
+Caio Velasco concluiu a graduação em Engenharia Mecânica na Universidade Federal do Rio de Janeiro (UFRJ) como primeiro colocado de sua turma, obteve o **mestrado em Políticas Públicas na UCLA** (com bolsa integral) e cursou o primeiro ano do doutorado em Economia na Tilburg University. Tem mais de seis anos de experiência em ciência de dados e análise aplicada, além de experiência em pesquisa acadêmica na UCLA e na Royal Holloway (Universidade de Londres).
+
+Sua trajetória acadêmica internacional inclui reconhecimento e apoio da [Fundação Lemann](https://fundacaolemann.org.br/en/partners/universities/), da General Electric Foundation, da Universidade Yale e do Clube de Roma.
+
+Sua formação e experiência abrangem ciência de dados, engenharia, estatística, economia e políticas públicas. Por meio do **AI Governance Lab**, vem desenvolvendo conhecimentos em governança de IA e explorando como essas disciplinas podem contribuir para decisões fundamentadas em evidências.
+
+</div>
+:::
+
+## Pesquisa e colaboração
+
+O Lab está aberto a conversas sobre pesquisa independente, colaboração acadêmica e projetos de IA aplicada com escopo bem definido, em parceria com instituições públicas, pesquisadores, organizações voltadas a políticas públicas e organizações de setores regulados.
+
+## Entre em contato
+
+[LinkedIn ↗](https://www.linkedin.com/in/caiovelasco/) · [Portfólio pessoal ↗](https://caiocvelasco.github.io/) · [GitHub ↗](https://github.com/caiocvelasco)
+
+<p class="quiet-note">Esta é uma iniciativa independente em estágio inicial. Não se pressupõe qualquer vínculo, endosso institucional, parceria existente, produto em operação ou estudo concluído.</p>

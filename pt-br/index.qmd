@@ -1,0 +1,86 @@
+---
+title: "Início"
+page-title: "AI Governance Lab"
+description: "Iniciativa independente dedicada ao aprendizado, à pesquisa e ao desenvolvimento na interseção entre inteligência artificial, governança e políticas públicas."
+css: ../styles.css
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/">
+---
+
+```{=html}
+<noscript><p><a href="../index.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::: {.home-page}
+::: {.hero}
+<div class="eyebrow">IA · GOVERNANÇA · INOVAÇÃO</div>
+
+# Compreender desafios. Desenvolver soluções.
+
+O AI Governance Lab é uma iniciativa independente de pesquisa e inovação que explora como governar a inteligência artificial de forma responsável e como utilizá-la para ajudar organizações e instituições públicas a enfrentar desafios reais.
+
+::: {.hero-links}
+[Conheça a governança de IA (EN)](../learn.qmd){.hero-primary}
+
+[Explore os projetos (EN) →](../projects.qmd){.hero-secondary}
+:::
+:::
+
+```{=html}
+<section class="home-connect" aria-label="Receba novidades">
+<div><strong>Receba novidades</strong><p>Receba atualizações ocasionais por e-mail sobre novos materiais de aprendizado, pesquisas e projetos do Lab. O formulário está em inglês.</p></div>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLScSafrueRTVbwFojFUEGdcLh6pyDJsX_ZHU4eaytPMK3i36MQ/viewform?usp=publish-editor">Inscreva-se para receber novidades</a>
+</section>
+```
+
+## Nossa abordagem {.home-section-heading}
+
+Dois pilares complementares, uma abordagem orientada por problemas.
+
+```{=html}
+<section class="home-framework" aria-label="Nossa abordagem">
+  <div class="home-root"><strong>AI Governance Lab</strong><span>Compreender desafios reais e desenvolver soluções úteis.</span></div>
+  <div class="framework-fork" aria-hidden="true"><i></i></div>
+  <div class="home-pillars">
+    <div class="home-step home-plum"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/></svg><h3>Governança da IA</h3><p>Como garantir que a IA seja desenvolvida e utilizada de forma responsável?</p></div>
+    <div class="home-step home-sage"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-6 9 6H3zM5 10v8m7-8v8m7-8v8M3 21h18"/></svg><h3>IA para a governança</h3><p>Como a IA pode ajudar instituições a atuar e tomar melhores decisões?</p></div>
+  </div>
+  <div class="framework-join" aria-hidden="true"><i></i></div>
+  <div class="home-process">
+  <div class="home-approach-label">Nossa abordagem</div>
+  <div class="home-steps">
+    <div class="home-step home-plum"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14M3 4h4a5 5 0 0 1 5 3 5 5 0 0 1 5-3h4v14h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3z"/></svg><h3>Aprender</h3><p>Compreender a área e seus desafios.</p><a class="home-step-link" href="../learn.html">Conheça a governança de IA (EN) →</a></div>
+    <div class="home-step home-sage"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M8 10.5h5M10.5 8v5"/></svg><h3>Pesquisar</h3><p>Investigar questões com base em evidências.</p><a class="home-step-link" href="../projects.html#research-questions">Explore a pesquisa (EN) →</a></div>
+    <div class="home-step home-neutral"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m14 6 4 4M3 21l7-7M12 3l9 9-4 4-9-9z"/></svg><h3>Desenvolver</h3><p>Transformar conhecimento em contribuições úteis.</p><a class="home-step-link" href="../projects.html#previous-project-concepts">Explore os projetos (EN) →</a></div>
+  </div>
+  </div>
+  <div class="framework-stem" aria-hidden="true"></div>
+  <div class="home-root"><strong>Em busca de impacto no mundo real</strong><span>Governos · Empresas · Organizações internacionais · Sociedade</span></div>
+</section>
+```
+
+## Questões que nos motivam {.home-section-heading}
+
+```{=html}
+<div class="home-questions">
+  <div class="home-question home-plum"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/></svg><span class="home-step-number">Evidências e avaliação</span><h3>Podemos confiar em decisões apoiadas por IA?</h3><p>Como saber se os sistemas de IA são confiáveis e se de fato melhoram as decisões humanas?</p></div>
+  <div class="home-question home-sage"><svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span class="home-step-number">Impactos sociais</span><h3>Quem se beneficia da IA e quem arca com seus custos?</h3><p>Como a IA afeta trabalhadores, comunidades e recursos naturais?</p></div>
+</div>
+```
+
+Essas questões ilustram nossos interesses, sem definir uma agenda fixa de pesquisa.
+
+[Explore nossas questões de pesquisa (EN) →](../projects.qmd#research-questions)
+
+## Aprendendo juntos {.home-section-heading}
+
+A governança de IA é uma atividade interdisciplinar e coletiva. Queremos nos conectar com pesquisadores, profissionais, comunidades e instituições interessados em compartilhar conhecimentos e explorar possibilidades de colaboração.
+
+[Conheça o Lab e entre em contato](about.qmd) · [Conecte-se pelo LinkedIn](https://www.linkedin.com/in/caiovelasco/)
+
+
+
+<p class="quiet-note">O Lab é uma iniciativa independente em estágio inicial. Os conceitos de projetos anteriores não representam produtos validados nem estudos concluídos.</p>
+:::

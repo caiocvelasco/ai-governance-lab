@@ -1,4 +1,4 @@
-# Project state — 2026-12-17
+# Project state — 2026-12-28
 
 ## Current implementation
 Quarto website at aigovernancelab.org; source main, publication gh-pages. Existing Home, Learn, Projects and About preserved. Learning Centre MVP adds Foundations and three discipline pages, shared bibliography and glossary links. AI Safety is the pilot; other pages are shorter introductory drafts. Existing landscape spotlights and challenges retained.
@@ -20,3 +20,6 @@ Homepage Stay connected CTA links to the user-provided Google Forms responder UR
 
 ## Agentic AI Governance — 2026-12-17
 Added introductory learning guide with action-cycle visual, data platform case, control/evidence matrix and general institutional references. Integrated sidebar, landscape directory, glossary and technical governance cross-link. No new dependencies or research project. Source on main; local render, editorial review of agent-specific sources and gh-pages publication pending.
+
+## Internationalization — 2026-12-28
+Phase 1 in development on `feature/pt-br`, based on main at 3deb3ca. Batch 1: Portuguese Home and About, shared locale metadata, reciprocal language alternates and native navbar language switch with a small localization script. English pages retained; untranslated sections and existing Google Form explicitly marked as English. See [internationalization plan](_docs/INTERNATIONALIZATION.md) for architecture, next batches and validation checklist. Local Quarto render and user preview pending; no merge or publication. Brazil-specific content is Phase 2 and not started.

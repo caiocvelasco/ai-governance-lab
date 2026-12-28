@@ -1,0 +1,74 @@
+<script>
+/* Keep Quarto's native navbar and use the page's language/alternate links.
+   The static PT-BR navbar link remains a valid entry point without JS. */
+(function () {
+  function localizeNavigation() {
+    const links = Array.from(document.querySelectorAll('#quarto-header .navbar a.nav-link'));
+    const find = (label) => links.find(a => a.textContent.trim() === label);
+    const home = find('Home');
+    const toggle = find('PT-BR');
+    if (!home || !toggle) return;
+
+    const root = new URL('.', home.href);
+    const ptHome = new URL('pt-br/index.html', root);
+    const isPortuguese = document.documentElement.lang.toLowerCase() === 'pt-br';
+    const locale = isPortuguese ? 'en' : 'pt-BR';
+    const alternate = document.querySelector('link[rel="alternate"][hreflang="' + locale + '"]');
+    // Use the alternate's path, not its production hostname, in local previews.
+    if (alternate) {
+      let path = new URL(alternate.href).pathname.replace(/^\//, '');
+      if (!path || path.endsWith('/')) path += 'index.html';
+      toggle.href = new URL(path, root).href;
+    } else {
+      toggle.href = isPortuguese ? home.href : ptHome.href;
+    }
+    const setLabel = (link, label) => {
+      (link.querySelector('.menu-text') || link).textContent = label;
+    };
+    setLabel(toggle, isPortuguese ? 'EN' : 'PT-BR');
+    toggle.setAttribute('lang', locale);
+    toggle.setAttribute('hreflang', locale);
+    const switchLabel = isPortuguese
+      ? 'Read in English'
+      : (alternate ? 'Ler em português (Brasil)' : 'Início em português (Brasil)');
+    toggle.setAttribute('aria-label', switchLabel);
+    toggle.title = switchLabel;
+    toggle.classList.remove('active');
+    toggle.removeAttribute('aria-current');
+
+    if (!isPortuguese) return;
+    // Localized counterparts available in batch 1. Keep unlocalized sections
+    // accessible but mark the language explicitly. Extend this list in batch 2/3.
+    const nav = {
+      Home: ['Início', 'pt-br/index.html'],
+      Learn: ['Aprender (EN)', null],
+      Projects: ['Projetos (EN)', null],
+      About: ['Sobre', 'pt-br/about.html']
+    };
+    const normalize = (path) => path.replace(/index\.html$/, '');
+    for (const [english, [label, path]] of Object.entries(nav)) {
+      const link = find(english);
+      if (!link) continue;
+      setLabel(link, label);
+      if (path) link.href = new URL(path, root).href;
+      else link.setAttribute('hreflang', 'en');
+      const active = normalize(new URL(link.href).pathname) === normalize(location.pathname);
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    }
+    const brand = document.querySelector('#quarto-header a.navbar-brand');
+    if (brand) brand.href = ptHome.href;
+    const footer = document.querySelector('.nav-footer-left');
+    if (footer && footer.textContent.includes('Independent Initiative')) {
+      const target = footer.querySelector('p') || footer;
+      target.textContent = 'AI Governance Lab · Iniciativa independente';
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', localizeNavigation);
+  } else {
+    localizeNavigation();
+  }
+})();
+</script>

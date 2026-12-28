@@ -5,6 +5,7 @@ project:
   - CNAME
   - images/caio_ucla.JPG
   - images/social-preview.png
+lang: en
 website:
   title: AI Governance Lab
   site-url: "https://aigovernancelab.org"
@@ -24,6 +25,9 @@ website:
       href: projects.qmd
     - text: About
       href: about.qmd
+    right:
+    - text: PT-BR
+      href: pt-br/index.qmd
   sidebar:
     - id: learning
       title: Learning guide
@@ -51,6 +55,7 @@ website:
 format:
   html:
     theme: cosmo
+    include-after-body: _includes/language-navigation.html
     toc: false
     page-layout: full
     title-block-banner: false
