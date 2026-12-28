@@ -1,0 +1,212 @@
+---
+title: "Autoavaliação de impacto de IA"
+subtitle: "Um conceito apoiado por IA, com participação humana, para avaliação de impacto organizacional"
+sidebar: false
+css: ../../../projects/impact-self-assessment/styles.css
+grid:
+  body-width: 1080px
+description: "Conceito de ferramenta apoiada por IA, com supervisão humana, para organizações examinarem impactos, evidências e riscos."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/projects/impact-self-assessment/">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/projects/impact-self-assessment/">
+---
+
+```{=html}
+<noscript><p><a href="../../../projects/impact-self-assessment/index.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+```{=html}
+<div class="lab-project-tags" aria-label="Classificação do projeto">
+  <span class="pillar-tag">Governança da IA</span>
+  <span class="pillar-tag-sage">IA para a governança</span>
+  <span class="application-tag">Administração pública</span>
+  <span class="application-tag">Setores regulados</span>
+</div>
+<div class="eyebrow lab-project-stage">PROJETO APLICADO · FASE CONCEITUAL · NOVEMBRO DE 2026</div>
+```
+
+::: {.hero}
+::: {.hero-content}
+<span class="hero-kicker">AUTOAVALIAÇÃO DE IMPACTO DE IA</span>
+
+# Um sistema de IA cumpre sua promessa de atender ao interesse público?
+
+Um conceito **apoiado por IA e com participação humana (human-in-the-loop)** para ajudar organizações a **organizar evidências, examinar possíveis danos e identificar onde é necessária uma avaliação independente.**
+
+*Para sistemas de IA já em operação.*
+
+<div class="hero-links">
+<a class="button-main" href="#workflow">Explore o fluxo de trabalho <span aria-hidden="true">↘</span></a>
+<a class="text-link" href="https://www.hiig.de/en/project/impact-ai/" target="_blank" rel="noopener noreferrer">Conheça o Impact AI Method do HIIG <span aria-hidden="true">↗</span></a>
+</div>
+:::
+::: {.hero-decoration aria-hidden="true"}
+<div class="orbit orbit-one"></div>
+<div class="orbit orbit-two"></div>
+<div class="orbit orbit-three"></div>
+<div class="orbit-core">?</div>
+:::
+:::
+
+::: {.intro-grid}
+::: {.intro-label}
+### A IDEIA
+:::
+::: {.intro-copy}
+_Como as organizações podem examinar sistematicamente se seus sistemas de IA contribuem para a **sustentabilidade e o interesse público**?_
+
+Este conceito independente explora uma **ferramenta de autoavaliação apoiada por IA** que poderia ajudar organizações a coletar e interpretar evidências, refletir sobre benefícios e danos e sinalizar questões para revisão humana ou independente. Seu fluxo de trabalho poderia se basear em estruturas estabelecidas, incluindo o [Impact AI Method](https://www.hiig.de/en/project/impact-ai/#method) do HIIG, sem se limitar a uma única metodologia. **A IA apoia o trabalho; as pessoas continuam responsáveis por validar evidências e emitir julgamentos.**
+:::
+:::
+
+## Uma trajetória ilustrativa de autoavaliação {#workflow}
+
+::: {.section-subtitle}
+Uma **trajetória ilustrativa para o usuário de uma organização**, não uma substituição do processo formal de avaliação de qualquer estrutura metodológica. A IA poderia auxiliar na organização e revisão das informações em cada etapa; os usuários validam as sugestões e mantêm o controle das conclusões.
+:::
+
+::: {.workflow aria-label="Trajetória ilustrativa de autoavaliação organizacional em cinco etapas"}
+
+::: {.step}
+<div class="step-top"><span class="step-number">01</span><span class="step-tag">ESCOPO</span></div>
+<h3>Descreva seu sistema de IA</h3>
+<p>Descreva o sistema implantado, seus usuários e os benefícios sociais ou ambientais alegados. Uma pessoa confirma o escopo antes de prosseguir.</p>
+<div class="step-prompt">Sistema · Usuários · Benefícios pretendidos</div>
+:::
+
+<div class="connector" aria-hidden="true">↓</div>
+
+::: {.step}
+<div class="step-top"><span class="step-number">02</span><span class="step-tag">EVIDÊNCIAS</span></div>
+<h3>Reúna evidências de apoio</h3>
+<p>Carregue a documentação e reúna contribuições das partes interessadas. A IA poderia organizar fontes e sugerir informações faltantes; as pessoas verificam o registro.</p>
+<div class="step-prompt">Documentação · Partes interessadas · Evidências</div>
+:::
+
+<div class="connector" aria-hidden="true">↓</div>
+
+::: {.step}
+<div class="step-top"><span class="step-number">03</span><span class="step-tag">AVALIAÇÃO</span></div>
+<h3>Avalie seus impactos potenciais</h3>
+<p>Use questões fundamentadas em estruturas metodológicas sobre impacto, governança, direitos humanos e sustentabilidade social, ambiental e econômica. A IA poderia auxiliar na navegação pelas questões; as pessoas avaliam as evidências.</p>
+<div class="step-prompt">Benefícios · Danos · Trade-offs</div>
+:::
+
+<div class="connector" aria-hidden="true">↓</div>
+
+::: {.step}
+<div class="step-top"><span class="step-number">04</span><span class="step-tag">RESULTADOS</span></div>
+<h3>Identifique riscos e lacunas de evidência</h3>
+<p>A IA poderia sinalizar afirmações sem apoio, inconsistências e perspectivas ausentes. Os revisores verificam esses alertas e identificam danos e trade-offs não resolvidos.</p>
+<div class="step-prompt">Incerteza · Evidências faltantes · Riscos</div>
+:::
+
+<div class="connector" aria-hidden="true">↓</div>
+
+::: {.step .step-final}
+<div class="step-top"><span class="step-number">05</span><span class="step-tag">ENTREGA</span></div>
+<h3>Receba o resumo de sua avaliação</h3>
+<p>Revise uma minuta apoiada por IA, com resultados provisórios, lacunas de evidência e próximos passos. A aprovação humana e uma possível revisão independente continuam necessárias.</p>
+<div class="step-prompt">Panorama de impacto · Prioridades · Revisão externa</div>
+:::
+
+:::
+
+## O que se obtém ao final?
+
+::: {.section-subtitle}
+Não um certificado de que um sistema de IA é “bom”, mas um ponto de partida mais claro para decisões responsáveis.
+:::
+
+::: {.output-grid}
+::: {.output-card}
+<div class="output-index">ENTREGA 01</div>
+<h3>Perfil provisório de impacto</h3>
+<p>Um relato provisório, revisado por pessoas, dos benefícios pretendidos, efeitos documentados, possíveis danos e questões em aberto.</p>
+:::
+::: {.output-card}
+<div class="output-index">ENTREGA 02</div>
+<h3>Lacunas de evidências e perspectivas</h3>
+<p>Possíveis lacunas e inconsistências sinalizadas pela IA, vinculadas às fontes para verificação humana.</p>
+:::
+::: {.output-card}
+<div class="output-index">ENTREGA 03</div>
+<h3>Roteiro de próximos passos</h3>
+<p>Ações sugeridas para coleta de evidências, salvaguardas, envolvimento das partes interessadas e avaliação independente, confirmadas por pessoas.</p>
+:::
+:::
+
+::: {.integrity-note}
+<div class="note-symbol" aria-hidden="true">↗</div>
+<div>
+<strong>Por que perspectivas independentes continuam importantes</strong>
+
+Uma organização que avalia seu próprio sistema pode deixar de perceber danos ou superestimar benefícios. **Sugestões geradas por IA também podem ser incompletas ou enganosas.** Esta ferramenta proposta é um **recurso preparatório e de reflexão**, não uma certificação nem um substituto para avaliação independente. Revisores humanos devem verificar evidências, considerar as partes afetadas e formular juízos normativos. Estruturas rigorosas como o Impact AI Method do HIIG também recorrem a entrevistas, análise qualitativa e envolvimento externo.
+</div>
+:::
+
+## Em direção a uma estrutura integrada de avaliação de impacto de IA {#framework}
+
+::: {.section-subtitle}
+A autoavaliação em cinco etapas acima ilustra **um componente** de uma agenda de pesquisa mais ampla. **Tenho interesse em desenvolver uma plataforma apoiada por IA** em três pilares complementares, com supervisão humana e perspectivas independentes ao longo do processo.
+:::
+
+::: {.platform-panel}
+<div class="platform-head">
+  <div class="platform-eyebrow">POSSÍVEL PLATAFORMA DE PESQUISA</div>
+  <h3>Avaliação de impacto apoiada por IA</h3>
+  <p>Fundamentada em estruturas metodológicas · Orientada por evidências · Participação humana</p>
+</div>
+
+<div class="platform-branches" aria-label="Três direções complementares para pesquisas futuras">
+  <div class="platform-branch">
+  <span class="branch-number">01 · AVALIAÇÃO ESTRUTURADA</span>
+  <strong>Evidências e perspectivas das partes interessadas</strong>
+  <span>Revisão metodologicamente orientada da documentação, entrevistas, governança e danos potenciais (por exemplo, o <a href="https://www.hiig.de/en/project/impact-ai/#method" target="_blank" rel="noopener noreferrer">Impact AI Method</a> do HIIG).</span>
+  <em>O que sabemos e quão confiáveis são as evidências?</em>
+  </div>
+  <div class="platform-branch">
+  <span class="branch-number">02 · QUANTITATIVO</span>
+  <strong>Dados e avaliação causal</strong>
+  <span>Dados operacionais e observacionais, estatística descritiva, experimentos e desenhos causais quando apropriados.</span>
+  <em>A implantação do sistema de IA causou uma mudança nos resultados?</em>
+  </div>
+  <div class="platform-branch">
+  <span class="branch-number">03 · INSTITUCIONAL</span>
+  <strong>Uso e responsabilização</strong>
+  <span>Revisão humana, adoção institucional, governança e decisões fundamentadas nos resultados.</span>
+  <em>A avaliação melhora as decisões e a responsabilização?</em>
+  </div>
+</div>
+:::
+
+## Sobre mim {#about}
+
+::: {.about-panel}
+::: {.about-portrait}
+<img src="../../../images/caio_ucla.JPG" alt="Retrato de Caio Velasco" class="about-photo">
+:::
+::: {.about-main}
+**[Caio Velasco](https://caiocvelasco.github.io/)** · Ciência de dados · Economia e políticas públicas
+
+Sou engenheiro mecânico brasileiro (UFRJ), com mestrado em Economia e Políticas Públicas pela UCLA (bolsa da Fundação Lemann). Trabalhei internacionalmente com ciência de dados, econometria aplicada, aprendizado de máquina e engenharia de dados, desenvolvendo plataformas de dados em produção e colaborando com equipes técnicas e de negócios nos Estados Unidos, na Europa e no Brasil.
+
+Minha trajetória acadêmica também recebeu reconhecimento da _UCLA_, _Fundação Lemann_, _General Electric Foundation_, _Universidade Yale_ e do _Clube de Roma_.
+
+**Estou explorando oportunidades de pesquisa na interseção entre** <strong class="about-focus">IA, impacto social e políticas públicas baseadas em evidências</strong>.
+:::
+::: {.about-aside}
+<div class="about-small-heading">FORMAÇÃO E LINKS</div>
+<a href="https://www.linkedin.com/in/caiovelasco/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<div class="about-aside-note">Engenharia · Pesquisa empírica · IA aplicada</div>
+:::
+:::
+
+::: {.disclaimer}
+O interesse do HIIG em uma futura autoavaliação organizacional coincide de forma positiva com meu interesse por ferramentas apoiadas por IA e governança aplicada de IA.
+
+**Esta página apresenta minha própria trajetória exploratória de usuário**, desenvolvida em conexão com uma candidatura ao Impact AI Fellowship 2027. **Não é um sistema funcional de avaliação de IA**, não foi validada empiricamente **e não foi encomendada nem endossada pelo HIIG**. Nenhum sistema real de IA foi avaliado aqui.
+
+© 2026 Caio Velasco. Conceito, texto e design originais. O Impact AI Method do HIIG permanece um trabalho de seus respectivos autores e instituições.
+:::

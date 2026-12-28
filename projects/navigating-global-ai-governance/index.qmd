@@ -7,6 +7,10 @@ css:
 page-layout: full
 sidebar: false
 toc: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/projects/navigating-global-ai-governance/">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/projects/navigating-global-ai-governance/">
 ---
 
 ::::: {.ng-page}

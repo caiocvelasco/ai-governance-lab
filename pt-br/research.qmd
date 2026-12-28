@@ -1,0 +1,213 @@
+---
+title: "Questões de pesquisa"
+css: ../styles.css
+description: "Questões exploratórias e casos ilustrativos sobre avaliação de IA, governança e tomada de decisões institucionais."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/research.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/research.html">
+---
+
+```{=html}
+<noscript><p><a href="../research.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::: {.page-intro}
+<div class="eyebrow">QUESTÕES DE PESQUISA</div>
+<br>
+
+Uma coleção de questões de pesquisa anteriores e casos de uso ilustrativos. Permanecem exploratórios e não definem a agenda permanente do Lab. **São ideias para investigação, não estudos concluídos ou projetos anunciados.**
+:::
+
+## Avaliar e governar a IA {.agenda-pillar .agenda-governance}
+
+Compreender como os sistemas de IA devem ser avaliados, governados e sujeitos à responsabilização.
+
+::::: {.agenda-list .agenda-list-governance}
+
+:::: {.agenda-card}
+
+### Responsabilização, segurança e supervisão
+
+::: {.agenda-columns}
+
+::: {.agenda-question}
+```{=html}
+<span class="agenda-label">Questão de pesquisa</span>
+```
+
+Como instituições podem avaliar sistemas de IA, identificar riscos e continuar responsáveis por decisões apoiadas por IA?
+
+```{=html}
+<div class="agenda-tags" aria-label="Áreas de aplicação">
+  <span>Assistência social</span>
+  <span>Administração pública</span>
+</div>
+```
+:::
+
+::: {.agenda-example}
+```{=html}
+<span class="agenda-label">Caso de uso ilustrativo</span>
+```
+
+Um órgão governamental usa IA para auxiliar na revisão de solicitações de assistência social. Quais salvaguardas, explicações e mecanismos de contestação deveriam proteger as pessoas afetadas por suas recomendações?
+
+:::
+
+:::
+
+::::
+
+:::: {.agenda-card}
+
+### Evidências e impacto no mundo real
+
+::: {.agenda-columns}
+
+::: {.agenda-question}
+```{=html}
+<span class="agenda-label">Questão de pesquisa</span>
+```
+
+Como distinguir afirmações sobre a eficácia da IA de evidências confiáveis sobre suas consequências reais?
+
+```{=html}
+<div class="agenda-tags" aria-label="Áreas de aplicação">
+  <span>Saúde</span>
+</div>
+```
+:::
+
+::: {.agenda-example}
+```{=html}
+<span class="agenda-label">Caso de uso ilustrativo</span>
+```
+
+Um hospital introduz apoio à decisão clínica por IA. Isso melhora os resultados para pacientes ou apenas apresenta bom desempenho em um conjunto de dados de teste? Como pesquisadores poderiam avaliar a diferença?
+
+:::
+
+:::
+
+::::
+
+:::: {.agenda-card}
+
+### Segurança da IA de fronteira e decisões regulatórias
+
+::: {.agenda-columns}
+
+::: {.agenda-question}
+```{=html}
+<span class="agenda-label">Questão de pesquisa</span>
+```
+
+Como formuladores de políticas públicas podem interpretar avaliações de segurança da IA de fronteira e suas limitações ao decidir se salvaguardas ou supervisão adicionais são justificadas?
+
+```{=html}
+<div class="agenda-tags" aria-label="Áreas de aplicação">
+  <span>IA de fronteira</span>
+  <span>Riscos e regulação</span>
+</div>
+```
+:::
+
+::: {.agenda-example}
+```{=html}
+<span class="agenda-label">Caso de uso ilustrativo</span>
+```
+
+Um desenvolvedor de IA de fronteira informa que seu modelo foi aprovado em avaliações internas de segurança. De quais evidências adicionais uma autoridade europeia precisaria para interpretar os resultados e avaliar se supervisão adicional se justifica?
+
+:::
+
+:::
+
+::::
+
+:::::
+
+## IA na tomada de decisões institucionais {.agenda-pillar .agenda-applied}
+
+Explorar o desenvolvimento e a avaliação de sistemas de IA que poderiam melhorar o trabalho institucional, as políticas públicas e a tomada de decisões humanas.
+
+::::: {.agenda-list .agenda-list-applied}
+
+:::: {.agenda-card}
+
+### Tomada de decisão humano–IA
+
+::: {.agenda-columns}
+
+::: {.agenda-question}
+```{=html}
+<span class="agenda-label">Questão de pesquisa</span>
+```
+
+Como pessoas e sistemas de IA deveriam trabalhar juntos quando decisões institucionais têm consequências importantes?
+
+```{=html}
+<div class="agenda-tags" aria-label="Áreas de aplicação">
+  <span>Supervisão regulatória</span>
+</div>
+```
+:::
+
+::: {.agenda-example}
+```{=html}
+<span class="agenda-label">Caso de uso ilustrativo</span>
+```
+
+Um órgão regulador utiliza um agente de IA para sinalizar casos que precisam de revisão. Como os servidores deveriam verificar suas recomendações, corrigir erros e manter o controle sobre as decisões finais?
+
+:::
+
+:::
+
+::::
+
+:::: {.agenda-card}
+
+### Ferramentas de IA para políticas públicas e atividades regulatórias
+
+::: {.agenda-columns}
+
+::: {.agenda-question}
+```{=html}
+<span class="agenda-label">Questão de pesquisa</span>
+```
+
+Que tipos de ferramentas de IA poderiam ajudar instituições a analisar evidências, monitorar acontecimentos ou melhorar processos do setor público?
+
+```{=html}
+<div class="agenda-tags" aria-label="Áreas de aplicação">
+  <span>Políticas públicas</span>
+</div>
+```
+:::
+
+::: {.agenda-example}
+```{=html}
+<span class="agenda-label">Caso de uso ilustrativo</span>
+```
+
+Uma equipe de políticas públicas precisa examinar milhares de contribuições a uma consulta. Uma ferramenta de IA poderia organizar temas recorrentes e evidências de apoio, mantendo seus resultados rastreáveis aos documentos originais?
+
+:::
+
+:::
+
+::::
+
+:::::
+
+## Conectando pesquisa e implementação
+
+Uma questão de pesquisa pode levar a uma análise de políticas públicas, uma avaliação empírica, um protótipo ou uma colaboração com outra instituição. Métodos e entregas devem seguir o problema, e não um ciclo de desenvolvimento fixo.
+
+O Lab recorre à IA, ao aprendizado de máquina, à estatística, à econometria, à inferência causal, à economia, às políticas públicas, à ciência da decisão e à engenharia de software. Os métodos devem seguir as questões investigadas.
+
+[Voltar a pesquisa e projetos →](projects.qmd)
+
+<p class="quiet-note">Todos os casos de uso são exemplos hipotéticos, não trabalhos encomendados ou implantações existentes. Temas de pesquisa e possíveis colaborações permanecem abertos a refinamento.</p>

@@ -1,4 +1,4 @@
-# Project state — 2026-12-17
+# Project state — 2026-12-28
 
 ## Current implementation
 Quarto website at aigovernancelab.org; source main, publication gh-pages. Existing Home, Learn, Projects and About preserved. Learning Centre MVP adds Foundations and three discipline pages, shared bibliography and glossary links. AI Safety is the pilot; other pages are shorter introductory drafts. Existing landscape spotlights and challenges retained.
@@ -20,3 +20,6 @@ Homepage Stay connected CTA links to the user-provided Google Forms responder UR
 
 ## Agentic AI Governance — 2026-12-17
 Added introductory learning guide with action-cycle visual, data platform case, control/evidence matrix and general institutional references. Integrated sidebar, landscape directory, glossary and technical governance cross-link. No new dependencies or research project. Source on main; local render, editorial review of agent-specific sources and gh-pages publication pending.
+
+## Internationalization — 2026-12-28
+Phase 1 source implementation completed on `feature/pt-br` (translation commit a448c99), based on main at 3deb3ca. Owner approved the full bilingual preview on 28 December 2026 and authorized the merge to `main`. Second batch translates the entire Learning Centre (including agentic governance and glossary), Projects, Research Questions and all four project pages. 17 paired public pages, reciprocal hreflang, localized navbar/sidebar, shared styles/assets/media, stable cross-linked anchors. English content retained. Existing Google Form remains in English and is identified as such. See [internationalization plan](_docs/INTERNATIONALIZATION.md) for architecture and validation checklist. Source release branch: `main`; the completed feature branch is retained for history. Owner preview approved; full production render, gh-pages publication and live verification remain pending. Phase 2 (Brazil context) and subsequent potential Learn-first editorial refactor are separate future work.

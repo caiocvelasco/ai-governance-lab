@@ -1,0 +1,323 @@
+---
+title: "Glossário de governança de IA"
+description: "Um guia em evolução sobre os principais termos de governança de IA, IA responsável, garantia, segurança, avaliação e inovação no setor público."
+css: ../../styles.css
+page-layout: article
+sidebar: learning-pt
+toc: true
+toc-depth: 2
+toc-location: right
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/learn/glossary.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/learn/glossary.html">
+---
+
+```{=html}
+<noscript><p><a href="../../learn/glossary.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::::: {.learn-page .learn-reader .glossary-reader}
+:::: {.reader-header}
+<div class="eyebrow">GLOSSÁRIO · GUIA DE CONCEITOS</div>
+
+# Compreendendo a linguagem da governança de IA
+
+Uma referência concisa para os conceitos, siglas e termos técnicos encontrados na governança de IA e na inovação institucional.
+
+<p class="learn-updated">Última atualização: <time datetime="2026-12-17">17 de dezembro de 2026</time></p>
+::::
+
+## Explore o vocabulário
+
+Escolha uma família de conceitos ou vá diretamente às explicações mais detalhadas.
+
+```{=html}
+<nav class="glossary-index" aria-label="Categorias do glossário">
+<a href="#foundational-concepts"><strong>Conceitos fundamentais</strong><span>5 termos →</span></a>
+<a href="#governance-and-risk"><strong>Governança e riscos</strong><span>6 termos →</span></a>
+<a href="#evaluation-and-assurance"><strong>Avaliação e garantia</strong><span>6 termos →</span></a>
+<a href="#trustworthiness-and-system-properties"><strong>Confiança e propriedades dos sistemas</strong><span>8 termos →</span></a>
+<a href="#emerging-ai-terminology"><strong>Termos emergentes em IA</strong><span>7 termos →</span></a>
+<a href="#ai-for-governance"><strong>IA para a governança</strong><span>6 termos →</span></a>
+</nav>
+```
+
+## Conceitos fundamentais {#foundational-concepts}
+
+::: {.glossary-terms}
+**Governança de IA (AI governance)**
+
+Regras, instituições, responsabilidades e processos que orientam o desenvolvimento e o uso da IA.
+
+**[IA responsável (Responsible AI)](responsible-ai.qmd)**
+
+Colocar em prática responsabilidades éticas, legais e sociais durante o desenvolvimento e o uso de IA.
+
+**IA confiável (Trustworthy AI)**
+
+IA cujas características relevantes e evidências de apoio justificam a confiança em seu uso pretendido.
+
+**Ética em IA (AI ethics)**
+
+Estudo de questões morais suscitadas pela IA, incluindo equidade, direitos e responsabilidade.
+
+**[Segurança de IA (AI Safety)](ai-safety.qmd)**
+
+Prevenir ou mitigar danos decorrentes de sistemas de IA e de seu uso.
+:::
+
+## Governança e riscos {#governance-and-risk}
+
+::: {.glossary-terms}
+**Gestão de riscos de IA (AI risk management)**
+
+Identificar, avaliar, tratar e monitorar riscos associados à IA ao longo de seu ciclo de vida.
+
+**Supervisão humana (Human oversight)**
+
+Capacidade e responsabilidade humanas de supervisionar, intervir ou interromper processos apoiados por IA, conforme apropriado.
+
+**Human-in-the-loop (HITL)**
+
+Um desenho de sistema no qual pessoas participam de etapas específicas de um processo automatizado; a participação, por si só, não garante supervisão eficaz.
+
+**Responsabilização (Accountability)**
+
+Atribuir responsabilidade por decisões e resultados e possibilitar que os atores expliquem e respondam por eles.
+
+**Conformidade regulatória (Regulatory compliance)**
+
+Cumprir obrigações legais e regulatórias aplicáveis.
+
+**Avaliação de impacto de IA (AI impact assessment, AIA)**
+
+Exame estruturado das consequências potenciais ou reais de um sistema de IA para pessoas, instituições ou o meio ambiente.
+:::
+
+## Avaliação e garantia {#evaluation-and-assurance}
+
+::: {.glossary-terms}
+**Garantia baseada em evidências (AI Assurance)**
+
+Atividades que fornecem evidências para fundamentar a confiança em afirmações específicas sobre um sistema de IA.
+
+**Avaliação de IA (AI evaluation)**
+
+Exame sistemático de um sistema ou de seu uso com base em critérios definidos.
+
+**Auditoria de IA (AI auditing)**
+
+Exame sistemático de um sistema, processo ou organização de IA com base em critérios especificados.
+
+**Benchmarking**
+
+Comparação de desempenho com uma tarefa, conjunto de dados, métrica ou referência padronizada.
+
+**Red teaming**
+
+Testes adversariais estruturados para identificar vulnerabilidades, falhas ou comportamentos nocivos.
+
+**Avaliação de conformidade (Conformity assessment)**
+
+Demonstração de que requisitos especificados para um produto, sistema ou processo são ou não atendidos.
+:::
+
+## Confiança e propriedades dos sistemas {#trustworthiness-and-system-properties}
+
+::: {.glossary-terms}
+**Explicabilidade (Explainability)**
+
+Capacidade de fornecer explicações compreensíveis sobre como ou por que um sistema de IA produz determinados resultados.
+
+**Interpretabilidade (Interpretability)**
+
+Grau em que uma pessoa consegue compreender o comportamento de um sistema ou o significado de suas saídas; o uso do termo se sobrepõe à explicabilidade.
+
+**Transparência (Transparency)**
+
+Tornar informações relevantes sobre sistemas, decisões e processos de IA acessíveis aos públicos apropriados.
+
+**Equidade (Fairness)**
+
+Enfrentar diferenças injustificadas no tratamento ou nos resultados; os critérios relevantes dependem do contexto.
+
+**Viés (Bias)**
+
+Padrões sistemáticos que podem distorcer resultados ou produzir consequências injustas; nem todo viés estatístico é nocivo.
+
+**Robustez (Robustness)**
+
+Manter comportamento aceitável quando as entradas ou condições de operação variam.
+
+**Confiabilidade (Reliability)**
+
+Apresentar desempenho consistentemente conforme o esperado, sob condições especificadas.
+
+**Proteção de sistemas de IA (AI security)**
+
+Proteger sistemas de IA e seus dados contra acesso não autorizado, manipulação ou interrupção.
+:::
+
+## Termos emergentes em IA {#emerging-ai-terminology}
+
+::: {.glossary-terms}
+**IA de fronteira (Frontier AI)**
+
+IA de capacidades elevadas, próxima ao estado da arte do desenvolvimento atual; essa fronteira muda ao longo do tempo.
+
+**IA de propósito geral (General-purpose AI)**
+
+IA projetada para uma ampla variedade de tarefas ou aplicações; definições legais podem ser mais específicas.
+
+**Modelo fundacional (Foundation model)**
+
+Modelo treinado de forma abrangente que pode ser adaptado a múltiplas tarefas subsequentes.
+
+**Alinhamento de IA (AI alignment)**
+
+Esforços para tornar o comportamento da IA consistente com objetivos, restrições ou valores humanos pretendidos.
+
+**Risco sistêmico (Systemic risk)**
+
+Risco de danos generalizados ou interconectados que ultrapassam um único sistema ou implantação.
+
+**[Agente de IA (AI agent)](agentic-ai-governance.qmd)**
+
+Sistema que utiliza IA e pode realizar ações em direção a objetivos, frequentemente utilizando ferramentas ou interagindo com um ambiente.
+
+**[Governança de IA agêntica (Agentic AI Governance)](agentic-ai-governance.qmd)**
+
+Regras, responsabilidades e controles para sistemas de IA que atuam em função de objetivos delegados.
+:::
+
+## IA para a governança {#ai-for-governance}
+
+::: {.glossary-terms}
+**Governança digital (Digital governance)**
+
+Uso e supervisão de tecnologias digitais em processos institucionais e na tomada de decisões públicas.
+
+**GovTech**
+
+Tecnologia e inovação voltadas a melhorar as operações governamentais e os serviços públicos.
+
+**Tecnologia regulatória (RegTech)**
+
+Tecnologia que apoia a conformidade regulatória, a supervisão ou processos relacionados.
+
+**Tomada de decisão algorítmica (Algorithmic decision-making)**
+
+Uso de algoritmos para tomar ou fundamentar decisões que afetam pessoas ou organizações.
+
+**Sistema de apoio à decisão (Decision support system)**
+
+Ferramenta que fornece informações, análises ou recomendações para auxiliar quem toma decisões.
+
+**Avaliação de impacto (Impact evaluation)**
+
+Investigação dos efeitos atribuíveis a uma intervenção, utilizando uma comparação adequada ou um desenho de pesquisa causal.
+:::
+
+<div class="reader-spotlight-label"><span class="reader-tag">CONCEITO EM DESTAQUE</span></div>
+
+## Governança de IA, IA responsável e IA confiável {.reader-spotlight-title #core-distinctions}
+
+### Como se relacionam?
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**Governança de IA**
+
+Quem estabelece as regras, toma decisões e garante a responsabilização?
+:::
+::: {.reader-panel .home-sage}
+**IA responsável**
+
+Como as responsabilidades são traduzidas em práticas de desenvolvimento e implantação?
+:::
+::::
+
+::: {.reader-note}
+**IA confiável**
+
+Quais propriedades e evidências fundamentam a confiança no sistema? Segurança, confiabilidade, equidade, transparência e outras características podem ser relevantes dependendo do contexto.
+:::
+
+A segurança de IA concentra-se na prevenção de danos; a gestão de riscos fornece uma forma estruturada de identificar e enfrentar riscos. Esses conceitos se sobrepõem, em vez de formar uma hierarquia rígida.
+
+<div class="reader-spotlight-label"><span class="reader-tag">CONCEITO EM DESTAQUE</span></div>
+
+## Garantia baseada em evidências (AI Assurance) {.reader-spotlight-title #ai-assurance}
+
+### Por que importa?
+
+Afirmações sobre a confiabilidade de um sistema não são evidências suficientes. A assurance ajuda quem toma decisões a examinar se a confiança em afirmações específicas é justificada.
+
+```{=html}
+<div class="challenge-flow" aria-label="Afirmações, evidências, avaliação, confiança fundamentada">
+<div>Afirmações</div><span aria-hidden="true">→</span><div>Evidências</div><span aria-hidden="true">→</span><div>Avaliação</div><span aria-hidden="true">→</span><div>Confiança fundamentada</div>
+</div>
+```
+
+::: {.reader-panel .home-sage}
+**Exemplo prático · Recrutamento apoiado por IA**
+
+Um empregador pode examinar o desempenho relevante para a função, os erros entre grupos relevantes, a supervisão humana e as limitações das evidências antes de decidir se deve confiar em um sistema de triagem por IA.
+:::
+
+### Como difere da avaliação e da auditoria?
+
+| Conceito | Propósito principal |
+|---|---|
+| Avaliação | Examinar o desempenho ou outras características com base em critérios. |
+| Garantia (assurance) | Utilizar evidências para fundamentar a confiança em afirmações específicas. |
+| Auditoria | Examinar sistematicamente um sistema ou processo com base em critérios. |
+
+Uma avaliação bem-sucedida não demonstra que todos os riscos relevantes estão controlados. Assurance não equivale automaticamente a certificação.
+
+<div class="reader-spotlight-label"><span class="reader-tag">CONCEITO EM DESTAQUE</span></div>
+
+## Avaliação de IA {.reader-spotlight-title #ai-evaluation}
+
+### O que podemos avaliar?
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**Desempenho do sistema**
+
+Acurácia, padrões de erro, robustez e comportamento em condições relevantes.
+:::
+::: {.reader-panel .home-sage}
+**Resultados no mundo real**
+
+Qualidade das decisões, tempo de processamento, carga de trabalho e consequências para as pessoas afetadas.
+:::
+::::
+
+::: {.reader-panel .home-sage}
+**Exemplo prático · Serviços públicos**
+
+Um órgão público que testa um assistente de revisão documental poderia medir os erros nos resumos e comparar os resultados do processamento de solicitações com o fluxo de trabalho existente. É necessário um desenho de comparação adequado para atribuir melhorias ao assistente.
+:::
+
+Um bom desempenho em benchmarks não implica necessariamente melhores resultados no mundo real. Veja [AI Assurance](#ai-assurance) e [desafios reais](challenges.qmd).
+
+## Referências e leituras complementares
+
+- [NIST — The Language of Trustworthy AI](https://airc.nist.gov/glossary/)
+- [NIST — AI Risks and Trustworthiness](https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/)
+- [OECD — AI Principles](https://oecd.ai/en/ai-principles)
+- [UK Government — Introduction to AI assurance](https://www.gov.uk/government/publications/introduction-to-ai-assurance/introduction-to-ai-assurance)
+- [UK Government — Portfolio of AI assurance techniques](https://www.gov.uk/guidance/portfolio-of-ai-assurance-techniques)
+
+As definições são sínteses introdutórias originais, não citações ou definições oficiais atribuídas a essas organizações.
+
+::: {.reader-footer}
+[← Visão geral do aprendizado](../learn.qmd)
+
+[Panorama](landscape.qmd)
+
+[Desafios reais](challenges.qmd)
+:::
+:::::

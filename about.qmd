@@ -1,6 +1,10 @@
 ---
 title: "About"
 css: styles.css
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/about.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/about.html">
 ---
 
 ::: {.page-intro}

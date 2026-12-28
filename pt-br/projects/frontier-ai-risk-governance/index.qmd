@@ -1,0 +1,220 @@
+---
+title: "Governança de riscos da IA de fronteira"
+subtitle: "Das avaliações de segurança às decisões de políticas públicas europeias"
+sidebar: false
+css: ../../../projects/frontier-ai-risk-governance/styles.css
+grid:
+  body-width: 1080px
+description: "Conceito de pesquisa sobre como avaliações de segurança de IA de fronteira podem fundamentar decisões de políticas públicas na Europa."
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/projects/frontier-ai-risk-governance/">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/projects/frontier-ai-risk-governance/">
+---
+
+```{=html}
+<noscript><p><a href="../../../projects/frontier-ai-risk-governance/index.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+```{=html}
+<div class="lab-project-tags" aria-label="Classificação do projeto">
+  <span class="pillar-tag">Governança da IA</span>
+  <span class="application-tag">IA de fronteira</span>
+  <span class="application-tag">Riscos e regulação</span>
+</div>
+<div class="eyebrow lab-project-stage">PROJETO DE PESQUISA · FASE CONCEITUAL · NOVEMBRO DE 2026</div>
+```
+
+::: {.hero}
+::: {.hero-content}
+<span class="hero-kicker">GOVERNANÇA DE RISCOS DA IA DE FRONTEIRA</span>
+
+# Das avaliações de segurança à ação de políticas públicas
+
+**Como formuladores de políticas públicas europeus deveriam usar avaliações de segurança da IA de fronteira ao decidir se supervisão ou salvaguardas adicionais são justificadas?**
+
+Avaliações de segurança podem revelar capacidades perigosas da IA, mas **não nos dizem tudo sobre os riscos no mundo real**. Este projeto explora como formuladores de políticas podem interpretar esses resultados, compreender suas limitações e utilizá-los para tomar melhores decisões.
+
+<div class="hero-links">
+<a class="button-main" href="#case-study">Explore o exemplo de política pública <span aria-hidden="true">↘</span></a>
+<a class="text-link" href="#questions">Explore a estrutura de análise <span aria-hidden="true">↗</span></a>
+</div>
+:::
+::: {.hero-decoration aria-hidden="true"}
+<div class="orbit orbit-one"></div>
+<div class="orbit orbit-two"></div>
+<div class="orbit orbit-three"></div>
+<div class="orbit-core">?</div>
+:::
+:::
+
+::: {.intro-grid}
+::: {.intro-label}
+### O PROBLEMA DE POLÍTICA PÚBLICA
+:::
+::: {.intro-copy}
+_Um resultado de avaliação é uma evidência sobre um modelo sob condições especificadas — não uma garantia de segurança na implantação._
+
+As políticas públicas precisam de uma forma defensável de passar **do que foi testado** para **o que as evidências sustentam** e, então, **o que uma autoridade poderia fazer em seguida**. A contribuição proposta é uma análise concisa de políticas públicas sobre essa tradução, não um novo benchmark, sistema de certificação ou afirmação de que as regras europeias existentes não têm requisitos de avaliação.
+:::
+:::
+
+## Caso de política pública: avaliação de capacidades cibernéticas perigosas {#case-study}
+
+::: {.section-subtitle}
+**Ilustração hipotética, não uma avaliação real de um modelo.** Considere um modelo de fronteira cujo desenvolvedor relata aprovação em avaliações internas de segurança relativas a capacidades cibernéticas potencialmente perigosas. Quão útil é essa afirmação para uma autoridade que examina riscos sistêmicos?
+:::
+
+::: {.platform-panel}
+<div class="platform-head">
+  <div class="platform-eyebrow">AFIRMAÇÃO ILUSTRATIVA</div>
+  <h3>“Nosso modelo de IA de fronteira foi aprovado em suas avaliações de segurança.”</h3>
+  <p>O que um responsável por decisões na União Europeia precisaria saber antes de confiar nessa afirmação?</p>
+</div>
+<div class="platform-branches" aria-label="Três etapas de interpretação de evidências de segurança da IA de fronteira">
+  <div class="platform-branch">
+<span class="branch-number">01 · EVIDÊNCIAS</span>
+<strong>O que foi efetivamente testado?</strong>
+<span>Quais capacidades cibernéticas foram avaliadas? Os testes foram adversariais e examinados de forma independente? Quais tarefas, acessos, salvaguardas e versões do modelo foram contemplados? Quais falhas ou limitações foram divulgadas?</span>
+<em>“Aprovado” não é significativo sem escopo e critérios documentados.</em>
+  </div>
+  <div class="platform-branch">
+<span class="branch-number">02 · INFERÊNCIA</span>
+<strong>O que podemos concluir?</strong>
+<span>Em que medida as condições de teste se assemelham a cenários plausíveis de uso indevido ou implantação? O acesso a ferramentas, a adaptação dos usuários ou mudanças posteriores no modelo poderiam alterar o risco? Quais incertezas permanecem?</span>
+<em>Resultados sobre capacidades não quantificam diretamente a probabilidade ou o dano no mundo real.</em>
+  </div>
+  <div class="platform-branch">
+<span class="branch-number">03 · POLÍTICA PÚBLICA</span>
+<strong>Que ação se justifica?</strong>
+<span>Dependendo das evidências, a autoridade competente deveria solicitar documentação adicional, examinar medidas de mitigação, pedir avaliações adicionais ou considerar outras etapas de supervisão dentro de suas atribuições legais?</span>
+<em>As respostas devem considerar risco, incerteza, proporcionalidade e autoridade legal.</em>
+  </div>
+</div>
+:::
+
+<br>
+
+**Por que isso importa na Europa:**
+
+- O [artigo 55 do Regulamento Europeu de IA (EU AI Act)](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55) já exige que fornecedores de modelos de IA de propósito geral com risco sistêmico avaliem seus modelos, avaliem e mitiguem riscos, comuniquem incidentes graves e assegurem proteção cibernética apropriada.
+
+Mas permanece uma questão importante: **como as evidências provenientes de avaliações de segurança de IA podem apoiar melhor a implementação e a supervisão desses requisitos?**
+
+**Possível contribuição de política pública:**
+
+- Uma breve nota de políticas públicas examinando o que revelam as avaliações de segurança atuais, quais informações podem estar faltando e como formuladores de políticas europeus poderiam usar essas evidências para melhorar a supervisão.
+
+## Uma estrutura para evidências relevantes às políticas públicas {#questions}
+
+::: {.section-subtitle}
+Três questões conectam evidências de segurança de IA à governança europeia responsável. A estrutura é deliberadamente orientada à decisão, não uma metodologia técnica abrangente de avaliação.
+:::
+
+::: {.workflow aria-label="Três questões para evidências de segurança relevantes às políticas públicas"}
+::: {.step}
+<div class="step-top"><span class="step-number">01</span><span class="step-tag">QUALIDADE DAS EVIDÊNCIAS</span></div>
+<h3>Podemos avaliar a afirmação sobre a avaliação?</h3>
+<p>Examinar escopo dos testes, métodos, origem, independência, limitações divulgadas e se uma afirmação é sustentada pelas evidências subjacentes.</p>
+<div class="step-prompt">Escopo · Transparência · Independência · Reprodutibilidade</div>
+:::
+<div class="connector" aria-hidden="true">↓</div>
+::: {.step}
+<div class="step-top"><span class="step-number">02</span><span class="step-tag">INTERPRETAÇÃO DE RISCOS</span></div>
+<h3>O que o resultado implica quanto ao risco?</h3>
+<p>Distinguir capacidades medidas de cenários de uso indevido e riscos sistêmicos mais amplos. Considerar validade externa, incerteza, medidas de proteção e informações faltantes.</p>
+<div class="step-prompt">Capacidade versus risco · Generalização · Incerteza</div>
+:::
+<div class="connector" aria-hidden="true">↓</div>
+::: {.step .step-final}
+<div class="step-top"><span class="step-number">03</span><span class="step-tag">RESPOSTA DE POLÍTICAS PÚBLICAS</span></div>
+<h3>O que as autoridades deveriam considerar fazer?</h3>
+<p>Identificar melhorias viáveis na divulgação de informações, questões para revisão e possíveis medidas de acompanhamento, distinguindo requisitos legais existentes de novas propostas de políticas públicas.</p>
+<div class="step-prompt">Autoridade institucional · Proporcionalidade · Responsabilização</div>
+:::
+:::
+
+## Abordagem proposta {#workflow}
+
+::: {.section-subtitle}
+Um projeto de análise documental de políticas públicas, com escopo delimitado e fontes públicas. Qualquer comparação empírica dependeria da disponibilidade de materiais suficientemente comparáveis.
+:::
+
+::: {.output-grid}
+::: {.output-card}
+<div class="output-index">ETAPA 01</div>
+<h3>Mapear obrigações existentes</h3>
+<p>Resumir requisitos e orientações europeus relevantes para modelos de IA de propósito geral com risco sistêmico, com foco em avaliação, gestão de riscos e supervisão.</p>
+:::
+::: {.output-card}
+<div class="output-index">ETAPA 02</div>
+<h3>Revisar evidências públicas</h3>
+<p>Comparar um conjunto pequeno e claramente selecionado de documentos públicos de avaliação de segurança. Registrar o que é informado, o que permanece desconhecido e quais afirmações podem ser sustentadas.</p>
+:::
+::: {.output-card}
+<div class="output-index">ETAPA 03</div>
+<h3>Desenvolver opções de políticas públicas</h3>
+<p>Identificar melhorias práticas na divulgação de informações relevantes à decisão ou no escrutínio; distinguir propostas viáveis de obrigações legais e indicar trade-offs.</p>
+:::
+:::
+
+::: {.integrity-note}
+<div class="note-symbol" aria-hidden="true">↗</div>
+<div>
+<strong>Escopo e integridade da pesquisa</strong>
+
+Trata-se de um exercício proposto de políticas públicas. Nenhum teste de modelo, auditoria independente, entrevista, coleta de dados originais ou validação empírica foi concluído. Um teste de capacidade cibernética, por si só, não estabelece a probabilidade de dano. Os exemplos são hipotéticos; recomendações exigiriam revisão de fontes e atenção à confidencialidade, às atribuições legais e à viabilidade institucional.
+</div>
+:::
+
+## Possível contribuição: uma nota de políticas públicas europeias {#output}
+
+::: {.intro-grid}
+::: {.intro-label}
+### ENTREGA PROPOSTA
+:::
+::: {.intro-copy}
+**Título provisório:** _Tornando avaliações de segurança da IA de fronteira úteis para decisões de formuladores de políticas públicas europeus_
+
+Uma nota concisa de políticas públicas examinaria como a divulgação pública de avaliações de IA de fronteira pode apoiar melhor a supervisão de modelos com potenciais riscos sistêmicos. Explicaria uma lacuna específica entre evidências e decisões, avaliaria o contexto institucional e legal europeu relevante e proporia um número limitado de melhorias acionáveis, explicitando trade-offs e incertezas.
+
+Uma pequena **matriz de evidências** poderia apoiar a nota, rastreando cada afirmação documentada até sua fonte, limitações e relevância para as políticas públicas. A nota — não uma plataforma de software ou um estudo de pesquisa concluído — seria a principal entrega proposta.
+:::
+:::
+
+## Referências iniciais {#references}
+
+- [EU AI Act - Article 55: additional obligations for GPAI models with systemic risk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55)
+- [European Commission - When is a general-purpose AI model one with systemic risk?](https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-general-purpose-ai-model-one-systemic-risk)
+- [EU AI Act - consolidated legal text (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2024/1689)
+- [Talos Network - Talos Fellowship](https://www.talosnetwork.org/talos-fellowship) (contexto do programa; sem vínculo institucional)
+
+São pontos de partida, não uma afirmação de revisão jurídica ou empírica exaustiva.
+
+## Sobre mim {#about}
+
+::: {.about-panel}
+::: {.about-portrait}
+<img src="../../../images/caio_ucla.JPG" alt="Retrato de Caio Velasco" class="about-photo">
+:::
+::: {.about-main}
+**[Caio Velasco](https://caiocvelasco.github.io/)** · Ciência de dados · Economia e políticas públicas
+
+Sou cidadão brasileiro e espanhol, formado em Engenharia Mecânica pela UFRJ e com mestrado em Políticas Públicas pela UCLA (bolsista da Fundação Lemann). Tenho experiência internacional em ciência de dados, econometria aplicada e aprendizado de máquina, combinando análise quantitativa com a comunicação de resultados técnicos a públicos não técnicos.
+
+Minha trajetória acadêmica e profissional incluiu bolsas, prêmios e oportunidades associados à **UCLA, à Fundação Lemann, à General Electric Foundation, à Universidade Yale e ao Clube de Roma**.
+
+**Meu interesse em políticas públicas:** aplicar minha formação técnica e em políticas públicas à **segurança da IA de fronteira e à governança europeia**, especialmente à forma como as instituições avaliam evidências e tomam decisões sob incerteza. Este projeto reflete meu interesse em desenvolver uma carreira de longo prazo em políticas de IA.
+:::
+::: {.about-aside}
+<div class="about-small-heading">FORMAÇÃO E LINKS</div>
+<a href="https://www.linkedin.com/in/caiovelasco/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<div class="about-aside-note">Análise quantitativa · Políticas públicas · Governança europeia de IA</div>
+:::
+:::
+
+::: {.disclaimer}
+Conceito independente e exploratório de políticas públicas de Caio Velasco. Não é uma ferramenta funcional de avaliação, um estudo concluído, um parecer jurídico ou uma avaliação oficial. Não possui vínculo, endosso, nem foi apresentado em nome da Talos Network, do EU AI Office ou de qualquer outra instituição. Os métodos e entregas propostos permanecem sujeitos a refinamento.
+
+© 2026 Caio Velasco.
+:::

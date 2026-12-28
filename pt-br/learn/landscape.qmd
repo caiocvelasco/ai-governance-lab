@@ -1,0 +1,146 @@
+---
+title: "Panorama e disciplinas"
+description: "Um mapa conciso das disciplinas, atividades profissionais e aplicações práticas da governança de IA."
+css: ../../styles.css
+page-layout: article
+sidebar: learning-pt
+toc: false
+toc-depth: 2
+toc-location: right
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/learn/landscape.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/learn/landscape.html">
+---
+
+```{=html}
+<noscript><p><a href="../../learn/landscape.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::::: {.learn-page .learn-reader .landscape-reader}
+<div class="eyebrow">CENTRO DE APRENDIZADO · GUIA DA ÁREA</div>
+
+# Panorama e disciplinas
+
+A governança de IA reúne diferentes áreas do conhecimento. Explore suas questões, métodos e contribuições práticas.
+
+<p class="learn-updated">Última atualização: <time datetime="2026-12-17">17 de dezembro de 2026</time></p>
+
+```{=html}
+<nav class="discipline-directory" aria-label="Guias das disciplinas">
+<a href="ai-safety.html"><strong>Segurança de IA (AI Safety) →</strong><span>Compreender e mitigar riscos decorrentes de sistemas de IA.</span></a>
+<a href="technical-ai-governance.html"><strong>Governança técnica de IA →</strong><span>Conectar evidências técnicas a decisões de governança.</span></a>
+<a href="responsible-ai.html"><strong>IA responsável →</strong><span>Traduzir responsabilidades éticas e sociais em práticas concretas.</span></a>
+<a href="agentic-ai-governance.html"><strong>Governança de IA agêntica →</strong><span>Governar ações delegadas, autonomia e uso de ferramentas.</span></a>
+</nav>
+```
+
+:::: {.callout-note collapse="true" title="Explore o panorama mais amplo"}
+## Dois domínios complementares
+
+O Lab distingue dois propósitos para atuar na interseção entre IA e governança.
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+### Governança da IA
+
+**Governar a IA de forma responsável.**
+
+Desenvolver regras, avaliar sistemas, gerenciar riscos e estabelecer responsabilidades.
+:::
+::: {.reader-panel .home-sage}
+### IA para a governança
+
+**Utilizar a IA para melhorar as instituições.**
+
+Desenvolver e avaliar aplicações para serviços públicos, análise de políticas e decisões organizacionais.
+:::
+::::
+
+::: {.reader-note}
+**Como interpretar este mapa**
+
+Os pilares descrevem propósitos, não profissões separadas. Um mesmo projeto pode contribuir para ambos. Por exemplo, uma ferramenta de IA para serviços públicos também precisa de governança responsável.
+:::
+
+## As disciplinas
+
+A governança de IA recorre a áreas que se sobrepõem. O mapa a seguir é uma estrutura de aprendizado em evolução, não uma classificação oficial.
+
+| Disciplina | Governança da IA | IA para a governança |
+|---|---|---|
+| Direito e regulação | Requisitos de responsabilização | Uso de IA em serviços públicos em conformidade com a lei |
+| Políticas públicas | Políticas de supervisão | Implementação de políticas |
+| Governança técnica de IA | Testes de segurança e monitoramento | Apoio confiável à tomada de decisões |
+| Garantia (assurance) e auditoria | Evidências sobre salvaguardas | Revisão de sistemas institucionais |
+| Economia e impactos sociais | Mensuração de externalidades | Avaliação dos resultados dos serviços |
+| Segurança e proteção | Mitigação de perigos associados à IA | Proteção de serviços públicos |
+
+<div class="reader-spotlight-label"><span class="reader-tag">DISCIPLINA EM DESTAQUE</span></div>
+
+## Governança técnica de IA {.reader-spotlight-title #technical-ai-governance}
+
+### O que é?
+
+A governança técnica de IA explora como métodos e infraestrutura técnicos podem ajudar instituições a tomar e fazer cumprir decisões sobre IA. Conecta engenharia, avaliação e políticas públicas.
+
+### Como funciona na prática?
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**Governança da IA**
+
+Projetar testes para verificar se um sistema de IA atende a um requisito de segurança. Documentar as evidências e suas limitações.
+:::
+::: {.reader-panel .home-sage}
+**IA para a governança**
+
+Projetar mecanismos de monitoramento e avaliação de um serviço público apoiado por IA, para que as instituições possam detectar erros e melhorar o desempenho.
+:::
+::::
+
+### O que esses profissionais podem produzir?
+
+Protocolos de avaliação, ferramentas de monitoramento, propostas de normas técnicas ou métodos de documentação de evidências. São exemplos de contribuições possíveis, não uma definição fixa da profissão.
+
+::: {.reader-note}
+**Leituras complementares**
+
+[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — um ponto de partida prático para compreender a mensuração e a gestão de riscos.
+:::
+
+<div class="reader-spotlight-label"><span class="reader-tag">DISCIPLINA EM DESTAQUE</span></div>
+
+## Políticas públicas {.reader-spotlight-title #public-policy}
+
+### O que são?
+
+As políticas públicas examinam como instituições identificam problemas coletivos, formulam intervenções, implementam-nas e avaliam suas consequências. Na governança de IA, conectam avanços tecnológicos a objetivos públicos, responsabilidades institucionais e necessidades das comunidades afetadas.
+
+### Como funcionam na prática?
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**Governança da IA**
+
+Formular e avaliar políticas que enfrentem riscos relacionados à IA, equilibrando objetivos públicos, viabilidade de implementação e responsabilização.
+:::
+::: {.reader-panel .home-sage}
+**IA para a governança**
+
+Identificar onde a IA poderia melhorar um serviço público, avaliar se sua adoção enfrenta o problema real e avaliar os resultados para os cidadãos.
+:::
+::::
+
+### O que esses profissionais podem produzir?
+
+Notas de políticas públicas, planos de implementação, consultas a partes interessadas, avaliações de impacto e recomendações para instituições públicas. A contribuição adequada depende do problema e do contexto institucional.
+
+::: {.reader-note}
+**Leituras complementares**
+
+[OECD AI Principles](https://oecd.ai/en/ai-principles) — um ponto de partida para explorar objetivos de políticas públicas relacionadas à IA confiável.
+:::
+
+::::
+:::::

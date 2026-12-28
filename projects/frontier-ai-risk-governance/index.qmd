@@ -5,6 +5,10 @@ sidebar: false
 css: styles.css
 grid:
   body-width: 1080px
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/projects/frontier-ai-risk-governance/">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/projects/frontier-ai-risk-governance/">
 ---
 
 ```{=html}

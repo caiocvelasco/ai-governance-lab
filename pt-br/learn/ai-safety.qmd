@@ -1,0 +1,112 @@
+---
+title: "Segurança de IA (AI Safety)"
+description: "Compreender e mitigar riscos decorrentes de sistemas de inteligência artificial."
+css: ../../styles.css
+page-layout: article
+sidebar: learning-pt
+toc: true
+toc-depth: 2
+toc-location: right
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/learn/ai-safety.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/learn/ai-safety.html">
+---
+
+```{=html}
+<noscript><p><a href="../../learn/ai-safety.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::::: {.learn-page .learn-reader}
+<div class="eyebrow">CENTRO DE APRENDIZADO · GUIA INTRODUTÓRIO</div>
+
+# Segurança de IA (AI Safety)
+
+Compreender e mitigar riscos decorrentes de sistemas de inteligência artificial.
+
+<p class="learn-updated">Última atualização: <time datetime="2026-12-17">17 de dezembro de 2026</time></p>
+
+## 1. O que é AI Safety?
+
+A segurança de IA (AI Safety) estuda como prevenir e mitigar danos decorrentes de sistemas de IA. Inclui o trabalho técnico sobre comportamentos não intencionais e confiabilidade, e se sobrepõe à proteção contra ameaças (security), à prevenção de usos indevidos e à gestão mais ampla de riscos. Seu escopo varia entre comunidades. Uma agenda de pesquisa fundamental identifica problemas relacionados a objetivos, supervisão e condições de operação que mudam ao longo do tempo (veja [Concrete Problems in AI Safety (2016)](https://arxiv.org/abs/1606.06565)).
+
+## 2. Que questões aborda?
+
+- Como fazer com que os sistemas se comportem conforme o esperado em condições desconhecidas?
+- Como detectar capacidades potencialmente nocivas e modos de falha antes da implantação?
+- Como as pessoas podem supervisionar, intervir ou interromper sistemas de forma eficaz?
+
+## 3. Conceitos essenciais
+
+:::: {.reader-split}
+::: {.reader-panel .home-plum}
+**Alinhamento (alignment)**
+
+Tornar o comportamento consistente com os objetivos e restrições pretendidos.
+:::
+::: {.reader-panel .home-sage}
+**Robustez (robustness)**
+
+Manter um comportamento aceitável mesmo quando as condições mudam.
+:::
+::: {.reader-panel .home-sage}
+**Interpretabilidade (interpretability)**
+
+Compreender aspectos do comportamento ou dos processos internos de um sistema.
+:::
+::: {.reader-panel .home-plum}
+**Avaliação (evaluation)**
+
+Examinar capacidades, limitações e riscos com base em critérios definidos.
+:::
+::::
+
+Consulte o [glossário](glossary.qmd) para conhecer os termos relacionados.
+
+## 4. Um exemplo prático
+
+::: {.reader-panel .home-sage}
+**Caso hipotético · Assistente de benefícios sociais**
+
+Um órgão público pretende usar IA para ajudar cidadãos a compreender os critérios de elegibilidade. Orientações incorretas podem desestimular pessoas elegíveis a solicitar benefícios. Teste casos representativos e incomuns, documente os erros, estabeleça mecanismos de encaminhamento para atendimento humano e monitore os resultados. Testes reduzem a incerteza, mas não garantem segurança.
+:::
+
+```{=html}
+<div class="challenge-flow" aria-label="Sistema, avaliação, mitigação, monitoramento"><div>Sistema de IA</div><span aria-hidden="true">→</span><div>Avaliação</div><span aria-hidden="true">→</span><div>Mitigação</div><span aria-hidden="true">→</span><div>Monitoramento</div></div>
+```
+
+## 5. Relação com a governança de IA
+
+Avaliações de segurança podem fundamentar decisões de implantação, supervisão e gestão de riscos. A governança determina quem é responsável, quais evidências são exigidas e quando uma intervenção se justifica (veja [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)). Segurança de IA não é sinônimo de conformidade regulatória ou de IA responsável.
+
+## 6. Materiais selecionados para aprendizado
+
+### Compreender
+
+**Um ponto de partida para explorar AI Safety**
+
+Um vídeo compartilhado pela comunidade AI Safety Barcelona que consideramos útil para conhecer a área. Complementa as pesquisas e orientações institucionais a seguir.
+
+{{< video https://www.youtube.com/watch?v=-95jMiZiDB0 >}}
+
+*Material descoberto por meio da comunidade AI Safety Barcelona.*
+
+[Assista diretamente no YouTube](https://www.youtube.com/watch?v=-95jMiZiDB0)
+
+### Explorar
+
+[NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1) — orientação institucional sobre riscos e características da IA confiável.
+
+### Aprofundar
+
+[Concrete Problems in AI Safety](https://arxiv.org/abs/1606.06565) — preprint de pesquisa fundamental de 2016 sobre riscos de acidentes; não é uma visão abrangente do campo atual de AI Safety.
+
+## Disciplinas relacionadas
+
+[Governança técnica de IA](technical-ai-governance.qmd) · [IA responsável](responsible-ai.qmd)
+
+## Fontes e leituras complementares
+
+- [Concrete Problems in AI Safety (2016)](https://arxiv.org/abs/1606.06565)
+- [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)
+:::::

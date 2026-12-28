@@ -1,0 +1,64 @@
+---
+title: "Governança técnica de IA"
+description: "Conectar evidências e infraestrutura técnicas às decisões institucionais."
+css: ../../styles.css
+page-layout: article
+sidebar: learning-pt
+toc: true
+toc-depth: 2
+toc-location: right
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="en" href="https://aigovernancelab.org/learn/technical-ai-governance.html">
+      <link rel="alternate" hreflang="pt-BR" href="https://aigovernancelab.org/pt-br/learn/technical-ai-governance.html">
+---
+
+```{=html}
+<noscript><p><a href="../../learn/technical-ai-governance.html" lang="en" hreflang="en">Read in English</a></p></noscript>
+```
+
+::::: {.learn-page .learn-reader}
+<div class="eyebrow">CENTRO DE APRENDIZADO · GUIA INTRODUTÓRIO</div>
+
+# Governança técnica de IA
+
+Conectar evidências e infraestrutura técnicas às decisões institucionais.
+
+<p class="learn-updated">Última atualização: <time datetime="2026-12-17">17 de dezembro de 2026</time></p>
+
+## 1. O que é?
+
+A governança técnica de IA (Technical AI Governance) explora como a engenharia e a mensuração podem fundamentar decisões de governança. É uma área interdisciplinar em evolução, não uma profissão única e padronizada.
+
+## 2. Que questões aborda?
+
+Como as instituições podem definir requisitos mensuráveis, avaliar evidências e monitorar sistemas após sua implantação?
+
+## 3. Conceitos essenciais
+
+Avaliação, garantia baseada em evidências (assurance), rastreabilidade e monitoramento. Consulte o [glossário](glossary.qmd).
+
+## 4. Um exemplo prático
+
+::: {.reader-panel .home-sage}
+**Caso hipotético · Assistente de benefícios sociais**
+
+Definir critérios de erro aceitáveis, documentar a cobertura e as limitações dos testes, registrar mudanças no modelo e estabelecer limiares para encaminhamento de problemas antes da implantação.
+:::
+
+## 5. Relação com a governança de IA
+
+As evidências técnicas fundamentam decisões responsáveis, mas não determinam por si só o nível de risco aceitável, nem demonstram conformidade legal. A estrutura do NIST conecta mensuração, governança e gestão de riscos (veja [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)).
+
+## 6. Materiais selecionados para aprendizado
+
+**Compreender / Explorar:** [NIST AI RMF](https://doi.org/10.6028/NIST.AI.100-1) — orientação institucional, não uma norma de certificação.
+
+## Disciplinas relacionadas
+
+[Segurança de IA](ai-safety.qmd) · [IA responsável](responsible-ai.qmd) · [Governança de IA agêntica](agentic-ai-governance.qmd)
+
+## Fontes e leituras complementares
+
+- [NIST AI Risk Management Framework](https://doi.org/10.6028/NIST.AI.100-1)
+:::::
